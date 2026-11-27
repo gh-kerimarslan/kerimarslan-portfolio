@@ -3,7 +3,7 @@
 ## Agreed direction
 
 - Keep **Creating, Curating, Capturing.**
-- Give art, photography and film equal visibility.
+- Preserve the original **STUDIO / FIELD / ART / ABOUT** navigation, project titles and order. Photography and film are media within these contexts.
 - Highlight Kerim Arslan's **18 years of photographic experience** through selected projects and sustained collaborations.
 - Present the relationship to Nelumbo Studios and IM Production clearly.
 - Associate **Being Present.** with IM Production's event photography and film approach.

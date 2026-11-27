@@ -1,23 +1,7 @@
 [
   {
-    "slug": "alamet-the-omen",
-    "title": "ALAMET / The Omen",
-    "category": "Art",
-    "year": "2024",
-    "description": "Seeing, being seen, and the repetitions through which we shape experience.",
-    "source": "https://kerimarslan.myportfolio.com/alamet-the-omen",
-    "gallery": [
-      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/58f24b8c-c77a-483a-8a49-9640b37202e8_rw_3840.jpg?h=f217de61cc1c98ff5cb40465aa5fccd9",
-      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/b4bfb4ef-4ab7-44a8-83a2-510c04f624a6_rw_1920.jpg?h=db184dbfbae486a86cbe7705c3409fba"
-    ],
-    "cover": "assets/work/alamet-the-omen.webp",
-    "films": [],
-    "width": 1400,
-    "height": 531
-  },
-  {
     "slug": "patek-philippe",
-    "title": "Patek Philippe",
+    "title": "PATEK PHILIPPE",
     "category": "Photography",
     "year": "",
     "description": "A study of surfaces, mechanisms and the small decisions that give an object its presence.",
@@ -31,14 +15,228 @@
       "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/f4be2e2e-81db-4b6a-9d15-583c5a55a558_rw_1920.jpg?h=e7a3a78fd90c04d49cfd664b7468c32c",
       "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/d2858550-2218-4548-a0a0-9fbd8f1fdc97_rw_1920.jpg?h=73a333ec4d740389c650fd7103371243"
     ],
-    "cover": "assets/work/patek-philippe.webp",
+    "cover": "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/7a54a016-4260-4a46-bb4d-d137d1d6a5fe_rwc_0x322x1920x1082x1920.jpg?h=451281697f9792cc14256d6e30584a62",
     "films": [],
-    "width": 1400,
-    "height": 1400
+    "width": 1600,
+    "height": 900,
+    "section": "Studio"
+  },
+  {
+    "slug": "rolex",
+    "title": "ROLEX",
+    "category": "Photography",
+    "year": "",
+    "description": "Light, metal and the precise character of an object.",
+    "source": "https://kerimarslan.myportfolio.com/rolex",
+    "gallery": [
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/c1624587-7248-4513-a7b5-efd401459bd6_rw_1920.jpg?h=9a6759860b3c336cfc1d5118186badb0",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/f213fa65-b553-4cca-910c-f906fc6ef819_rw_1920.jpg?h=69b29d8c5744b1956392deac0a751feb",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/71b5f54f-7a18-4dac-a1eb-0f6c39810aa0_rw_1920.jpg?h=2ec97280c144fd0afc062d3d0fa886d6",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/92c04e7a-8707-41c0-b115-8426b62ecb86_rw_1920.jpg?h=42e0e6624f79fcf5c1dc850f03bbfc84",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/bfe628e2-d2a8-495b-9a07-72a530803de2_rw_1920.jpg?h=42c9fc36fb0e61a15d2ff314ad6aeb17",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/fa27eb0f-fafa-4b71-bd53-915b264f65cf_rw_1920.jpg?h=0955eed4dd7a6a5e1e794afbf6b45585",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/f2bc454e-9482-4f0b-b3d7-82a48e008564_rw_3840.jpg?h=ca37f13024fe1b52ec85a4e7162e0d79",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/eaa7030a-641f-4737-a55c-6d18e0cc8569_rw_1920.jpg?h=5f8488770b62273de5946663da096457"
+    ],
+    "cover": "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/0f63f8f1-aa8b-4bd1-8130-bea8a0591ea5_rwc_0x0x3834x2161x3834.jpg?h=a8fb77f0a0eddbc8057b50dddbc53eb4",
+    "films": [],
+    "width": 1600,
+    "height": 900,
+    "section": "Studio"
+  },
+  {
+    "slug": "milimetric",
+    "title": "MILIMETRIC",
+    "section": "Studio",
+    "category": "Photography",
+    "year": "",
+    "description": "",
+    "source": "https://kerimarslan.myportfolio.com/milimetric",
+    "gallery": [
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/9aa74ed5-4c7b-4bfc-ba98-a27ca65f89f9_rw_1920.jpg?h=5a046481fd468423c58da1146d1d31e7",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/3caa3790-f408-4c10-8ae9-e0c3d9d74c65_rw_1920.jpg?h=1aaa98e754ff02dd17d578cfef7e3538",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/cd33cab2-42b9-440f-8c70-e4d3d5e78bbe_rw_1920.jpg?h=89ea757dc119309cb0a339569715098c",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/c62f94eb-7c72-4d88-8163-c04bf8748b19_rw_1920.jpg?h=c09f6e0486da4f20006df591cbb9336e",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/741e4cd1-8f8f-4299-beff-1c1dd9e026d0_rw_1920.jpg?h=6fb5836c25dc813b19e31282361cdf93"
+    ],
+    "cover": "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/01d243df-7cf0-46d1-9df1-c3028962debc_rwc_0x17x1920x1082x1920.jpg?h=02bfec5106f4c9db8a50f219a42beed1",
+    "width": 1600,
+    "height": 900,
+    "films": []
+  },
+  {
+    "slug": "desk",
+    "title": "MONT BLANC",
+    "section": "Studio",
+    "category": "Photography",
+    "year": "",
+    "description": "",
+    "source": "https://kerimarslan.myportfolio.com/desk",
+    "gallery": [
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/d40c3757-7104-4b56-85bb-10e97c57f464_rw_1200.jpg?h=a98d261b174df1c13302c6a07914a2e4",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/dfe3e565-b549-4f3c-8e50-13e9d345b705_rw_1200.jpg?h=3fb3aff665dd6927b8da6207977d0f9d",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/e1469526-0bfa-4f11-a92f-f3889c4990a3_rw_1200.jpg?h=10986291d4ac2d85a00a5e7ea8cd5572",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/52bc645e-fa6f-4c15-867e-ed82bba5631a_rw_1200.jpg?h=3eadb1a8ab807221c1ba3bee3bb7fa74",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/ac9b975a-486f-415e-abe1-db615d95c8dc_rw_1200.jpg?h=de282ad795f5091280d850892e4c2564",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/c0efce4b-1311-45e4-81b7-aeee0354d45b_rw_1200.jpg?h=672eb040a4f64569310da54a83d0b769",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/51e32759-20fe-4c22-9c47-9f0ec3c7df47_rw_1200.jpg?h=7068ffedacd22f27a33f20f5ae494e3e",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/6437a563-bbf1-4dab-9bf1-e38327955f0b_rw_1200.jpg?h=ef5f60cb77abdd1781de5204b0a55269",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/a96ce4f5-68ba-48d5-8f7e-62d3f9859dc6_rw_1200.jpg?h=0c5c24cbcdd603eb0e4e67da3a052184",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/47f7b3d7-7577-4a2e-a556-574348baced5_rw_1200.jpg?h=1d6e68014bd9c9efe1fecc81b6bb3615",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/ccc36d13-abc4-416c-8f97-d33e282d11c0_rw_1200.jpg?h=290e17e816cd5d415fa2c48444d88909",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/fda08873-20b8-4f16-bf0b-702238d61b67_rw_1200.jpg?h=a206e4cc3501f2f55064791790798c53",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/1891f808-b2aa-4c99-b27b-87301577bbec_rw_1920.jpg?h=082282f6915dcfcaa40f2231642ea14b"
+    ],
+    "cover": "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/7abdb8b0-647a-445f-8446-ae131a0c8850_rwc_0x436x1200x676x1200.jpg?h=82bcb8ae3157125e8b2a20946182e560",
+    "width": 1600,
+    "height": 900,
+    "films": []
+  },
+  {
+    "slug": "pelikan",
+    "title": "PELIKAN",
+    "section": "Studio",
+    "category": "Photography",
+    "year": "",
+    "description": "",
+    "source": "https://kerimarslan.myportfolio.com/pelikan",
+    "gallery": [
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/196ee184-5060-42d1-add5-a945eab67a80_rw_1200.jpg?h=b7617c62a381d98ba876548ce1ce3292",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/fc1da830-eeed-4e82-9181-c2d4ef6a3e84_rw_1200.jpg?h=ababd89ab4a4a13993b19852d2d985dd",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/733bc1b1-af97-414a-81b6-2d09772e0613_rw_1200.jpg?h=e69c1730bcc85fc352b9c653ba29f500",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/209e0dd8-6574-46fb-901d-e070eb52ff63_rw_1200.jpg?h=eff6926fcf4f093526816d8a23815dfb",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/cbb5fbc2-82bb-4020-bee5-90d0d49503a2_rw_1200.jpg?h=13fe300059bf55d474c809a1d1f58ced",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/578fdb82-015f-4de1-bb21-ade5fe5db528_rw_1200.jpg?h=49a008aca2d09366d7ab998d7a7bef0d",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/232d6962-82dd-4e2c-b236-00afe30ad441_rw_1200.jpg?h=fcf752108cd299b55bcb9e63b76e064e",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/f3b45d2f-0cf9-4837-87e6-967fa43b5021_rw_1200.jpg?h=0b501d61639a27755bdcab96258b002d",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/db6021f8-0ce1-488d-a1d1-c389257a463b_rw_1200.jpg?h=f34d9101b2dcb955d78136d3dada5b9c",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/b0b2d325-bed5-483f-a4d6-17d2e5dc7f5a_rw_1200.jpg?h=4521e10afe1b954bb36c00d345e747a6",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/5c0c8300-f681-4f5b-ace9-d5c59acdb0a6_rw_1200.jpg?h=4f36eae3268b3566d8186cff49bf9090",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/01c32d73-41de-447e-80eb-6beeeace1899_rw_1200.jpg?h=2403f782a070dd98f43a2e5769ea203b",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/faf4d1cd-a2d8-4a2b-93b8-70ab410ba19e_rw_1200.jpg?h=6a6d052211ab0cb84562bf6a5e962da2",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/845dd037-3a84-4b62-839e-8aadead8b18e_rw_1200.jpg?h=a455b3e9b8f64a4d2ec12b5ecc69fff1",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/8dfa8387-9fb6-42d9-9edb-55e61e671a83_rw_1200.jpg?h=6f585df8eab572c225c1784df194d6ec"
+    ],
+    "cover": "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/8409fe1b-ed88-41c5-8f06-bb05675bc582_rwc_0x343x1200x676x1200.jpg?h=e7e3e9be864632b45bb36ad80ab87d66",
+    "width": 1600,
+    "height": 900,
+    "films": []
+  },
+  {
+    "slug": "nelumbo-studios",
+    "title": "NELUMBO STUDIOS | ARİF ÇEKDERİ",
+    "category": "Photography",
+    "year": "2026",
+    "description": "Sculpture photography for Nelumbo Studios.",
+    "source": "https://kerimarslan.myportfolio.com/nelumbo-studios",
+    "gallery": [
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/c08549c5-caee-499c-bb39-8b93490f2d2d_rw_1920.jpg?h=386372f4fd350711eb5afc5677417631",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/f18237e4-149d-42aa-979b-2f17b0e351bd_rw_1920.jpg?h=a691d9c671c2744be7ce5e0f592edc10",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/5a3c258d-8a35-40c9-a731-2c6073f6b564_rw_1920.jpg?h=3c99d46514d63ce4ab499e7217da2e75",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/e6a759e1-259e-495e-acf5-4b67e2bbdbed_rw_1920.jpg?h=589cc6e6f4fb46bf7ddfcdda218f90a9",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/a378506c-b9dc-4229-9f88-1f540b368a41_rw_1920.jpg?h=90777da6f61f3df885838e85d9121dbf",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/4cb8a16b-1002-47fa-a6a0-3edfc61908ba_rw_1920.jpg?h=4e2c2134b05cc1ddd2e0f378fb2d6591",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/8b03d2a8-edc2-472f-b9a5-bf775cab1b23_rw_1920.jpg?h=61573851ce113b488a0770929d3c1596",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/dd0b93f8-8354-485b-abb4-a1b5b0aa4748_rw_1920.jpg?h=2d3da7cb9c76b2c0136468665fa2798c",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/9e4798da-9ab2-455f-a5ab-166a52d778b7_rw_1920.jpg?h=1de96a69e56015d1d4accd24fc18b698",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/5c0a1174-5cfb-4ac8-b2fc-10f1ed085a4e_rw_1920.jpg?h=049defb374e1088838c75018c06d4336",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/69a71f06-3395-4a66-9237-0ed8ae3f17bc_rw_1920.jpg?h=8bf6a4b02328a474a9b10e97f9003bd3",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/c38a3786-92db-4abc-8c38-adf14fdc322d_rw_1920.jpg?h=5b27007103cdc8ad61c29c1e889037b5",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/bff336da-5f0f-498b-b30e-57dc1f6bb7aa_rw_1920.jpg?h=c86558ec9ae96cbfb01a456067c01b38"
+    ],
+    "cover": "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/df1a13c6-bed7-49ef-95d4-f99e8c02234c_rwc_0x1221x1920x1082x1920.jpg?h=85fbe19219bc9ab0b27d31bc2edea1f9",
+    "films": [],
+    "width": 1600,
+    "height": 900,
+    "section": "Studio"
+  },
+  {
+    "slug": "macka-sanat-galerisi-gonul-nuhoglu",
+    "title": "MAÇKA SANAT GALERİSİ | GÖNÜL NUHOĞLU",
+    "category": "Photography",
+    "year": "2026",
+    "description": "Exhibition photography at Maçka Sanat Galerisi.",
+    "source": "https://kerimarslan.myportfolio.com/macka-sanat-galerisi-gonul-nuhoglu",
+    "gallery": [
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/058ec0de-9812-431e-8c50-90e522679945_rw_1920.jpg?h=e6f24e7c9a2084a7a6110e56679b42d7",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/1b96a6eb-3305-44fc-a9b4-7b665d6616a9_rw_1920.jpg?h=60ab7cbacfa608b7491952c23c6e1dac",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/cbb1b741-8582-4469-8c86-7a8e17f7cc67_rw_1920.jpg?h=7bfc30c27808b3d1c54260d3c74a68e9",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/4a45d7cd-6ec8-4d61-a89d-4dc75b838c86_rw_1920.jpg?h=cc26fdd071bbf5745b3f749372810756",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/c42b91d9-5417-468a-9b45-8180fd93a7cc_rw_1920.jpg?h=8a3e41cdf2facd79c37f139d38f1afdc",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/c0ba1463-0120-4428-8899-495c02b6d49d_rw_1920.jpg?h=d9027d3d1e353023de0dd27e605290d3"
+    ],
+    "cover": "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/e7bafd98-ff86-4efa-b5ec-2a4b031fad2f_rwc_64x194x1782x1004x1782.jpg?h=1228f58c0338627a1a099010a3118bbf",
+    "films": [],
+    "width": 1600,
+    "height": 900,
+    "section": "Studio"
+  },
+  {
+    "slug": "samsung-teamgalaxy-withgalaxy-isbirligi",
+    "title": "Samsung",
+    "category": "Photography",
+    "year": "",
+    "description": "A field collaboration with Samsung, following the textures and light of the natural world.",
+    "source": "https://kerimarslan.myportfolio.com/samsung-teamgalaxy-withgalaxy-isbirligi",
+    "gallery": [
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/3f9af72d-e5ab-4cf2-92dc-03f811b75a9c_rw_1920.jpg?h=4e3c386b5afeb1f2e94c4f543db6df4b",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/9806de06-d691-4e15-9355-d6b69581c9bf_rw_1920.jpg?h=e607066f5c0447221d6a1498ef0bd344",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/1d3c04d4-f720-4b0d-ab4a-c7eeb203b405_rw_3840.jpg?h=615c314c235c8eb89333deb2405aba78",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/d7541e42-9e13-4095-bfb6-4b323d4cc3c6_rw_3840.jpg?h=49da3d0ecbae7a2f1f8d30e6a9eecc37",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/35ddf4fe-eb67-464e-82a8-ad3841c5bea0_rw_1920.jpg?h=09156e776c63e144e44d73627f4a0c7a",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/983afd18-e639-4288-b994-e372fab41b69_rw_1920.jpg?h=66e7734b5aad6a4590d9b23f93c2f558",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/ae4aba79-32c1-46d2-b45a-7d774dc2e7cd_rw_1920.jpg?h=ab67725a9e95326346db04fa981443ff",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/e1421792-83e9-4c8c-8132-61d1a0798d0e_rw_1920.jpg?h=37642b8ffaca5c3d5550884f7ca89270",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/27cd8180-7397-400b-b9f2-d8e4ba3f3897_rw_1920.jpg?h=36fe8236543e11aa78a387a9022b736d",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/4a47b2b9-fe43-43b3-97d8-13d1178e62f7_rw_1920.jpg?h=9f8b050ccaabeecbd7162f5f54b93383",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/0c5f292b-6258-4048-96d1-49f5cdbb1c6b_rw_1920.jpg?h=199e2cf0950adb74049a0879215c34b7",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/50d42fe6-cd75-4eaf-bf68-9b2915573328_rw_1920.jpg?h=14217568418155400388b0c8df1bd7b2",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/b503d326-825a-4c56-911a-2f9322614e62_rw_1920.jpg?h=e9c22795cf2c68760b8c05018e85d296"
+    ],
+    "cover": "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/a37c27c1-f10d-4e47-bbb8-a516f08303c3_carw_16x9x5120.jpg?h=b04e01110653a7712f9039c42109d796",
+    "films": [],
+    "width": 1600,
+    "height": 900,
+    "section": "Field"
+  },
+  {
+    "slug": "the-organics-advertising",
+    "title": "THE ORGANICS",
+    "section": "Field",
+    "category": "Photography",
+    "year": "",
+    "description": "",
+    "source": "https://kerimarslan.myportfolio.com/the-organics-advertising",
+    "gallery": [
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/43d2ceff-491d-4035-b449-1ade5c17c8ca_rw_1200.jpg?h=45853b1e2f8515369683d40575893bd6",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/60e195ed-e520-4610-a091-81bb2463fe30_rw_1200.jpg?h=9352b11ba765e78f48e791dbfbd3fe67",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/95463c39-f9b1-404d-b9dd-6c189f20d241_rw_1200.jpg?h=c97b595798c22e8c22a1532d6805e7f9",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/79086eb6-291d-43fc-9087-28a0231a23f7_rw_1200.jpg?h=e85233d2be2e7b6e0c8eaefcabd5432a",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/f44b3d6c-ec33-4fdb-b420-fe57d7b90a7a_rw_1200.jpg?h=65278028e7936b508d21274dc4a6ee63",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/be15ef94-e6b2-4f8c-9147-ea48d0e7eaa0_rw_1200.jpg?h=b46515a9cdafc1fdfd97819929664413",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/31ac1e80-470d-4b30-b42c-d8be8e9ec551_rw_1200.jpg?h=64bbb2aaff495e77bf653f217e283b92",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/fbc4c662-119c-4c53-931d-61ccf4acb62f_rw_1200.jpg?h=dbc092cfb09b09b22b6f4f372d2db926",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/212ac8cb-9225-499e-b283-3cffe70f89d8_rw_1200.jpg?h=a696ef01c054b7e70056c3255db5b9f7",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/bcd76601-03e3-411a-83cf-550d79d919cf_rw_1200.jpg?h=5e78e0239b1da0d05910eac88202c23a",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/fd5b1878-b8a3-40e3-8607-3bdad21f008a_rw_1200.jpg?h=375092d1c9d0c9ccf6dac37591b97e6a",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/35e77f49-74b6-4d9a-8ccd-27ef57203003_rw_1200.jpg?h=d5ce6eeee9f22f041ef692933750544f",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/f45fc2f9-4128-476c-8e2b-8b5a18e133fe_rw_1200.jpg?h=74a523629785960d0098f8da665c0929",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/6fd003da-72ea-4487-b738-7b70c7acd951_rw_1200.jpg?h=fedf425cbbe1be511a6c85f9df917e1d",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/5e3d1477-c7cd-40d5-8e80-5edd90d14470_rw_1200.jpg?h=71c5b2182fe26a972f6fc14f03199f83"
+    ],
+    "cover": "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/72475c90-be8a-4a30-941b-c561d0b45367_rwc_0x98x1200x676x1200.jpg?h=683336c3932676f4b85395923029421a",
+    "width": 1600,
+    "height": 900,
+    "films": [
+      "721535732",
+      "721536064",
+      "721534488",
+      "721534827"
+    ]
   },
   {
     "slug": "anit-agaclar-tabiatin-sessiz-taniklari",
-    "title": "Ancient Trees",
+    "title": "T.C. Çevre, Şehircilik ve İklim Değişikliği Bakanlığı",
     "category": "Photography",
     "year": "",
     "description": "A photographic journey among the monumental trees of Anatolia, made for the Ministry of Environment, Urbanisation and Climate Change.",
@@ -69,36 +267,190 @@
       "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/0393103d-dbcf-4e30-99b7-d895c2a2cea8_rw_3840.jpg?h=6af9b4d9434d932f31ad12ba390b4fd9",
       "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/9585c682-9365-497f-ad1d-1ed57f134a17_rw_3840.jpg?h=a460f85091a2353f03ea6b2fb6671d66"
     ],
-    "cover": "assets/work/anit-agaclar-tabiatin-sessiz-taniklari.webp",
+    "cover": "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/819cfbeb-a058-4a67-9622-57a4d4320b52_rwc_0x384x3840x2164x3840.jpg?h=465bcb0743f2b57cade589e1a448759e",
     "films": [],
-    "width": 933,
-    "height": 1400
+    "width": 1600,
+    "height": 900,
+    "section": "Field"
   },
   {
-    "slug": "f-a-l-l",
-    "title": "F A L L",
-    "category": "Art",
-    "year": "2014",
-    "description": "Cloud, landscape and the changing light of the Black Sea. A photographic and moving-image study.",
-    "source": "https://kerimarslan.myportfolio.com/f-a-l-l",
+    "slug": "magaralar-turkiyenin-gizli-hazineleri",
+    "title": "T.C. Çevre, Şehircilik ve İklim Değişikliği Bakanlığı",
+    "section": "Field",
+    "category": "Photography",
+    "year": "",
+    "description": "",
+    "source": "https://kerimarslan.myportfolio.com/magaralar-turkiyenin-gizli-hazineleri",
     "gallery": [
-      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/187b6afc-3c90-409e-a900-6c3a0c98b72d_rw_1920.jpg?h=54fb6bbf1c625a8dd9cc0b6d82e9bd69",
-      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/fe064f99-d87c-4ec9-a54c-f48e66b855bc_rw_1920.jpg?h=876f10da77a287fd98524ada1e8cbd5f",
-      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/49af4884-01a7-4334-8712-6f102b47da49_rw_1920.jpg?h=bdbbb19ddb4a9a0dd8b38282beb1730d",
-      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/efcd23f8-0a5c-4007-b4e5-f15099e34b4c_rw_1920.jpg?h=d9e33cf8b127f2bf3f28774c10a03f9a",
-      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/e07abfa4-ad54-4841-8735-4629f9f02eff_rw_1920.jpg?h=0154a189de5e0709a5e730b45d19559d",
-      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/a08a8be4-b0d9-419a-969f-9e940b901c35_rw_1920.jpg?h=f8c5d25762c1c3646cca5eca2ba539bc",
-      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/2d4d456f-fa13-466a-8498-faa910d553ea_rw_1920.jpg?h=82422fe528cd644d17d44b5952f7e367",
-      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/62cd2ed5-b3b3-4088-b6c1-f426106d3152_rw_1920.jpg?h=489df7aaca439670953e3e12f660847c",
-      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/0b8d0187-6188-4ef7-83b1-159b0e833bea_rw_1920.jpg?h=16f4c5ef13602b85787760ceeafef0a6",
-      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/92845f6e-d98d-45b4-952a-a3350b2b160d_rw_1920.jpg?h=560f1c83e1c0274aa69983c4ab3ea9c4"
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/2164fa55-52ac-42d9-8918-9749ec142010_rw_1920.jpg?h=26a67e0c03e836b12a53fc1ce5821912",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/dd1e3c46-38ef-4a0d-b889-b88a71761b6f_rw_1920.jpg?h=428d040a9a1bec69b73494128fb042cc"
     ],
-    "cover": "assets/work/f-a-l-l.webp",
+    "cover": "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/149d1ad5-6bd1-4a8d-a8bd-b21a5c15a95b_rwc_0x113x1920x1082x1920.jpg?h=0063ac0321c4b9e6eb3ac5f4ee17aa04",
+    "width": 1600,
+    "height": 900,
+    "films": []
+  },
+  {
+    "slug": "adidas-sezon-kampi-2018",
+    "title": "ADIDAS",
+    "section": "Field",
+    "category": "Photography",
+    "year": "",
+    "description": "",
+    "source": "https://kerimarslan.myportfolio.com/adidas-sezon-kampi-2018",
+    "gallery": [
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/b3f45fe1-bbc4-43c3-bab2-e0d8e5da46d5_rw_3840.jpg?h=98d808ad90e77e6567eb3ada0329f2b4"
+    ],
+    "cover": "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/ab3bdc09-5398-4261-a61e-4662f396295a_carw_16x9x5120.jpg?h=2d9e9ee1d621fd21a0978642ae917f95",
+    "width": 1600,
+    "height": 900,
     "films": [
-      "109235446"
+      "324197193"
+    ]
+  },
+  {
+    "slug": "puma-advertising",
+    "title": "Puma",
+    "section": "Field",
+    "category": "Photography",
+    "year": "",
+    "description": "",
+    "source": "https://kerimarslan.myportfolio.com/puma-advertising",
+    "gallery": [
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/71256153-745e-4ffa-8e91-2d4070056e9f_rw_1920.jpg?h=efd582fd43d83cdf8161824ff6ff5e48",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/6090ea16-52aa-43d4-a32f-25ca2c7440fa_rw_1920.jpg?h=6c0e9664c73ca87178d80653dc8476e0"
     ],
-    "width": 1400,
-    "height": 933
+    "cover": "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/1a84eca0-d89e-4c46-b39d-a11c0734041f_rwc_0x148x1920x1082x1920.jpg?h=88eaedbdc62852584876c2765d369ca8",
+    "width": 1600,
+    "height": 900,
+    "films": []
+  },
+  {
+    "slug": "headshoulders-advertising",
+    "title": "Head&Shoulders",
+    "section": "Field",
+    "category": "Photography",
+    "year": "",
+    "description": "",
+    "source": "https://kerimarslan.myportfolio.com/headshoulders-advertising",
+    "gallery": [
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/c9db9f89-006e-4c97-8094-871cc80adc31_rw_1920.jpg?h=d030ceba46c262d62cd3b13a3aafc74c",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/3e2862d0-7453-45f9-a706-a987658653fe_rw_1920.jpg?h=37feed6d2e617d5b09cbeec631df821a",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/e875fc83-131f-4936-b02e-f43e315af197_rw_1920.jpg?h=a4b4ab66de2b95cd6cf9ec45d66e6fe5",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/c545a244-5569-4a83-81a1-f0b0420d5635_rw_1920.jpg?h=3ffbc6704bee6f4403860fb2bca6ad87",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/9e512c88-cdff-4a74-b798-ef70eed8d8df_rw_1920.jpg?h=42cf2f13ce8c1298ae4bd8d917846619",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/7761ec6b-e896-46ed-95bf-6b474c1f5882_rw_1920.jpg?h=bbda0504e53f7c3f9bc132d391207ece"
+    ],
+    "cover": "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/fa35335b-79b2-46f5-ad7f-8d9c76a2bfc3_rwc_0x0x1478x833x1478.jpg?h=045be60adb60b54ce6409ddc27c71331",
+    "width": 1600,
+    "height": 900,
+    "films": []
+  },
+  {
+    "slug": "bjk-seref-turu",
+    "title": "BJK | Şeref Turu",
+    "section": "Field",
+    "category": "Photography",
+    "year": "",
+    "description": "",
+    "source": "https://kerimarslan.myportfolio.com/bjk-seref-turu",
+    "gallery": [
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/3e214d29-0e9d-4e4b-823c-0c16f28499a9_rw_1920.jpg?h=0df0bbafb79f4111097bd1817c680673",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/5a5de605-7a47-4779-8bad-45cc10a685b9_rw_3840.jpg?h=e4ddf7829c6b82a3a4b24237b14d42dd",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/d85952ce-3c04-4bbd-8f5e-0d06c6b36737_rw_1920.jpg?h=df201eca2ac1921085bab38e0e4a44b5",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/d6e90a33-f54e-4051-9f8b-cef214c914a9_rw_1920.jpg?h=2cd9eb0ea7355c0989daacebc569475b",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/f581acbf-260b-44ae-be06-6499fb0535d8_rw_1920.jpg?h=7d18dc02b026a8fc297ca3caa447db0c",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/88dfeb0d-3ab6-4ffa-95c6-514681bd911d_rw_1920.jpg?h=5d87a4e7527cf73751e74852f4ad08fe",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/adadc87c-d8d0-4a53-91e6-dc35b2a8bfd5_rw_1920.jpg?h=1089f1254d15066935b8fda0c64fcffc",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/2293b374-2b1a-4f54-8606-67b3d109ab81_rw_1920.jpg?h=ba2f08085eb50ae330e24c7394c98528",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/3a5e6b1f-3cf6-415f-8b9d-7bf69a57cd02_rw_1920.jpg?h=3d41fa06e7ef9cd9d1938e25c48b4d89",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/2e12bfc8-a84a-4550-8d7e-a414b11a4aa7_rw_1920.jpg?h=ebb4aa935186bc2cc6f47df9b9a70d27",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/b67ede5c-734c-4438-afa5-524da9a10163_rw_1920.jpg?h=b18bb88f3194259411210957d5771273",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/9e4f4fba-0b50-4971-b8d8-1b1b28158254_rw_1920.jpg?h=07d4734f4353de799fb45766ae45c16b"
+    ],
+    "cover": "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/1db73c76-fcc1-4615-b42c-0d9d48130a17_carw_16x9x5120.jpg?h=a0b95f47e23b1e8a3468c22e287b7ddb",
+    "width": 1600,
+    "height": 900,
+    "films": [
+      "272763777",
+      "272763768"
+    ]
+  },
+  {
+    "slug": "metro-gross-market",
+    "title": "Metro Gross Market",
+    "section": "Field",
+    "category": "Photography",
+    "year": "",
+    "description": "",
+    "source": "https://kerimarslan.myportfolio.com/metro-gross-market",
+    "gallery": [
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/a2809b5f-ab3a-4784-930f-f16520bd82c1_rw_1920.jpg?h=dd71a386ee5cee28b550bc854a25a134",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/41161087-7be4-4293-8be3-e7c1dee22251_rw_1920.jpg?h=a8c49a241a1f126fc27d216772043e37",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/eff6e7d9-794b-4c49-b2ee-18b4eb9891f6_rw_1920.jpg?h=1050fd8516aa83ea18438630a28a27a3",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/d9b80bcc-b3da-4230-a40d-75473200adeb_rw_1920.jpg?h=47f7c032a36a12297530cc365450c362"
+    ],
+    "cover": "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/6197c02d-b7b3-41d1-8161-224fedcb1766_carw_16x9x5120.jpg?h=e5547ca7f510d9e6faae0fbe7ea40f08",
+    "width": 1600,
+    "height": 900,
+    "films": []
+  },
+  {
+    "slug": "freestyle-libre-aboott",
+    "title": "Freestyle Lıbre | Aboott",
+    "section": "Field",
+    "category": "Photography",
+    "year": "",
+    "description": "",
+    "source": "https://kerimarslan.myportfolio.com/freestyle-libre-aboott",
+    "gallery": [
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/4e8c0071-b781-4a14-9f84-37ac3e25b34a_rw_1920.jpg?h=c7fe5103c74d98a30519d56dbf1c0c91",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/90230fb8-23ac-4f2e-9ec0-acf3b033937a_rw_1920.jpg?h=2870b94a53bdf8eb9f6cb141e2124be5",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/c710d407-5b43-4fd4-bc9d-fcd2c686dba7_rw_1920.jpg?h=e8f4bd5c3762d6b8d4054b47b663ee92"
+    ],
+    "cover": "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/0370d1f1-0298-42d0-97b2-2f4541ac5f59_carw_16x9x5120.jpg?h=5f0d36c55448723e5f81c3286d3f622f",
+    "width": 1600,
+    "height": 900,
+    "films": []
+  },
+  {
+    "slug": "the-organics-event",
+    "title": "The Organics",
+    "category": "Photography",
+    "year": "",
+    "description": "People, encounters and the atmosphere of a live event.",
+    "source": "https://kerimarslan.myportfolio.com/the-organics-event",
+    "gallery": [
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/f1057741-9cae-4581-9d55-95a36948b7a0_rw_1920.jpg?h=72ba6ee33b84b885e8cfa9240ddabf82",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/72fdccc8-092d-4894-bda3-961100770a86_rw_3840.jpg?h=c745b17481adc02eab7ed054af4faa29",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/ac05fc6b-d941-4333-9b6d-2b30a5f73e5c_rw_3840.jpg?h=4f9a0e7395bb2d745b8abcf3e996a2d9",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/7de0926d-b973-4fbc-a7ae-89f5624518f1_rw_3840.jpg?h=f40ede3faa2736a1d3d755e7bc40b086",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/17e2b7f7-fb4f-48a5-8b84-87a5c0c71c71_rw_3840.jpg?h=625000d060ff1bb0e9ab32610abd2749",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/b984f775-7131-4197-a29b-a36c627f6223_rw_3840.jpg?h=a7cf9155aaa579443e62e2648a4d2160",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/1cd9a5d6-93da-41a2-92f0-f6ca413fa971_rw_3840.jpg?h=38171e27e95fbe8d8cc99ef2096d47d7",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/6f880b61-568e-4e8d-903e-b0b9df56455d_rw_3840.jpg?h=0affa9480bd16ce64b722a25359fb064",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/cb81e5ab-04cb-4da4-8846-49bf2c4c887a_rw_3840.jpg?h=317d187de0ed914ec56439629fcfebcb",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/c560e4cc-1afb-4c53-bbca-ab3a4722916e_rw_3840.jpg?h=a2ba924d40f59c1bbd9f566cc9f1f4cf",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/6fb9d51b-d98f-4ddc-8c75-b5016a9801f7_rw_3840.jpg?h=7e5846944964606ffa958f955ebd8864",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/c853fcd9-b3b5-45f3-893c-5b83176c1bb7_rw_1920.jpg?h=e3446661f3053e503ae4dd5cfbb5050d",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/512e10fe-601d-4655-a182-41bf151e8b8c_rw_1920.jpg?h=26a17469273ce2b999513e4cf3a06dde",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/0028ee57-51ec-425a-af26-b57943adccc6_rw_1920.jpg?h=eac99af422bdc65374d6ce81fc64e164",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/a6905815-58d3-4477-b829-2972aca8a943_rw_1920.jpg?h=10a88430e63553df4d7ae0d2f785c46a",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/aafb3b74-997d-4f9e-9239-62c57ce6bcb0_rw_1920.jpg?h=bae8682412fe3567876c2c4b09857073",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/56cf60de-7875-4c34-b297-7201a62aadd2_rw_1920.jpg?h=5b67e077c1436415fac898b9af045fba",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/c043d6ec-5467-40a6-9084-aea9fcee0803_rw_1920.jpg?h=023790108f6aa972b0a82131ad83b7fe",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/cad0d8ee-6b2a-4bb5-bfb0-1fa4bbef3f16_rw_1920.jpg?h=8e431515ec1005d37c971e16965bac97",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/5ce4efd2-b699-4858-a3a1-d64472caa2f0_rw_1920.jpg?h=867e4911fb8f49e59be36a1c2007c7bb",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/82ad9af7-85fa-41b4-a226-a676a827df12_rw_1920.jpg?h=d2f8bfaa5451165a4c3987e275f09750",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/98b34ebb-de43-4365-9088-5338248145d4_rw_1920.jpg?h=07bb7cfb6aa994fb311906fbd3ad3dec",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/409dfb41-3dc8-4c04-88e9-149c63803d1d_rw_1920.jpg?h=ea1443b62c00c4c40d80eacdb12597c3",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/07446ca8-fc6e-4172-9f7d-4ec7f5cba95b_rw_1920.jpg?h=13a0b2da9eb9d3413c96b65f697f55f2"
+    ],
+    "cover": "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/ced7e676-346c-4056-b06c-a64b96818636_rwc_0x933x1920x1082x1920.jpg?h=aa016192d040ac2cda095a00520763e3",
+    "films": [],
+    "width": 1600,
+    "height": 900,
+    "section": "Field"
   },
   {
     "slug": "red-bull",
@@ -133,10 +485,78 @@
       "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/afca3e18-c48f-4708-964f-c1456984695c_rw_3840.jpg?h=68feced31cd544543e989f604e3276fa",
       "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/37fe1677-a3d1-4cd0-952a-4f06458ffffb_rw_3840.jpg?h=1a3f3203aa4a60237b343ae36f91d973"
     ],
-    "cover": "assets/work/red-bull.webp",
+    "cover": "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/c354038c-8edb-4002-942b-f947352d0be8_rwc_0x1256x3838x2163x3838.JPG?h=cd11eb60e767f806d47085375cbb0bef",
     "films": [],
-    "width": 1400,
-    "height": 1050
+    "width": 1600,
+    "height": 900,
+    "section": "Field"
+  },
+  {
+    "slug": "alamet-the-omen",
+    "title": "ALAMET / THE OMEN",
+    "category": "Art",
+    "year": "2024",
+    "description": "Seeing, being seen, and the repetitions through which we shape experience.",
+    "source": "https://kerimarslan.myportfolio.com/alamet-the-omen",
+    "gallery": [
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/58f24b8c-c77a-483a-8a49-9640b37202e8_rw_3840.jpg?h=f217de61cc1c98ff5cb40465aa5fccd9",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/b4bfb4ef-4ab7-44a8-83a2-510c04f624a6_rw_1920.jpg?h=db184dbfbae486a86cbe7705c3409fba"
+    ],
+    "cover": "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/8169296f-6770-4362-a830-0ed1cca4891a_rwc_0x418x1920x1082x1920.jpg?h=1b045f5382093b4bd66611ed56979d9b",
+    "films": [],
+    "width": 1600,
+    "height": 900,
+    "section": "Art"
+  },
+  {
+    "slug": "up-yukari",
+    "title": "Up",
+    "category": "Art",
+    "year": "2014",
+    "description": "Looking upwards. A photographic series beneath the night sky.",
+    "source": "https://kerimarslan.myportfolio.com/up-yukari",
+    "gallery": [
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/b1845f5f-28b5-48b0-a5b5-eb24ba17544c_rw_1200.jpg?h=23e62549873a635b15545a0959653ef9",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/c09fafb3-042a-472d-968a-98b02fa82f13_rw_1200.jpg?h=f9a780ac4c8253f60b0de672048935f9",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/278cb1f8-5b11-4e66-825a-88be4746c716_rw_1200.jpg?h=3d903b649bd52d165128c04df95d9b56",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/9d2747e4-fc86-4f84-a3e3-02573a5be646_rw_1200.jpg?h=5aeb3dc32c8a0d567ad3bf09134c802e",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/f0e1cca0-87ee-40bc-bb03-eb6bea1a0946_rw_1200.jpg?h=9534716d63c86c97d344f392053aedc6",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/0c14e81d-35b0-49ed-952b-b08c1da1dd05_rw_1200.jpg?h=373334cbb136d43187922a9d79f866d9",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/68ba2a6c-64e0-4e09-bd6a-c708c2365492_rw_1200.jpg?h=97ebbd944e384607311c45b2440fd51d",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/b1899830-0872-43d6-b3e5-dd4851d75cdb_rw_1200.jpg?h=a08107fb83313c5fc3ddb285c1bc68f0"
+    ],
+    "cover": "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/80c269fc-3a4a-4785-9a56-2baa4ea0fa87_rwc_0x531x853x480x853.jpg?h=164740798393e8ea6d070e851a5b767f",
+    "films": [],
+    "width": 1600,
+    "height": 900,
+    "section": "Art"
+  },
+  {
+    "slug": "f-a-l-l",
+    "title": "F A L L",
+    "category": "Art",
+    "year": "2014",
+    "description": "Cloud, landscape and the changing light of the Black Sea. A photographic and moving-image study.",
+    "source": "https://kerimarslan.myportfolio.com/f-a-l-l",
+    "gallery": [
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/187b6afc-3c90-409e-a900-6c3a0c98b72d_rw_1920.jpg?h=54fb6bbf1c625a8dd9cc0b6d82e9bd69",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/fe064f99-d87c-4ec9-a54c-f48e66b855bc_rw_1920.jpg?h=876f10da77a287fd98524ada1e8cbd5f",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/49af4884-01a7-4334-8712-6f102b47da49_rw_1920.jpg?h=bdbbb19ddb4a9a0dd8b38282beb1730d",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/efcd23f8-0a5c-4007-b4e5-f15099e34b4c_rw_1920.jpg?h=d9e33cf8b127f2bf3f28774c10a03f9a",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/e07abfa4-ad54-4841-8735-4629f9f02eff_rw_1920.jpg?h=0154a189de5e0709a5e730b45d19559d",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/a08a8be4-b0d9-419a-969f-9e940b901c35_rw_1920.jpg?h=f8c5d25762c1c3646cca5eca2ba539bc",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/2d4d456f-fa13-466a-8498-faa910d553ea_rw_1920.jpg?h=82422fe528cd644d17d44b5952f7e367",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/62cd2ed5-b3b3-4088-b6c1-f426106d3152_rw_1920.jpg?h=489df7aaca439670953e3e12f660847c",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/0b8d0187-6188-4ef7-83b1-159b0e833bea_rw_1920.jpg?h=16f4c5ef13602b85787760ceeafef0a6",
+      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/92845f6e-d98d-45b4-952a-a3350b2b160d_rw_1920.jpg?h=560f1c83e1c0274aa69983c4ab3ea9c4"
+    ],
+    "cover": "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/34b77e46-ab37-44bd-b549-7be19d8cbf56_carw_16x9x5120.jpg?h=22f49766ecf1e8846dba951b3f410032",
+    "films": [
+      "109235446"
+    ],
+    "width": 1600,
+    "height": 900,
+    "section": "Art"
   },
   {
     "slug": "degerli-cag",
@@ -166,166 +586,11 @@
       "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/c4029181-bdd4-4144-ae68-575dff0de981_rw_1920.jpg?h=f76d95be61cacaffa3ad264700d5b34f",
       "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/f2951704-664a-4919-9016-d49a6d08f192_rw_1200.jpeg?h=093e32b6d17b7400dc0e83ddc985b360"
     ],
-    "cover": "assets/work/degerli-cag.webp",
+    "cover": "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/b85b10d8-d6af-43da-8a67-2ac87460169e_carw_16x9x5120.jpg?h=d746a8d260f4c8f5b71eb88a24dbe101",
     "films": [],
-    "width": 1400,
-    "height": 990
-  },
-  {
-    "slug": "macka-sanat-galerisi-gonul-nuhoglu",
-    "title": "Gönül Nuhoğlu / Maçka",
-    "category": "Photography",
-    "year": "2026",
-    "description": "Exhibition photography at Maçka Sanat Galerisi.",
-    "source": "https://kerimarslan.myportfolio.com/macka-sanat-galerisi-gonul-nuhoglu",
-    "gallery": [
-      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/058ec0de-9812-431e-8c50-90e522679945_rw_1920.jpg?h=e6f24e7c9a2084a7a6110e56679b42d7",
-      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/1b96a6eb-3305-44fc-a9b4-7b665d6616a9_rw_1920.jpg?h=60ab7cbacfa608b7491952c23c6e1dac",
-      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/cbb1b741-8582-4469-8c86-7a8e17f7cc67_rw_1920.jpg?h=7bfc30c27808b3d1c54260d3c74a68e9",
-      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/4a45d7cd-6ec8-4d61-a89d-4dc75b838c86_rw_1920.jpg?h=cc26fdd071bbf5745b3f749372810756",
-      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/c42b91d9-5417-468a-9b45-8180fd93a7cc_rw_1920.jpg?h=8a3e41cdf2facd79c37f139d38f1afdc",
-      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/c0ba1463-0120-4428-8899-495c02b6d49d_rw_1920.jpg?h=d9027d3d1e353023de0dd27e605290d3"
-    ],
-    "cover": "assets/work/macka-sanat-galerisi-gonul-nuhoglu.webp",
-    "films": [],
-    "width": 1400,
-    "height": 881
-  },
-  {
-    "slug": "up-yukari",
-    "title": "Up",
-    "category": "Art",
-    "year": "2014",
-    "description": "Looking upwards. A photographic series beneath the night sky.",
-    "source": "https://kerimarslan.myportfolio.com/up-yukari",
-    "gallery": [
-      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/b1845f5f-28b5-48b0-a5b5-eb24ba17544c_rw_1200.jpg?h=23e62549873a635b15545a0959653ef9",
-      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/c09fafb3-042a-472d-968a-98b02fa82f13_rw_1200.jpg?h=f9a780ac4c8253f60b0de672048935f9",
-      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/278cb1f8-5b11-4e66-825a-88be4746c716_rw_1200.jpg?h=3d903b649bd52d165128c04df95d9b56",
-      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/9d2747e4-fc86-4f84-a3e3-02573a5be646_rw_1200.jpg?h=5aeb3dc32c8a0d567ad3bf09134c802e",
-      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/f0e1cca0-87ee-40bc-bb03-eb6bea1a0946_rw_1200.jpg?h=9534716d63c86c97d344f392053aedc6",
-      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/0c14e81d-35b0-49ed-952b-b08c1da1dd05_rw_1200.jpg?h=373334cbb136d43187922a9d79f866d9",
-      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/68ba2a6c-64e0-4e09-bd6a-c708c2365492_rw_1200.jpg?h=97ebbd944e384607311c45b2440fd51d",
-      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/b1899830-0872-43d6-b3e5-dd4851d75cdb_rw_1200.jpg?h=a08107fb83313c5fc3ddb285c1bc68f0"
-    ],
-    "cover": "assets/work/up-yukari.webp",
-    "films": [],
-    "width": 853,
-    "height": 1280
-  },
-  {
-    "slug": "samsung-teamgalaxy-withgalaxy-isbirligi",
-    "title": "Samsung / With Galaxy",
-    "category": "Photography",
-    "year": "",
-    "description": "A field collaboration with Samsung, following the textures and light of the natural world.",
-    "source": "https://kerimarslan.myportfolio.com/samsung-teamgalaxy-withgalaxy-isbirligi",
-    "gallery": [
-      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/3f9af72d-e5ab-4cf2-92dc-03f811b75a9c_rw_1920.jpg?h=4e3c386b5afeb1f2e94c4f543db6df4b",
-      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/9806de06-d691-4e15-9355-d6b69581c9bf_rw_1920.jpg?h=e607066f5c0447221d6a1498ef0bd344",
-      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/1d3c04d4-f720-4b0d-ab4a-c7eeb203b405_rw_3840.jpg?h=615c314c235c8eb89333deb2405aba78",
-      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/d7541e42-9e13-4095-bfb6-4b323d4cc3c6_rw_3840.jpg?h=49da3d0ecbae7a2f1f8d30e6a9eecc37",
-      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/35ddf4fe-eb67-464e-82a8-ad3841c5bea0_rw_1920.jpg?h=09156e776c63e144e44d73627f4a0c7a",
-      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/983afd18-e639-4288-b994-e372fab41b69_rw_1920.jpg?h=66e7734b5aad6a4590d9b23f93c2f558",
-      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/ae4aba79-32c1-46d2-b45a-7d774dc2e7cd_rw_1920.jpg?h=ab67725a9e95326346db04fa981443ff",
-      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/e1421792-83e9-4c8c-8132-61d1a0798d0e_rw_1920.jpg?h=37642b8ffaca5c3d5550884f7ca89270",
-      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/27cd8180-7397-400b-b9f2-d8e4ba3f3897_rw_1920.jpg?h=36fe8236543e11aa78a387a9022b736d",
-      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/4a47b2b9-fe43-43b3-97d8-13d1178e62f7_rw_1920.jpg?h=9f8b050ccaabeecbd7162f5f54b93383",
-      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/0c5f292b-6258-4048-96d1-49f5cdbb1c6b_rw_1920.jpg?h=199e2cf0950adb74049a0879215c34b7",
-      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/50d42fe6-cd75-4eaf-bf68-9b2915573328_rw_1920.jpg?h=14217568418155400388b0c8df1bd7b2",
-      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/b503d326-825a-4c56-911a-2f9322614e62_rw_1920.jpg?h=e9c22795cf2c68760b8c05018e85d296"
-    ],
-    "cover": "assets/work/samsung-teamgalaxy-withgalaxy-isbirligi.webp",
-    "films": [],
-    "width": 1400,
-    "height": 788
-  },
-  {
-    "slug": "rolex",
-    "title": "Rolex",
-    "category": "Photography",
-    "year": "",
-    "description": "Light, metal and the precise character of an object.",
-    "source": "https://kerimarslan.myportfolio.com/rolex",
-    "gallery": [
-      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/c1624587-7248-4513-a7b5-efd401459bd6_rw_1920.jpg?h=9a6759860b3c336cfc1d5118186badb0",
-      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/f213fa65-b553-4cca-910c-f906fc6ef819_rw_1920.jpg?h=69b29d8c5744b1956392deac0a751feb",
-      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/71b5f54f-7a18-4dac-a1eb-0f6c39810aa0_rw_1920.jpg?h=2ec97280c144fd0afc062d3d0fa886d6",
-      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/92c04e7a-8707-41c0-b115-8426b62ecb86_rw_1920.jpg?h=42e0e6624f79fcf5c1dc850f03bbfc84",
-      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/bfe628e2-d2a8-495b-9a07-72a530803de2_rw_1920.jpg?h=42c9fc36fb0e61a15d2ff314ad6aeb17",
-      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/fa27eb0f-fafa-4b71-bd53-915b264f65cf_rw_1920.jpg?h=0955eed4dd7a6a5e1e794afbf6b45585",
-      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/f2bc454e-9482-4f0b-b3d7-82a48e008564_rw_3840.jpg?h=ca37f13024fe1b52ec85a4e7162e0d79",
-      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/eaa7030a-641f-4737-a55c-6d18e0cc8569_rw_1920.jpg?h=5f8488770b62273de5946663da096457"
-    ],
-    "cover": "assets/work/rolex.webp",
-    "films": [],
-    "width": 1400,
-    "height": 1400
-  },
-  {
-    "slug": "nelumbo-studios",
-    "title": "Arif Çekderi / Nelumbo",
-    "category": "Photography",
-    "year": "2026",
-    "description": "Sculpture photography for Nelumbo Studios.",
-    "source": "https://kerimarslan.myportfolio.com/nelumbo-studios",
-    "gallery": [
-      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/c08549c5-caee-499c-bb39-8b93490f2d2d_rw_1920.jpg?h=386372f4fd350711eb5afc5677417631",
-      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/f18237e4-149d-42aa-979b-2f17b0e351bd_rw_1920.jpg?h=a691d9c671c2744be7ce5e0f592edc10",
-      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/5a3c258d-8a35-40c9-a731-2c6073f6b564_rw_1920.jpg?h=3c99d46514d63ce4ab499e7217da2e75",
-      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/e6a759e1-259e-495e-acf5-4b67e2bbdbed_rw_1920.jpg?h=589cc6e6f4fb46bf7ddfcdda218f90a9",
-      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/a378506c-b9dc-4229-9f88-1f540b368a41_rw_1920.jpg?h=90777da6f61f3df885838e85d9121dbf",
-      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/4cb8a16b-1002-47fa-a6a0-3edfc61908ba_rw_1920.jpg?h=4e2c2134b05cc1ddd2e0f378fb2d6591",
-      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/8b03d2a8-edc2-472f-b9a5-bf775cab1b23_rw_1920.jpg?h=61573851ce113b488a0770929d3c1596",
-      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/dd0b93f8-8354-485b-abb4-a1b5b0aa4748_rw_1920.jpg?h=2d3da7cb9c76b2c0136468665fa2798c",
-      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/9e4798da-9ab2-455f-a5ab-166a52d778b7_rw_1920.jpg?h=1de96a69e56015d1d4accd24fc18b698",
-      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/5c0a1174-5cfb-4ac8-b2fc-10f1ed085a4e_rw_1920.jpg?h=049defb374e1088838c75018c06d4336",
-      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/69a71f06-3395-4a66-9237-0ed8ae3f17bc_rw_1920.jpg?h=8bf6a4b02328a474a9b10e97f9003bd3",
-      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/c38a3786-92db-4abc-8c38-adf14fdc322d_rw_1920.jpg?h=5b27007103cdc8ad61c29c1e889037b5",
-      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/bff336da-5f0f-498b-b30e-57dc1f6bb7aa_rw_1920.jpg?h=c86558ec9ae96cbfb01a456067c01b38"
-    ],
-    "cover": "assets/work/nelumbo-studios.webp",
-    "films": [],
-    "width": 1120,
-    "height": 1400
-  },
-  {
-    "slug": "the-organics-event",
-    "title": "The ORGANICS",
-    "category": "Photography",
-    "year": "",
-    "description": "People, encounters and the atmosphere of a live event.",
-    "source": "https://kerimarslan.myportfolio.com/the-organics-event",
-    "gallery": [
-      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/f1057741-9cae-4581-9d55-95a36948b7a0_rw_1920.jpg?h=72ba6ee33b84b885e8cfa9240ddabf82",
-      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/72fdccc8-092d-4894-bda3-961100770a86_rw_3840.jpg?h=c745b17481adc02eab7ed054af4faa29",
-      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/ac05fc6b-d941-4333-9b6d-2b30a5f73e5c_rw_3840.jpg?h=4f9a0e7395bb2d745b8abcf3e996a2d9",
-      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/7de0926d-b973-4fbc-a7ae-89f5624518f1_rw_3840.jpg?h=f40ede3faa2736a1d3d755e7bc40b086",
-      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/17e2b7f7-fb4f-48a5-8b84-87a5c0c71c71_rw_3840.jpg?h=625000d060ff1bb0e9ab32610abd2749",
-      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/b984f775-7131-4197-a29b-a36c627f6223_rw_3840.jpg?h=a7cf9155aaa579443e62e2648a4d2160",
-      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/1cd9a5d6-93da-41a2-92f0-f6ca413fa971_rw_3840.jpg?h=38171e27e95fbe8d8cc99ef2096d47d7",
-      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/6f880b61-568e-4e8d-903e-b0b9df56455d_rw_3840.jpg?h=0affa9480bd16ce64b722a25359fb064",
-      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/cb81e5ab-04cb-4da4-8846-49bf2c4c887a_rw_3840.jpg?h=317d187de0ed914ec56439629fcfebcb",
-      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/c560e4cc-1afb-4c53-bbca-ab3a4722916e_rw_3840.jpg?h=a2ba924d40f59c1bbd9f566cc9f1f4cf",
-      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/6fb9d51b-d98f-4ddc-8c75-b5016a9801f7_rw_3840.jpg?h=7e5846944964606ffa958f955ebd8864",
-      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/c853fcd9-b3b5-45f3-893c-5b83176c1bb7_rw_1920.jpg?h=e3446661f3053e503ae4dd5cfbb5050d",
-      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/512e10fe-601d-4655-a182-41bf151e8b8c_rw_1920.jpg?h=26a17469273ce2b999513e4cf3a06dde",
-      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/0028ee57-51ec-425a-af26-b57943adccc6_rw_1920.jpg?h=eac99af422bdc65374d6ce81fc64e164",
-      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/a6905815-58d3-4477-b829-2972aca8a943_rw_1920.jpg?h=10a88430e63553df4d7ae0d2f785c46a",
-      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/aafb3b74-997d-4f9e-9239-62c57ce6bcb0_rw_1920.jpg?h=bae8682412fe3567876c2c4b09857073",
-      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/56cf60de-7875-4c34-b297-7201a62aadd2_rw_1920.jpg?h=5b67e077c1436415fac898b9af045fba",
-      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/c043d6ec-5467-40a6-9084-aea9fcee0803_rw_1920.jpg?h=023790108f6aa972b0a82131ad83b7fe",
-      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/cad0d8ee-6b2a-4bb5-bfb0-1fa4bbef3f16_rw_1920.jpg?h=8e431515ec1005d37c971e16965bac97",
-      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/5ce4efd2-b699-4858-a3a1-d64472caa2f0_rw_1920.jpg?h=867e4911fb8f49e59be36a1c2007c7bb",
-      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/82ad9af7-85fa-41b4-a226-a676a827df12_rw_1920.jpg?h=d2f8bfaa5451165a4c3987e275f09750",
-      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/98b34ebb-de43-4365-9088-5338248145d4_rw_1920.jpg?h=07bb7cfb6aa994fb311906fbd3ad3dec",
-      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/409dfb41-3dc8-4c04-88e9-149c63803d1d_rw_1920.jpg?h=ea1443b62c00c4c40d80eacdb12597c3",
-      "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/07446ca8-fc6e-4172-9f7d-4ec7f5cba95b_rw_1920.jpg?h=13a0b2da9eb9d3413c96b65f697f55f2"
-    ],
-    "cover": "assets/work/the-organics-event.webp",
-    "films": [],
-    "width": 1400,
-    "height": 933
+    "width": 1600,
+    "height": 900,
+    "section": "Art"
   },
   {
     "slug": "girvak-fellow",
@@ -340,7 +605,8 @@
       "1210706446"
     ],
     "width": 295,
-    "height": 166
+    "height": 166,
+    "section": "Field"
   },
   {
     "slug": "dyson",
@@ -355,7 +621,8 @@
       "260897630"
     ],
     "width": 640,
-    "height": 360
+    "height": 360,
+    "section": "Field"
   },
   {
     "slug": "grundig",
@@ -370,7 +637,8 @@
       "240019899"
     ],
     "width": 640,
-    "height": 360
+    "height": 360,
+    "section": "Field"
   },
   {
     "slug": "mix-festival",
@@ -385,6 +653,7 @@
       "260906760"
     ],
     "width": 640,
-    "height": 360
+    "height": 360,
+    "section": "Field"
   }
 ]

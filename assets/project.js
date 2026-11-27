@@ -36,10 +36,15 @@ async function renderProject() {
     return;
   }
   currentTitle = project.title;
+  const sectionHref = `./?section=${project.section.toLowerCase()}#work`;
+  document.querySelector('.project-intro > .text-link').href = sectionHref;
+  document.querySelector('.project-intro > .text-link').textContent = `Back to ${project.section.toUpperCase()}`;
+  document.querySelector('.project-footer > a').href = sectionHref;
+  document.querySelector('.project-footer > a').textContent = `All ${project.section.toUpperCase()} work`;
   document.title = `${project.title} — Kerim Arslan`;
   document.querySelector('meta[name="description"]').content = project.description;
   document.getElementById('project-title').textContent = project.title;
-  document.getElementById('project-meta').textContent = [project.category, project.year].filter(Boolean).join(' / ');
+  document.getElementById('project-meta').textContent = [project.section, project.year].filter(Boolean).join(' / ');
   document.getElementById('project-description').textContent = project.description;
   const media = document.getElementById('project-media');
   for (const id of project.films) {
@@ -71,7 +76,8 @@ async function renderProject() {
   details.append(make('p', '', `Selected from ${project.category.toLowerCase()} work.`));
   const original = make('a', '', 'View original project'); original.href = project.source; original.target = '_blank'; original.rel = 'noopener noreferrer';
   const originalText = make('p'); originalText.append(original); details.append(originalText);
-  const next = projects[(projects.indexOf(project) + 1) % projects.length];
+  const sectionProjects = projects.filter(item => item.section === project.section);
+  const next = sectionProjects[(sectionProjects.indexOf(project) + 1) % sectionProjects.length];
   const nextArea = document.getElementById('next-project'); nextArea.append(make('p', '', 'Next project'));
   const nextLink = make('a', '', next.title); nextLink.href = `project.html?slug=${encodeURIComponent(next.slug)}`; nextArea.append(nextLink);
 }

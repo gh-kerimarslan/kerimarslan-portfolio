@@ -2,46 +2,46 @@
 
 **Creating, Curating, Capturing.**
 
-An English-first portfolio across art, photography and film. First visual preview for kerimarslan.com.tr.
+English-first portfolio development for kerimarslan.com.tr.
 
-## Preview contents
+## Current preview / R02
 
-- An image-led homepage grounded in 18 years of photographic experience.
-- A statement based on the artist's view that a photograph is a way of saying: **this exists**.
-- A curated initial selection of 16 projects, with equal navigation for art, photography and film.
-- Category filters, individual project pages, accessible photograph viewing and on-demand Vimeo playback.
-- About, Nelumbo Studios, IM Production / Being Present, and contact sections.
+The main navigation follows the artist's original hierarchy: **STUDIO / FIELD / ART / ABOUT**. FIELD opens by default. The original 7 STUDIO, 12 FIELD and 4 ART projects retain their existing titles and sequence. Four additional IM Production films appear in FIELD.
 
-The selection and copy are a first editorial proposal. Exact project credits and final texts require artist review. No direct client relationship is inferred from a pictured brand or product.
+Photography and film remain media within these contexts. They do not replace the original categories.
 
-## Local development
+The homepage introduction is compact. The proposed biography has two sentences. The final Nelumbo Studios / IM Production panels and contact footer are preserved from R01.
 
-No dependency installation or framework build is required:
+## Development
+
+`development` contains the review preview. `main` is reserved for reviewed releases. The preview is published through GitHub Pages from the root of `development`; the personal custom domain is configured separately when the site is ready.
+
+No installation or framework build is required:
 
 ```sh
 python3 -m http.server 8000
 ```
 
-Open http://localhost:8000. From the repository root, regenerate the homepage project cards after editing the collection:
+After editing `content/projects.json`, regenerate the homepage project list:
 
 ```sh
 python3 scripts/build_index.py
 ```
 
-## Structure
+## Content
 
-- `index.html`: homepage with a static, accessible project list.
-- `project.html`: individual project shell, populated from the collection.
-- `assets/styles.css`, `assets/site.js`, `assets/project.js`: responsive design and interactions.
-- `content/projects.json`: the initial curated selection, descriptions and source references.
-- `content/asset-sources.json`: image provenance for local optimized cover images.
-- `content/archive-inventory.json`: source inventory of 32 pages from the previous portfolio.
-- `docs/content-checklist.md`: editorial and production checklist.
+- `content/site-structure.json`: original navigation, default section and source project sequence.
+- `content/projects.json`: project selection, titles, source references, galleries and film IDs.
+- `content/archive-inventory.json`: 32 source pages from the old portfolio.
+- `content/asset-sources.json`: provenance for locally prepared cover derivatives.
+- `docs/preview-r02.md`: latest editorial direction.
 
-Cover images and the Instrument Sans font are served locally. Interior project galleries currently reference the artist's original Adobe Portfolio CDN; the corresponding downloaded web assets are preserved separately. Before leaving Adobe, localize the approved gallery selection and confirm all film links. The archive's full-resolution masters and video sources are not stored in Git.
+The restored original covers and interior galleries currently reference the artist's Adobe Portfolio CDN. Downloaded web assets are preserved separately. Localize the final approved selection before ending the Adobe service. The full-resolution photo masters and source videos are not stored in Git.
 
-`development` contains the review preview; `main` is reserved for reviewed releases. The custom domain is configured separately when the site is ready. Preview pages carry `noindex` and the robots file disallows crawling.
+Detailed personal credits, the two-sentence biography and final project text remain subject to artist review. No direct client relationship is inferred from a pictured brand or product.
+
+Preview pages carry `noindex`; robots.txt disallows crawling.
 
 ## Rights
 
-Photography, films, artworks and written material remain the property of their respective rights holders. This repository grants no reuse rights to these materials. Instrument Sans is distributed under the SIL Open Font License; see `assets/fonts/OFL.txt`.
+Photography, films, artworks and written material remain the property of their respective rights holders. No reuse rights are granted. Instrument Sans is distributed under the SIL Open Font License; see `assets/fonts/OFL.txt`.

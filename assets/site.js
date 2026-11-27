@@ -1,15 +1,30 @@
 'use strict';
-const filterButtons = [...document.querySelectorAll('[data-filter]')];
+const links = [...document.querySelectorAll('[data-section-link]')];
 const cards = [...document.querySelectorAll('.work-card')];
-const grid = document.getElementById('work-grid');
+const title = document.getElementById('work-title');
 const count = document.getElementById('work-count');
-for (const button of filterButtons) {
-  button.addEventListener('click', () => {
-    const category = button.dataset.filter;
-    for (const other of filterButtons) other.setAttribute('aria-pressed', String(other === button));
-    for (const card of cards) card.hidden = category !== 'All' && card.dataset.category !== category;
-    grid.classList.toggle('is-filtered', category !== 'All');
-    const n = cards.filter(card => !card.hidden).length;
-    count.textContent = `${n} ${n === 1 ? 'project' : 'projects'}`;
+const validSections = ['Studio', 'Field', 'Art'];
+function readSection() {
+  const value = new URLSearchParams(location.search).get('section')?.toLowerCase();
+  return validSections.find(section => section.toLowerCase() === value) || 'Field';
+}
+function showSection(section) {
+  for (const card of cards) card.hidden = card.dataset.section !== section;
+  for (const link of links) {
+    if (link.dataset.sectionLink === section) link.setAttribute('aria-current', 'page');
+    else link.removeAttribute('aria-current');
+  }
+  title.textContent = section.toUpperCase();
+  const n = cards.filter(card => !card.hidden).length;
+  count.textContent = `${n} ${n === 1 ? 'project' : 'projects'}`;
+}
+for (const link of links) {
+  link.addEventListener('click', event => {
+    event.preventDefault();
+    history.pushState({}, '', link.href);
+    showSection(link.dataset.sectionLink);
+    document.getElementById('work').scrollIntoView();
   });
 }
+window.addEventListener('popstate', () => showSection(readSection()));
+showSection(readSection());
