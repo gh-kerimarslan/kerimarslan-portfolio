@@ -72,28 +72,36 @@
     "derivative": "WebP, fit within 1400px, no crop"
   },
   {
-    "file": "assets/work/girvak-fellow.webp",
-    "source_image_url": "https://i.vimeocdn.com/video/2180702181-6bdcae57b4fb596a7fea96ded6003ba59850a58d3007958598c675eb2497c2d3-d_295x166?region=us",
+    "file": "assets/work/girvak-fellow-hd.webp",
+    "source_image_url": "https://i.vimeocdn.com/video/2180702181-6bdcae57b4fb596a7fea96ded6003ba59850a58d3007958598c675eb2497c2d3-d?region=us",
     "source_page_url": "https://improduction.co/",
-    "derivative": "WebP, fit within 1400px, no crop"
+    "derivative": "Native HD poster, fit within 1920px, WebP quality 90, no crop, no upscale",
+    "width": 1920,
+    "height": 1080
   },
   {
-    "file": "assets/work/dyson.webp",
-    "source_image_url": "https://i.vimeocdn.com/video/689761300-220e3d9c78081bbbc02fd7b27e6ccdf04550eff2bd0d106e48c477a89c58aecc-d_640?region=us",
+    "file": "assets/work/dyson-hd.webp",
+    "source_image_url": "https://i.vimeocdn.com/video/689761300-220e3d9c78081bbbc02fd7b27e6ccdf04550eff2bd0d106e48c477a89c58aecc-d?region=us",
     "source_page_url": "https://improduction.co/",
-    "derivative": "WebP, fit within 1400px, no crop"
+    "derivative": "Native HD poster, fit within 1920px, WebP quality 90, no crop, no upscale",
+    "width": 1920,
+    "height": 1080
   },
   {
-    "file": "assets/work/grundig.webp",
-    "source_image_url": "https://i.vimeocdn.com/video/663246913-9e1a2a119f218475ab231edf6c80201f0163567372692351cffb64a5663d140b-d_640?region=us",
+    "file": "assets/work/grundig-hd.webp",
+    "source_image_url": "https://i.vimeocdn.com/video/663246913-9e1a2a119f218475ab231edf6c80201f0163567372692351cffb64a5663d140b-d?region=us",
     "source_page_url": "https://improduction.co/",
-    "derivative": "WebP, fit within 1400px, no crop"
+    "derivative": "Native HD poster, fit within 1920px, WebP quality 90, no crop, no upscale",
+    "width": 1920,
+    "height": 1080
   },
   {
-    "file": "assets/work/mix-festival.webp",
-    "source_image_url": "https://i.vimeocdn.com/video/689762826-18e23bdb898872b8c6472b1a19cf183ea228c07c9c26e08ab8fe8ca5a1572ac1-d_640?region=us",
+    "file": "assets/work/mix-festival-hd.webp",
+    "source_image_url": "https://i.vimeocdn.com/video/689762826-18e23bdb898872b8c6472b1a19cf183ea228c07c9c26e08ab8fe8ca5a1572ac1-d?region=us",
     "source_page_url": "https://improduction.co/",
-    "derivative": "WebP, fit within 1400px, no crop"
+    "derivative": "Native HD poster, fit within 1920px, WebP quality 90, no crop, no upscale",
+    "width": 1920,
+    "height": 1080
   },
   {
     "file": "assets/hero.webp",
