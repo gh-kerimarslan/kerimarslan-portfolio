@@ -4,7 +4,7 @@
 
 ## Layout
 
-Large, single-column covers and project photographs. Full image proportions are preserved. Covers are limited to 78% of the desktop viewport height and 74% on small screens; project photographs use 80% and 76% respectively. Images are not stretched past their intrinsic width. The original Studio / Field / Art categories and project order remain intact.
+Large, single-column covers and project photographs. Full image proportions are preserved. Desktop covers reserve 16rem for the compact masthead, heading and caption; small-screen covers are limited to 74% of viewport height. Project photographs use 80% and 76% respectively. Images are not stretched past their intrinsic width. The original Studio / Field / Art categories and project order remain intact.
 
 Use red only as a small navigation and focus accent for this iteration. Preserve the final company panels and contact section. This is a colour trial, not a final identity decision.
 
