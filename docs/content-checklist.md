@@ -7,6 +7,7 @@
 - Highlight Kerim Arslan's **18 years of photographic experience** through selected projects and sustained collaborations.
 - Present the relationship to Nelumbo Studios and IM Production clearly.
 - Associate **Being Present.** with IM Production's event photography and film approach.
+- Launch in **English first**. A later Turkish edition can be considered separately.
 
 ## Needed for the first complete design
 
@@ -14,7 +15,7 @@
 2. **Films:** final public Vimeo or YouTube links, preferred posters, and Kerim Arslan's exact role on each film.
 3. **Project credits:** year, collaborators, production company and confirmed personal role. A pictured brand or product must not automatically be treated as a direct client relationship.
 4. **Identity assets:** approved signature or logo in SVG/PDF/AI when available, a current portrait, and confirmed public contact details.
-5. **Language:** choose English, Turkish or both. The structural draft currently uses English; translation has not been approved.
+5. **Language:** English first, confirmed by the artist. Final English project copy and biography need review.
 6. **Visual direction:** two or three examples of sites or editorial treatments the artist likes, if available. The first scaffold's layout and palette are exploratory.
 
 ## Already available
@@ -30,6 +31,6 @@
 - Replace web copies with higher-resolution source photographs where needed. Master photos and video files remain outside Git.
 - Review responsive layout, keyboard operation, film playback and image proportions.
 - Approve biography and company descriptions for public use.
-- Decide on the language and review translations.
+- Review the final English copy.
 - Remove development indexing restrictions.
 - Configure the custom domain and HTTPS after the release is ready. Preserve email DNS records.
