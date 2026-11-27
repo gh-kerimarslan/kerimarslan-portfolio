@@ -1,0 +1,26 @@
+[
+  {
+    "file": "assets/alamet.webp",
+    "source_image_url": "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/58f24b8c-c77a-483a-8a49-9640b37202e8_rw_3840.jpg?h=f217de61cc1c98ff5cb40465aa5fccd9",
+    "source_page_url": "https://kerimarslan.myportfolio.com/alamet-the-omen",
+    "derivative": "Resized to fit 1600px; WebP quality 88; no crop",
+    "width": 1600,
+    "height": 607
+  },
+  {
+    "file": "assets/patek-philippe.webp",
+    "source_image_url": "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/f9f74a12-ae18-404b-a58b-4ef566c31386_rw_1920.jpg?h=574d2474a1b51bd7931e68720e46a66a",
+    "source_page_url": "https://kerimarslan.myportfolio.com/patek-philippe",
+    "derivative": "Resized to fit 1600px; WebP quality 88; no crop",
+    "width": 1600,
+    "height": 1600
+  },
+  {
+    "file": "assets/fall.webp",
+    "source_image_url": "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/187b6afc-3c90-409e-a900-6c3a0c98b72d_rw_1920.jpg?h=54fb6bbf1c625a8dd9cc0b6d82e9bd69",
+    "source_page_url": "https://kerimarslan.myportfolio.com/f-a-l-l",
+    "derivative": "Resized to fit 1600px; WebP quality 88; no crop",
+    "width": 1600,
+    "height": 1067
+  }
+]

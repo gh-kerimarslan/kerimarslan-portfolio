@@ -1,0 +1,14 @@
+.DS_Store
+Thumbs.db
+.env
+.env.*
+!.env.example
+node_modules/
+__pycache__/
+*.zip
+*.psd
+*.tif
+*.tiff
+*.mov
+*.mp4
+private/
