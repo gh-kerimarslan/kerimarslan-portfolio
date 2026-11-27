@@ -2,28 +2,46 @@
 
 **Creating, Curating, Capturing.**
 
-Art, photography and film portfolio. Initial development scaffold for kerimarslan.com.tr.
+An English-first portfolio across art, photography and film. First visual preview for kerimarslan.com.tr.
 
-## Development
+## Preview contents
 
-The `development` branch contains the working draft. `main` is reserved for reviewed releases.
+- An image-led homepage grounded in 18 years of photographic experience.
+- A statement based on the artist's view that a photograph is a way of saying: **this exists**.
+- A curated initial selection of 16 projects, with equal navigation for art, photography and film.
+- Category filters, individual project pages, accessible photograph viewing and on-demand Vimeo playback.
+- About, Nelumbo Studios, IM Production / Being Present, and contact sections.
 
-No installation or build step is required. From the repository directory:
+The selection and copy are a first editorial proposal. Exact project credits and final texts require artist review. No direct client relationship is inferred from a pictured brand or product.
+
+## Local development
+
+No dependency installation or framework build is required:
 
 ```sh
 python3 -m http.server 8000
 ```
 
-Open http://localhost:8000. The draft contains three equal sections and one film player that loads only on request.
+Open http://localhost:8000. From the repository root, regenerate the homepage project cards after editing the collection:
 
-## Files
+```sh
+python3 scripts/build_index.py
+```
 
-- `index.html`, `assets/styles.css`, `assets/site.js`: first structure and interactions.
-- `assets/*.webp`: optimized derivatives of the artist's published photographs.
-- `content/archive-inventory.json`: 32 public pages from the existing portfolio, with image and film source references. This is a source inventory, not a final project selection.
-- `content/asset-sources.json`: provenance for the draft images.
-- `docs/content-checklist.md`: materials and editorial decisions needed for the new site.
+## Structure
 
-The draft currently carries `noindex`. Domain configuration and GitHub Pages deployment are not enabled by this scaffold. Production launch requires a final content selection, confirmed credits, language review, removal of draft indexing restrictions, and domain configuration.
+- `index.html`: homepage with a static, accessible project list.
+- `project.html`: individual project shell, populated from the collection.
+- `assets/styles.css`, `assets/site.js`, `assets/project.js`: responsive design and interactions.
+- `content/projects.json`: the initial curated selection, descriptions and source references.
+- `content/asset-sources.json`: image provenance for local optimized cover images.
+- `content/archive-inventory.json`: source inventory of 32 pages from the previous portfolio.
+- `docs/content-checklist.md`: editorial and production checklist.
 
-All photography, films, artworks and written material remain the property of their respective rights holders. No permission to reuse these materials is granted by this repository.
+Cover images and the Instrument Sans font are served locally. Interior project galleries currently reference the artist's original Adobe Portfolio CDN; the corresponding downloaded web assets are preserved separately. Before leaving Adobe, localize the approved gallery selection and confirm all film links. The archive's full-resolution masters and video sources are not stored in Git.
+
+`development` contains the review preview; `main` is reserved for reviewed releases. The custom domain is configured separately when the site is ready. Preview pages carry `noindex` and the robots file disallows crawling.
+
+## Rights
+
+Photography, films, artworks and written material remain the property of their respective rights holders. This repository grants no reuse rights to these materials. Instrument Sans is distributed under the SIL Open Font License; see `assets/fonts/OFL.txt`.

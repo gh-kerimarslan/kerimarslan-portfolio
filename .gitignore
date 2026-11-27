@@ -12,3 +12,6 @@ __pycache__/
 *.mov
 *.mp4
 private/
+
+dist/
+.openai/hosting.json

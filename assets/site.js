@@ -1,12 +1,15 @@
 'use strict';
-
-const playButton = document.getElementById('play-film');
-playButton?.addEventListener('click', () => {
-  const frame = document.createElement('iframe');
-  frame.src = 'https://player.vimeo.com/video/109235446?title=0&byline=0&portrait=0&autoplay=1';
-  frame.title = 'F A L L — Kerim Arslan, 2014';
-  frame.allow = 'autoplay; fullscreen; picture-in-picture';
-  frame.allowFullscreen = true;
-  document.getElementById('film-player').replaceChildren(frame);
-  frame.focus();
-});
+const filterButtons = [...document.querySelectorAll('[data-filter]')];
+const cards = [...document.querySelectorAll('.work-card')];
+const grid = document.getElementById('work-grid');
+const count = document.getElementById('work-count');
+for (const button of filterButtons) {
+  button.addEventListener('click', () => {
+    const category = button.dataset.filter;
+    for (const other of filterButtons) other.setAttribute('aria-pressed', String(other === button));
+    for (const card of cards) card.hidden = category !== 'All' && card.dataset.category !== category;
+    grid.classList.toggle('is-filtered', category !== 'All');
+    const n = cards.filter(card => !card.hidden).length;
+    count.textContent = `${n} ${n === 1 ? 'project' : 'projects'}`;
+  });
+}

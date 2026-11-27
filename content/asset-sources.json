@@ -1,26 +1,104 @@
 [
   {
-    "file": "assets/alamet.webp",
+    "file": "assets/work/alamet-the-omen.webp",
     "source_image_url": "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/58f24b8c-c77a-483a-8a49-9640b37202e8_rw_3840.jpg?h=f217de61cc1c98ff5cb40465aa5fccd9",
     "source_page_url": "https://kerimarslan.myportfolio.com/alamet-the-omen",
-    "derivative": "Resized to fit 1600px; WebP quality 88; no crop",
-    "width": 1600,
-    "height": 607
+    "derivative": "WebP, fit within 1400px, no crop"
   },
   {
-    "file": "assets/patek-philippe.webp",
+    "file": "assets/work/patek-philippe.webp",
     "source_image_url": "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/f9f74a12-ae18-404b-a58b-4ef566c31386_rw_1920.jpg?h=574d2474a1b51bd7931e68720e46a66a",
     "source_page_url": "https://kerimarslan.myportfolio.com/patek-philippe",
-    "derivative": "Resized to fit 1600px; WebP quality 88; no crop",
-    "width": 1600,
-    "height": 1600
+    "derivative": "WebP, fit within 1400px, no crop"
   },
   {
-    "file": "assets/fall.webp",
+    "file": "assets/work/anit-agaclar-tabiatin-sessiz-taniklari.webp",
+    "source_image_url": "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/b04eaa37-57b8-4fff-a6ea-870606d069a3_rw_3840.jpg?h=5188565731eb03cf523cb053412b4fc9",
+    "source_page_url": "https://kerimarslan.myportfolio.com/anit-agaclar-tabiatin-sessiz-taniklari",
+    "derivative": "WebP, fit within 1400px, no crop"
+  },
+  {
+    "file": "assets/work/f-a-l-l.webp",
     "source_image_url": "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/187b6afc-3c90-409e-a900-6c3a0c98b72d_rw_1920.jpg?h=54fb6bbf1c625a8dd9cc0b6d82e9bd69",
     "source_page_url": "https://kerimarslan.myportfolio.com/f-a-l-l",
-    "derivative": "Resized to fit 1600px; WebP quality 88; no crop",
-    "width": 1600,
-    "height": 1067
+    "derivative": "WebP, fit within 1400px, no crop"
+  },
+  {
+    "file": "assets/work/red-bull.webp",
+    "source_image_url": "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/ecb6a512-16b2-4ff4-af20-e69070efe6ba_rw_1920.jpg?h=7217c5081bb8fb4682cdaff29deafdfb",
+    "source_page_url": "https://kerimarslan.myportfolio.com/red-bull",
+    "derivative": "WebP, fit within 1400px, no crop"
+  },
+  {
+    "file": "assets/work/degerli-cag.webp",
+    "source_image_url": "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/8305f258-99fb-4e5f-85e6-9a39c70caaee_rw_1920.jpg?h=4521c9d04efaf77a6fb9668aafd927d6",
+    "source_page_url": "https://kerimarslan.myportfolio.com/degerli-cag",
+    "derivative": "WebP, fit within 1400px, no crop"
+  },
+  {
+    "file": "assets/work/macka-sanat-galerisi-gonul-nuhoglu.webp",
+    "source_image_url": "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/058ec0de-9812-431e-8c50-90e522679945_rw_1920.jpg?h=e6f24e7c9a2084a7a6110e56679b42d7",
+    "source_page_url": "https://kerimarslan.myportfolio.com/macka-sanat-galerisi-gonul-nuhoglu",
+    "derivative": "WebP, fit within 1400px, no crop"
+  },
+  {
+    "file": "assets/work/up-yukari.webp",
+    "source_image_url": "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/b1845f5f-28b5-48b0-a5b5-eb24ba17544c_rw_1200.jpg?h=23e62549873a635b15545a0959653ef9",
+    "source_page_url": "https://kerimarslan.myportfolio.com/up-yukari",
+    "derivative": "WebP, fit within 1400px, no crop"
+  },
+  {
+    "file": "assets/work/samsung-teamgalaxy-withgalaxy-isbirligi.webp",
+    "source_image_url": "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/1d3c04d4-f720-4b0d-ab4a-c7eeb203b405_rw_3840.jpg?h=615c314c235c8eb89333deb2405aba78",
+    "source_page_url": "https://kerimarslan.myportfolio.com/samsung-teamgalaxy-withgalaxy-isbirligi",
+    "derivative": "WebP, fit within 1400px, no crop"
+  },
+  {
+    "file": "assets/work/rolex.webp",
+    "source_image_url": "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/c1624587-7248-4513-a7b5-efd401459bd6_rw_1920.jpg?h=9a6759860b3c336cfc1d5118186badb0",
+    "source_page_url": "https://kerimarslan.myportfolio.com/rolex",
+    "derivative": "WebP, fit within 1400px, no crop"
+  },
+  {
+    "file": "assets/work/nelumbo-studios.webp",
+    "source_image_url": "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/c08549c5-caee-499c-bb39-8b93490f2d2d_rw_1920.jpg?h=386372f4fd350711eb5afc5677417631",
+    "source_page_url": "https://kerimarslan.myportfolio.com/nelumbo-studios",
+    "derivative": "WebP, fit within 1400px, no crop"
+  },
+  {
+    "file": "assets/work/the-organics-event.webp",
+    "source_image_url": "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/72fdccc8-092d-4894-bda3-961100770a86_rw_3840.jpg?h=c745b17481adc02eab7ed054af4faa29",
+    "source_page_url": "https://kerimarslan.myportfolio.com/the-organics-event",
+    "derivative": "WebP, fit within 1400px, no crop"
+  },
+  {
+    "file": "assets/work/girvak-fellow.webp",
+    "source_image_url": "https://i.vimeocdn.com/video/2180702181-6bdcae57b4fb596a7fea96ded6003ba59850a58d3007958598c675eb2497c2d3-d_295x166?region=us",
+    "source_page_url": "https://improduction.co/",
+    "derivative": "WebP, fit within 1400px, no crop"
+  },
+  {
+    "file": "assets/work/dyson.webp",
+    "source_image_url": "https://i.vimeocdn.com/video/689761300-220e3d9c78081bbbc02fd7b27e6ccdf04550eff2bd0d106e48c477a89c58aecc-d_640?region=us",
+    "source_page_url": "https://improduction.co/",
+    "derivative": "WebP, fit within 1400px, no crop"
+  },
+  {
+    "file": "assets/work/grundig.webp",
+    "source_image_url": "https://i.vimeocdn.com/video/663246913-9e1a2a119f218475ab231edf6c80201f0163567372692351cffb64a5663d140b-d_640?region=us",
+    "source_page_url": "https://improduction.co/",
+    "derivative": "WebP, fit within 1400px, no crop"
+  },
+  {
+    "file": "assets/work/mix-festival.webp",
+    "source_image_url": "https://i.vimeocdn.com/video/689762826-18e23bdb898872b8c6472b1a19cf183ea228c07c9c26e08ab8fe8ca5a1572ac1-d_640?region=us",
+    "source_page_url": "https://improduction.co/",
+    "derivative": "WebP, fit within 1400px, no crop"
+  },
+  {
+    "file": "assets/hero.webp",
+    "source_image_url": "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/187b6afc-3c90-409e-a900-6c3a0c98b72d_rw_1920.jpg?h=54fb6bbf1c625a8dd9cc0b6d82e9bd69",
+    "source_page_url": "https://kerimarslan.myportfolio.com/f-a-l-l",
+    "derivative": "WebP, fit within 2200px, no crop"
   }
 ]
