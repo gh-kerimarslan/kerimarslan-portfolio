@@ -22,6 +22,6 @@ Some longer source galleries have been reduced to a 24-image preview selection. 
 
 ## Validation
 
-Desktop browser checks: homepage rendering, Art and Film filters, an individual film page, Vimeo playback, photograph dialog, next photograph and Escape to close. Responsive styles are included, but separate device testing is still needed.
+Desktop browser checks: homepage rendering, Art and Film filters, an individual film page, Vimeo playback, photograph dialog, next photograph and Escape to close. Live preview checks at a 390px viewport: no horizontal overflow on the homepage or the Patek Philippe project page, Photography filter returns eight projects, and the project gallery contains seven photographs. The temporary viewport override was reset after testing.
 
 The main domain is not connected to this preview. Preview indexing is disabled.
