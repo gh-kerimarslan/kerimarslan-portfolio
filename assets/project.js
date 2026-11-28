@@ -25,7 +25,7 @@ dialog.addEventListener('keydown', event => {
 });
 async function renderProject() {
   const slug = new URLSearchParams(location.search).get('slug');
-  const response = await fetch('content/projects.json?v=r09b');
+  const response = await fetch('content/projects.json?v=r10');
   if (!response.ok) throw new Error('Project collection unavailable');
   const projects = await response.json();
   const project = projects.find(item => item.slug === slug);

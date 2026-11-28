@@ -1,7 +1,7 @@
 (() => {
   'use strict';
   const pendingKey = 'kerim:pending-navigation';
-  const version = 'r09b';
+  const version = 'r10';
   function decorateLinks() {
     for (const link of document.querySelectorAll('a[href]')) {
       const raw = link.getAttribute('href');

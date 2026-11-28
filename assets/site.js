@@ -18,13 +18,14 @@ function showSection(section) {
   document.getElementById('collection-status').textContent = section === 'About' ? 'About Kerim Arslan' : `${label} collection`;
   document.title = `${label} — Kerim Arslan`;
 }
-for (const link of links) {
+for (const link of [...links, ...document.querySelectorAll('[data-home]')]) {
   link.addEventListener('click', event => {
     if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
     event.preventDefault();
     window.portfolioHistory.push(link.href);
-    showSection(link.dataset.sectionLink);
+    showSection(link.dataset.sectionLink || 'Field');
     window.scrollTo({ top: 0, behavior: 'instant' });
+    window.portfolioHistory.saveScroll();
   });
 }
 window.addEventListener('popstate', () => { showSection(readSection()); window.portfolioHistory.restoreScroll(); });

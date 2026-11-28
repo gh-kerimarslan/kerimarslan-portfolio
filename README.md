@@ -4,9 +4,9 @@
 
 English-first portfolio development for kerimarslan.com.tr.
 
-## Current preview / R09
+## Current preview / R10
 
-The main navigation follows the artist's original hierarchy: **STUDIO / FIELD / PRACTICE / ABOUT**. FIELD opens by default. The original 7 STUDIO, 12 FIELD and 4 ART projects retain their existing titles and sequence. Girişimcilik Vakfı and Mix Festival also appear in FIELD. Dyson and Grundig remain in the archive data but are omitted from the current collection and next-project sequence.
+The main navigation follows the artist's original hierarchy: **STUDIO / FIELD / PRACTICE / ABOUT**. FIELD opens by default. The masthead logo, slogan and footer identity return to FIELD at the top, including when FIELD is already open. The original 7 STUDIO, 12 FIELD and 4 ART projects retain their existing titles and sequence. Girişimcilik Vakfı and Mix Festival also appear in FIELD. Dyson and Grundig remain in the archive data but are omitted from the current collection and next-project sequence.
 
 Photography and film remain media within these contexts. They do not replace the original categories.
 
