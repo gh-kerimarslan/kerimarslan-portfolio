@@ -108,5 +108,13 @@
     "source_image_url": "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/187b6afc-3c90-409e-a900-6c3a0c98b72d_rw_1920.jpg?h=54fb6bbf1c625a8dd9cc0b6d82e9bd69",
     "source_page_url": "https://kerimarslan.myportfolio.com/f-a-l-l",
     "derivative": "WebP, fit within 2200px, no crop"
+  },
+  {
+    "file": "assets/brand/kerim-arslan-mark.png",
+    "source": "Artist-provided existing mark, recovered unchanged from an earlier proposal",
+    "sha256": "5aaf3fb5d3020bf229d261168e8ae208869336a40bf4bb234a5a8ceba4ee07c5",
+    "width": 719,
+    "height": 629,
+    "derivative": "Original embedded PNG bytes; no redraw, recolouring or generative editing"
   }
 ]

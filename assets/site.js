@@ -8,6 +8,7 @@ function readSection() {
   return validSections.find(section => section.toLowerCase() === value) || 'Field';
 }
 function showSection(section) {
+  window.setCollectionSection?.(section);
   for (const card of cards) card.hidden = card.dataset.section !== section;
   for (const link of links) {
     if (link.dataset.sectionLink === section) link.setAttribute('aria-current', 'page');
