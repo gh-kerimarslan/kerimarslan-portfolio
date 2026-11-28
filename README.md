@@ -4,15 +4,15 @@
 
 English-first portfolio development for kerimarslan.com.tr.
 
-## Current preview / R03
+## Current preview / R04
 
 The main navigation follows the artist's original hierarchy: **STUDIO / FIELD / ART / ABOUT**. FIELD opens by default. The original 7 STUDIO, 12 FIELD and 4 ART projects retain their existing titles and sequence. Four additional IM Production films appear in FIELD.
 
 Photography and film remain media within these contexts. They do not replace the original categories.
 
-Covers and photographs are displayed at large size in a single column, constrained to the viewport and their native width. Six low-resolution cover selections were corrected using larger source images or full project frames; see `docs/image-quality-r03.md`. The red navigation accent is exploratory.
+Covers and project photographs now run edge to edge in a single column, preserving their source proportions. Decorative dividers and link underlines have been removed; text retains readable side margins and keyboard focus remains visible. Six low-resolution cover selections were corrected using larger source images or full project frames; see `docs/image-quality-r03.md`. The red navigation accent is exploratory.
 
-The homepage introduction is compact. The proposed biography has two sentences. The final Nelumbo Studios / IM Production panels and contact footer are preserved from R01.
+The homepage introduction is compact. The two-sentence biography reflects listening and accompanying people in how they and their work wish to be seen. The final Nelumbo Studios / IM Production panels and contact footer are preserved from R01.
 
 ## Development
 
