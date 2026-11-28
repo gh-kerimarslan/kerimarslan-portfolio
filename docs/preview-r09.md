@@ -11,3 +11,5 @@ Added same-site return history and scroll restoration. Collection and About view
 About now starts in 2008: the photography club at Profilo Anadolu Teknik Lisesi and the exhibition organised with school friends. The artist’s account of brand work, international performers and people smiling at the camera is reflected without inventing a numerical subject total. Milestones now separate 2013 and 2015; Alamet is a visible linked solo-exhibition heading, and White lotus, Trying to reconnect and The exit each have their own Curator heading. Dates and roles follow the previously supplied archive and the new direct account.
 
 R09a verification fix: internal links consistently retain the current preview version, including dynamically rendered project links. This prevents a return navigation from reopening an older cached preview document at an unversioned URL.
+
+R09b responsive refinement: on narrow screens, the Back control uses the reserved upper-right masthead space so the four main categories remain together. Direct-entry fallback and multi-project return paths were verified in the live preview.
