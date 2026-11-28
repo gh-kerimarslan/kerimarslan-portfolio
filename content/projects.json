@@ -3,7 +3,7 @@
     "slug": "patek-philippe",
     "title": "PATEK PHILIPPE",
     "category": "Photography",
-    "year": "",
+    "year": "2026",
     "description": "A study of surfaces, mechanisms and the small decisions that give an object its presence.",
     "source": "https://kerimarslan.myportfolio.com/patek-philippe",
     "gallery": [
@@ -19,13 +19,18 @@
     "films": [],
     "width": 1920,
     "height": 1082,
-    "section": "Studio"
+    "section": "Studio",
+    "caption": {
+      "title": "PATEK PHILIPPE",
+      "context": "",
+      "work": "Photography"
+    }
   },
   {
     "slug": "rolex",
     "title": "ROLEX",
     "category": "Photography",
-    "year": "",
+    "year": "2026",
     "description": "Light, metal and the precise character of an object.",
     "source": "https://kerimarslan.myportfolio.com/rolex",
     "gallery": [
@@ -42,14 +47,19 @@
     "films": [],
     "width": 3834,
     "height": 2161,
-    "section": "Studio"
+    "section": "Studio",
+    "caption": {
+      "title": "ROLEX",
+      "context": "",
+      "work": "Photography"
+    }
   },
   {
     "slug": "milimetric",
     "title": "MILIMETRIC",
     "section": "Studio",
     "category": "Photography",
-    "year": "",
+    "year": "2026",
     "description": "",
     "source": "https://kerimarslan.myportfolio.com/milimetric",
     "gallery": [
@@ -62,14 +72,19 @@
     "cover": "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/01d243df-7cf0-46d1-9df1-c3028962debc_rwc_0x17x1920x1082x1920.jpg?h=02bfec5106f4c9db8a50f219a42beed1",
     "width": 1920,
     "height": 1082,
-    "films": []
+    "films": [],
+    "caption": {
+      "title": "MILIMETRIC",
+      "context": "",
+      "work": "Photography"
+    }
   },
   {
     "slug": "desk",
     "title": "MONT BLANC",
     "section": "Studio",
     "category": "Photography",
-    "year": "",
+    "year": "2026",
     "description": "",
     "source": "https://kerimarslan.myportfolio.com/desk",
     "gallery": [
@@ -90,14 +105,19 @@
     "cover": "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/7abdb8b0-647a-445f-8446-ae131a0c8850_rwc_0x436x1200x676x1200.jpg?h=82bcb8ae3157125e8b2a20946182e560",
     "width": 1200,
     "height": 676,
-    "films": []
+    "films": [],
+    "caption": {
+      "title": "MONT BLANC",
+      "context": "",
+      "work": "Photography"
+    }
   },
   {
     "slug": "pelikan",
     "title": "PELIKAN",
     "section": "Studio",
     "category": "Photography",
-    "year": "",
+    "year": "2026",
     "description": "",
     "source": "https://kerimarslan.myportfolio.com/pelikan",
     "gallery": [
@@ -120,7 +140,12 @@
     "cover": "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/8409fe1b-ed88-41c5-8f06-bb05675bc582_rwc_0x343x1200x676x1200.jpg?h=e7e3e9be864632b45bb36ad80ab87d66",
     "width": 1200,
     "height": 676,
-    "films": []
+    "films": [],
+    "caption": {
+      "title": "PELIKAN",
+      "context": "",
+      "work": "Photography"
+    }
   },
   {
     "slug": "nelumbo-studios",
@@ -148,7 +173,12 @@
     "films": [],
     "width": 1920,
     "height": 1082,
-    "section": "Studio"
+    "section": "Studio",
+    "caption": {
+      "title": "NELUMBO STUDIOS",
+      "context": "Arif Çekderi · Chordata Nihil",
+      "work": "Sculpture photography"
+    }
   },
   {
     "slug": "macka-sanat-galerisi-gonul-nuhoglu",
@@ -169,13 +199,18 @@
     "films": [],
     "width": 1782,
     "height": 1004,
-    "section": "Studio"
+    "section": "Studio",
+    "caption": {
+      "title": "MAÇKA SANAT GALERİSİ",
+      "context": "Gönül Nuhoğlu",
+      "work": "Exhibition photography"
+    }
   },
   {
     "slug": "samsung-teamgalaxy-withgalaxy-isbirligi",
     "title": "Samsung",
     "category": "Photography",
-    "year": "",
+    "year": "2023",
     "description": "A field collaboration with Samsung, following the textures and light of the natural world.",
     "source": "https://kerimarslan.myportfolio.com/samsung-teamgalaxy-withgalaxy-isbirligi",
     "gallery": [
@@ -197,14 +232,19 @@
     "films": [],
     "width": 2240,
     "height": 1260,
-    "section": "Field"
+    "section": "Field",
+    "caption": {
+      "title": "Samsung",
+      "context": "#TeamGalaxy · #withGalaxy",
+      "work": "Photography"
+    }
   },
   {
     "slug": "the-organics-advertising",
     "title": "THE ORGANICS",
     "section": "Field",
     "category": "Photography",
-    "year": "",
+    "year": "2022",
     "description": "",
     "source": "https://kerimarslan.myportfolio.com/the-organics-advertising",
     "gallery": [
@@ -232,13 +272,18 @@
       "721536064",
       "721534488",
       "721534827"
-    ]
+    ],
+    "caption": {
+      "title": "THE ORGANICS",
+      "context": "",
+      "work": "Advertising photography"
+    }
   },
   {
     "slug": "anit-agaclar-tabiatin-sessiz-taniklari",
     "title": "T.C. Çevre, Şehircilik ve İklim Değişikliği Bakanlığı",
     "category": "Photography",
-    "year": "",
+    "year": "2020",
     "description": "A photographic journey among the monumental trees of Anatolia, made for the Ministry of Environment, Urbanisation and Climate Change.",
     "source": "https://kerimarslan.myportfolio.com/anit-agaclar-tabiatin-sessiz-taniklari",
     "gallery": [
@@ -271,14 +316,19 @@
     "films": [],
     "width": 3840,
     "height": 2164,
-    "section": "Field"
+    "section": "Field",
+    "caption": {
+      "title": "T.C. Çevre, Şehircilik ve İklim Değişikliği Bakanlığı",
+      "context": "Ancient Trees",
+      "work": "Documentary photography"
+    }
   },
   {
     "slug": "magaralar-turkiyenin-gizli-hazineleri",
     "title": "T.C. Çevre, Şehircilik ve İklim Değişikliği Bakanlığı",
     "section": "Field",
     "category": "Photography",
-    "year": "",
+    "year": "2020",
     "description": "",
     "source": "https://kerimarslan.myportfolio.com/magaralar-turkiyenin-gizli-hazineleri",
     "gallery": [
@@ -288,14 +338,19 @@
     "cover": "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/149d1ad5-6bd1-4a8d-a8bd-b21a5c15a95b_rwc_0x113x1920x1082x1920.jpg?h=0063ac0321c4b9e6eb3ac5f4ee17aa04",
     "width": 1920,
     "height": 1082,
-    "films": []
+    "films": [],
+    "caption": {
+      "title": "T.C. Çevre, Şehircilik ve İklim Değişikliği Bakanlığı",
+      "context": "Caves",
+      "work": "Documentary photography"
+    }
   },
   {
     "slug": "adidas-sezon-kampi-2018",
     "title": "ADIDAS",
     "section": "Field",
     "category": "Photography",
-    "year": "",
+    "year": "2017",
     "description": "",
     "source": "https://kerimarslan.myportfolio.com/adidas-sezon-kampi-2018",
     "gallery": [
@@ -306,14 +361,19 @@
     "height": 2160,
     "films": [
       "324197193"
-    ]
+    ],
+    "caption": {
+      "title": "ADIDAS",
+      "context": "",
+      "work": "Event photography"
+    }
   },
   {
     "slug": "puma-advertising",
     "title": "Puma",
     "section": "Field",
     "category": "Photography",
-    "year": "",
+    "year": "2022",
     "description": "",
     "source": "https://kerimarslan.myportfolio.com/puma-advertising",
     "gallery": [
@@ -323,14 +383,19 @@
     "cover": "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/1a84eca0-d89e-4c46-b39d-a11c0734041f_rwc_0x148x1920x1082x1920.jpg?h=88eaedbdc62852584876c2765d369ca8",
     "width": 1920,
     "height": 1082,
-    "films": []
+    "films": [],
+    "caption": {
+      "title": "Puma",
+      "context": "",
+      "work": "Advertising photography"
+    }
   },
   {
     "slug": "headshoulders-advertising",
     "title": "Head&Shoulders",
     "section": "Field",
     "category": "Photography",
-    "year": "",
+    "year": "2022",
     "description": "",
     "source": "https://kerimarslan.myportfolio.com/headshoulders-advertising",
     "gallery": [
@@ -344,14 +409,19 @@
     "cover": "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/fa35335b-79b2-46f5-ad7f-8d9c76a2bfc3_rwc_0x0x1478x833x1478.jpg?h=045be60adb60b54ce6409ddc27c71331",
     "width": 1478,
     "height": 833,
-    "films": []
+    "films": [],
+    "caption": {
+      "title": "Head&Shoulders",
+      "context": "",
+      "work": "Advertising photography"
+    }
   },
   {
     "slug": "bjk-seref-turu",
     "title": "BJK | Şeref Turu",
     "section": "Field",
     "category": "Photography",
-    "year": "",
+    "year": "2018",
     "description": "",
     "source": "https://kerimarslan.myportfolio.com/bjk-seref-turu",
     "gallery": [
@@ -374,14 +444,19 @@
     "films": [
       "272763777",
       "272763768"
-    ]
+    ],
+    "caption": {
+      "title": "BJK",
+      "context": "Şeref Turu",
+      "work": "Photography · TVC"
+    }
   },
   {
     "slug": "metro-gross-market",
     "title": "Metro Gross Market",
     "section": "Field",
     "category": "Photography",
-    "year": "",
+    "year": "2020",
     "description": "",
     "source": "https://kerimarslan.myportfolio.com/metro-gross-market",
     "gallery": [
@@ -393,14 +468,19 @@
     "cover": "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/6197c02d-b7b3-41d1-8161-224fedcb1766_carw_16x9x5120.jpg?h=e5547ca7f510d9e6faae0fbe7ea40f08",
     "width": 1200,
     "height": 675,
-    "films": []
+    "films": [],
+    "caption": {
+      "title": "Metro Gross Market",
+      "context": "",
+      "work": "Advertising photography"
+    }
   },
   {
     "slug": "freestyle-libre-aboott",
     "title": "Freestyle Lıbre | Aboott",
     "section": "Field",
     "category": "Photography",
-    "year": "",
+    "year": "2017",
     "description": "",
     "source": "https://kerimarslan.myportfolio.com/freestyle-libre-aboott",
     "gallery": [
@@ -411,13 +491,19 @@
     "cover": "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/0370d1f1-0298-42d0-97b2-2f4541ac5f59_carw_16x9x5120.jpg?h=5f0d36c55448723e5f81c3286d3f622f",
     "width": 2580,
     "height": 1451,
-    "films": []
+    "films": [],
+    "caption": {
+      "title": "FreeStyle Libre",
+      "context": "Abbott",
+      "work": "Photography · TVC"
+    },
+    "cover_scale": 1.09
   },
   {
     "slug": "the-organics-event",
     "title": "The Organics",
     "category": "Photography",
-    "year": "",
+    "year": "2023",
     "description": "People, encounters and the atmosphere of a live event.",
     "source": "https://kerimarslan.myportfolio.com/the-organics-event",
     "gallery": [
@@ -450,13 +536,18 @@
     "films": [],
     "width": 1920,
     "height": 1082,
-    "section": "Field"
+    "section": "Field",
+    "caption": {
+      "title": "The Organics",
+      "context": "",
+      "work": "Documentary & event photography"
+    }
   },
   {
     "slug": "red-bull",
     "title": "Red Bull",
     "category": "Photography",
-    "year": "",
+    "year": "2023",
     "description": "Events, gatherings and the moments between them. An ongoing photographic selection.",
     "source": "https://kerimarslan.myportfolio.com/red-bull",
     "gallery": [
@@ -489,7 +580,12 @@
     "films": [],
     "width": 3838,
     "height": 2163,
-    "section": "Field"
+    "section": "Field",
+    "caption": {
+      "title": "Red Bull",
+      "context": "",
+      "work": "Documentary & event photography"
+    }
   },
   {
     "slug": "alamet-the-omen",
@@ -506,7 +602,12 @@
     "films": [],
     "width": 1920,
     "height": 1082,
-    "section": "Art"
+    "section": "Art",
+    "caption": {
+      "title": "ALAMET / THE OMEN",
+      "context": "",
+      "work": "Art"
+    }
   },
   {
     "slug": "up-yukari",
@@ -529,7 +630,12 @@
     "films": [],
     "width": 853,
     "height": 1280,
-    "section": "Art"
+    "section": "Art",
+    "caption": {
+      "title": "Up",
+      "context": "",
+      "work": "Photographic series"
+    }
   },
   {
     "slug": "f-a-l-l",
@@ -556,7 +662,12 @@
     ],
     "width": 1920,
     "height": 1280,
-    "section": "Art"
+    "section": "Art",
+    "caption": {
+      "title": "F A L L",
+      "context": "",
+      "work": "Photography & moving image"
+    }
   },
   {
     "slug": "degerli-cag",
@@ -590,7 +701,12 @@
     "films": [],
     "width": 1920,
     "height": 1080,
-    "section": "Art"
+    "section": "Art",
+    "caption": {
+      "title": "Değerli Çağ",
+      "context": "",
+      "work": "Photographic series"
+    }
   },
   {
     "slug": "girvak-fellow",
@@ -606,7 +722,12 @@
     ],
     "width": 1920,
     "height": 1080,
-    "section": "Field"
+    "section": "Field",
+    "caption": {
+      "title": "Girişimcilik Vakfı",
+      "context": "Fellow Program · 12th Class Graduation",
+      "work": "Film"
+    }
   },
   {
     "slug": "dyson",
@@ -622,7 +743,12 @@
     ],
     "width": 1920,
     "height": 1080,
-    "section": "Field"
+    "section": "Field",
+    "caption": {
+      "title": "Dyson",
+      "context": "Supersonic",
+      "work": "Event film"
+    }
   },
   {
     "slug": "grundig",
@@ -638,7 +764,12 @@
     ],
     "width": 1920,
     "height": 1080,
-    "section": "Field"
+    "section": "Field",
+    "caption": {
+      "title": "Grundig",
+      "context": "Ruhun Doysun",
+      "work": "Event film"
+    }
   },
   {
     "slug": "mix-festival",
@@ -654,6 +785,11 @@
     ],
     "width": 1920,
     "height": 1080,
-    "section": "Field"
+    "section": "Field",
+    "caption": {
+      "title": "%100 Müzik",
+      "context": "Mix Festival",
+      "work": "Event film"
+    }
   }
 ]

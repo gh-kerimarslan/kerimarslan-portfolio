@@ -2,7 +2,6 @@
 const links = [...document.querySelectorAll('[data-section-link]')];
 const cards = [...document.querySelectorAll('.work-card')];
 const title = document.getElementById('work-title');
-const count = document.getElementById('work-count');
 const validSections = ['Studio', 'Field', 'Art'];
 function readSection() {
   const value = new URLSearchParams(location.search).get('section')?.toLowerCase();
@@ -15,8 +14,6 @@ function showSection(section) {
     else link.removeAttribute('aria-current');
   }
   title.textContent = section.toUpperCase();
-  const n = cards.filter(card => !card.hidden).length;
-  count.textContent = `${n} ${n === 1 ? 'project' : 'projects'}`;
 }
 for (const link of links) {
   link.addEventListener('click', event => {
