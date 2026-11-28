@@ -2,7 +2,7 @@
 
 28 November 2026
 
-Covers and project gallery images occupy the full page width at their source aspect ratio. Removed the previous viewport height and native-width caps in response to the request for full-page photographs. Smaller sources can therefore be enlarged on desktop; the resolution findings in image-quality-r03.md still apply, while its earlier fit rules are superseded. No new sharpening or upscaling was applied.
+Covers occupy the full page width in a responsive 16:9 frame, using object-fit: cover and a centred crop as requested. Project gallery photographs retain their source aspect ratio. Removed the previous viewport height and native-width caps in response to the request for full-page photographs. Smaller sources can therefore be enlarged on desktop; the resolution findings in image-quality-r03.md still apply, while its earlier fit rules are superseded. No new sharpening or upscaling was applied. Motion covers for Studio are a later design stage.
 
 Removed decorative divider borders and link underlines across both page types. Navigation uses the existing red colour accent for its selected state. Keyboard focus outlines and functional viewer controls remain. Captions and text keep side margins.
 

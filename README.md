@@ -10,7 +10,7 @@ The main navigation follows the artist's original hierarchy: **STUDIO / FIELD / 
 
 Photography and film remain media within these contexts. They do not replace the original categories.
 
-Covers and project photographs now run edge to edge in a single column, preserving their source proportions. Decorative dividers and link underlines have been removed; text retains readable side margins and keyboard focus remains visible. Six low-resolution cover selections were corrected using larger source images or full project frames; see `docs/image-quality-r03.md`. The red navigation accent is exploratory.
+Covers run edge to edge in a responsive 16:9 frame with a centred crop. Project photographs also run edge to edge and retain their source proportions. Decorative dividers and link underlines have been removed; text retains readable side margins and keyboard focus remains visible. Six low-resolution cover selections were corrected using larger source images or full project frames; see `docs/image-quality-r03.md`. The red navigation accent is exploratory.
 
 The homepage introduction is compact. The two-sentence biography reflects listening and accompanying people in how they and their work wish to be seen. The final Nelumbo Studios / IM Production panels and contact footer are preserved from R01.
 
