@@ -15,10 +15,12 @@ def build_headers(root,projects):
             subtitle=f'<span class="menu-project-context">{escape(context)}</span>' if context else ''
             rows.append(f'<li><a href="project.html?slug={escape(p["slug"])}"><span>{escape(name)}</span>{subtitle}</a></li>')
         menus.append(f'''<div class="collection-menu" data-collection="{section}"><a class="collection-link" href="./?section={slug}" data-section-link="{section}" data-section-label="{label}" data-section-slug="{slug}">{label.upper()}</a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-{slug}" aria-label="Show {label} projects">{chevron}</button><div class="menu-panel" id="menu-{slug}" hidden><ul>{"".join(rows)}</ul></div></div>''')
-    nav='<nav class="collection-nav" aria-label="Collections">'+''.join(menus)+'<a class="about-nav" href="./?section=about" data-section-link="About" data-section-label="About" data-section-slug="about">ABOUT</a></nav>'
+    nav='<nav class="collection-nav" aria-label="Collections">NAV_BACK'+''.join(menus)+'<a class="about-nav" href="./?section=about" data-section-link="About" data-section-label="About" data-section-slug="about">ABOUT</a></nav>'
     for filename in ['index.html','project.html']:
         tag='h1' if filename=='index.html' else 'p'
-        header=f'''<header class="header"><div class="masthead-row"><a class="brand-home" href="./" aria-label="Kerim Arslan, home"><img class="brand-mark" src="assets/brand/kerim-arslan-mark.png" width="719" height="629" alt=""><span class="wordmark">KERİM ARSLAN</span></a><{tag} class="masthead-slogan">Creating, Curating, Capturing.</{tag}><a class="header-mail" href="mailto:mail@kerimarslan.com.tr">Let’s talk</a></div>{nav}</header>'''
+        back='<button class="history-back" type="button" data-history-back hidden aria-label="Go back to the previous page">Back</button>' if filename=='index.html' else ''
+        page_nav=nav.replace('NAV_BACK',back)
+        header=f'''<header class="header"><div class="masthead-row"><a class="brand-home" href="./" aria-label="Kerim Arslan, home"><img class="brand-mark" src="assets/brand/kerim-arslan-symbol.svg?v=r09" width="1048" height="912" alt=""><span class="wordmark">KERİM ARSLAN</span></a><{tag} class="masthead-slogan">Creating, curating, capturing.</{tag}><a class="header-mail" href="mailto:mail@kerimarslan.com.tr">Let’s talk</a></div>{page_nav}</header>'''
         page=root/filename;s=page.read_text();s=re.sub(r'<header class="header">.*?</header>',lambda _:header,s,flags=re.S);page.write_text(s)
 
 if __name__=='__main__':

@@ -22,10 +22,11 @@ for (const link of links) {
   link.addEventListener('click', event => {
     if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
     event.preventDefault();
-    history.pushState({}, '', link.href);
+    window.portfolioHistory.push(link.href);
     showSection(link.dataset.sectionLink);
     window.scrollTo({ top: 0, behavior: 'instant' });
   });
 }
-window.addEventListener('popstate', () => showSection(readSection()));
+window.addEventListener('popstate', () => { showSection(readSection()); window.portfolioHistory.restoreScroll(); });
 showSection(readSection());
+window.portfolioHistory.restoreScroll();

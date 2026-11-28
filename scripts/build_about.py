@@ -5,7 +5,13 @@ import json,re
 def build_about(root):
     data=json.loads((root/'content/about.json').read_text())
     paragraphs=''.join(f'<p>{escape(p)}</p>' for p in data['paragraphs'])
-    timeline=''.join(f'<li><span class="milestone-year">{escape(p["year"])}</span><div><h3>{escape(p["title"])}</h3><p>{escape(p["text"])}</p></div></li>' for p in data['timeline'])
+    milestones=[]
+    for p in data['timeline']:
+        title=escape(p['title'])
+        if p.get('url'):title=f'<a href="{escape(p["url"])}">{title}</a>'
+        role=f'<p class="milestone-role">{escape(p["role"])}</p>' if p.get('role') else ''
+        milestones.append(f'<li><span class="milestone-year">{escape(p["year"])}</span><div><h3>{title}</h3>{role}<p>{escape(p["text"])}</p></div></li>')
+    timeline=''.join(milestones)
     recordings=[]
     for r in data['radio']:
         recordings.append(f'''<article class="radio-card"><p class="radio-programme">{escape(r['programme'])}</p><h3>{escape(r['title'])}</h3><p class="radio-people">{escape(r['participants'])}</p><p>{escape(r['description'])}</p><time datetime="{r['date']}">{escape(r['date_label'])}</time><a class="text-link" href="{escape(r['url'])}" target="_blank" rel="noopener noreferrer">Listen on Apaçık Radyo<span class="sr-only"> (opens in a new tab)</span></a></article>''')

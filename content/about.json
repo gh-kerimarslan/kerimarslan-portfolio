@@ -1,44 +1,66 @@
 {
   "paragraphs": [
-    "Kerim Arslan is a photographer and director whose practice moves between photography, film, art and curating. Eighteen years of photographic experience connect commissioned work with a continuing inquiry into seeing, perception and everyday life.",
-    "His work first reached an international exhibition in Madrid in 2009. Since then, it has taken the form of exhibitions, publications, documentary productions and collaborations. Alongside his own work, he creates space for other practices at Nelumbo Studios, which he co-founded with Dilara Altınkepçe Arslan.",
-    "His approach begins with listening: to how people wish to be seen, and to what is already there. Making an image is a way of paying attention, finding a different perspective and staying close to what makes its subject itself."
+    "Kerim Arslan is a photographer and director working across photography, film, art and curating, with 18 years of experience in photography. His path began in 2008, when he founded the photography club at Profilo Anadolu Teknik Lisesi and organised an exhibition with his school friends.",
+    "Over the years, he has worked with dozens of brands and photographed international performers on stage. Just as central are the people who have smiled back at his camera: encounters that continue to shape how he looks, listens and works.",
+    "Exhibitions, publications and documentary productions run alongside this commissioned work. He founded Im Production and later co-founded Nelumbo Studios with Dilara Altınkepçe Arslan, creating a shared setting for artistic production, curating and collaboration. Across these different forms, his approach stays close to people, their work and how they wish to be seen."
   ],
   "timeline": [
     {
+      "year": "2008",
+      "title": "A photography club & a first exhibition",
+      "text": "Founded the photography club at Profilo Anadolu Teknik Lisesi and organised an exhibition with his school friends."
+    },
+    {
       "year": "2009",
-      "title": "Exhibiting internationally",
-      "text": "Participated in a group exhibition in Madrid addressing women’s rights and gender inequality."
+      "title": "Madrid",
+      "text": "Participated in his first international group exhibition, addressing women’s rights and gender inequality."
     },
     {
       "year": "2010",
-      "title": "Exhibitions & cultural documentation",
-      "text": "Opened his first solo exhibition, Duraklat / Pause, at Halep Pasajı. Responsible for the archive and documentary material of the Cultural Management Formation Programme within Istanbul 2010, European Capital of Culture."
+      "title": "Istanbul 2010",
+      "text": "Responsible for the archive and documentary material of the Cultural Management Formation Programme. In the same year, presented Duraklat / Pause at Halep Pasajı, his first solo exhibition."
     },
     {
-      "year": "2013–2015",
-      "title": "Publishing & documentary production",
-      "text": "Published Değerli Çağ magazine and founded IM Production in 2013. The photography book rH+ followed in 2015."
+      "year": "2013",
+      "title": "Im Production & Değerli çağ",
+      "text": "Founded the documentary production company Im Production and published Değerli Çağ photography magazine."
+    },
+    {
+      "year": "2015",
+      "title": "rH+",
+      "role": "Photography book",
+      "text": "Published rH+, extending his photographic work into the form of a book."
     },
     {
       "year": "2020",
-      "title": "Building a shared space",
-      "text": "Co-founded Nelumbo Studios with Dilara Altınkepçe Arslan, bringing artistic production, exhibitions and collaboration together."
+      "title": "Nelumbo Studios",
+      "role": "Co-founder",
+      "text": "Established Nelumbo Studios with Dilara Altınkepçe Arslan, bringing artistic production, exhibitions and collaboration together."
     },
     {
       "year": "2021",
-      "title": "Curating alongside making",
-      "text": "Curator and contributor to White Lotus at Nelumbo Studios, opening a continuing strand of collective exhibition-making."
+      "title": "White lotus",
+      "role": "Curator",
+      "text": "Curator and contributing artist, Nelumbo Studios."
     },
     {
       "year": "2024",
-      "title": "Observation, perception & repetition",
-      "text": "Alamet / The omen emerged from a 400-day observational practice, extending photography into manipulation, collaboration and interactive installation."
+      "title": "Alamet",
+      "role": "Solo exhibition",
+      "text": "A 400-day observational practice brought together photography, image manipulation and interactive installation. Nelumbo Studios; curated by Yasemin Green.",
+      "url": "project.html?slug=alamet-the-omen"
+    },
+    {
+      "year": "2024",
+      "title": "Trying to reconnect",
+      "role": "Curator",
+      "text": "Curator and contributing artist, Nelumbo Studios."
     },
     {
       "year": "2025",
-      "title": "A continuing curatorial practice",
-      "text": "Curator and contributor to The Exit at Nelumbo Studios, following Trying to Re-Connect in 2024."
+      "title": "The exit",
+      "role": "Curator",
+      "text": "Curator and contributing artist, Nelumbo Studios."
     }
   ],
   "radio": [
@@ -64,6 +86,8 @@
   "sources": {
     "biography": "Artist-supplied ACC archive: biography and CV documents",
     "cultural_documentation_2010": "Artist’s direct account in this project",
-    "radio_dates": "Dates as listed in the linked Apaçık Radyo archive; not independently inferred recording dates"
+    "radio_dates": "Dates as listed in the linked Apaçık Radyo archive; not independently inferred recording dates",
+    "early_history_2008": "Artist’s direct account: photography club and peer exhibition at Profilo Anadolu Teknik Lisesi.",
+    "commissioned_work": "Artist’s direct account of brand commissions, international performers and encounters with people; no numerical audience or subject total is asserted."
   }
 }

@@ -123,5 +123,17 @@
     "derivative": "Web-sized WebP, fit within 960 × 1200, original proportions; no crop or retouching",
     "width": 960,
     "height": 1200
+  },
+  {
+    "file": "assets/brand/kerim-arslan-symbol.svg",
+    "source": "Artist-uploaded KA-Logo(1).png",
+    "source_sha256": "b89afe1d80d37901bb40df9d1a2b8311c0ca5b9663160da933467eda2fb5e127",
+    "derivative": "Original transparent PNG bytes embedded unchanged in an SVG viewport matching the alpha bounds; no background, redraw or recolouring",
+    "viewBox": [
+      500,
+      568,
+      1048,
+      912
+    ]
   }
 ]

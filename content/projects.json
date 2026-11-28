@@ -1,7 +1,7 @@
 [
   {
     "slug": "patek-philippe",
-    "title": "PATEK PHILIPPE",
+    "title": "Patek Philippe",
     "category": "Photography",
     "year": "2026",
     "description": "A study of surfaces, mechanisms and the small decisions that give an object its presence.",
@@ -21,14 +21,14 @@
     "height": 1082,
     "section": "Studio",
     "caption": {
-      "title": "PATEK PHILIPPE",
+      "title": "Patek Philippe",
       "context": "",
       "work": "Photography"
     }
   },
   {
     "slug": "rolex",
-    "title": "ROLEX",
+    "title": "Rolex",
     "category": "Photography",
     "year": "2026",
     "description": "Light, metal and the precise character of an object.",
@@ -49,14 +49,14 @@
     "height": 2161,
     "section": "Studio",
     "caption": {
-      "title": "ROLEX",
+      "title": "Rolex",
       "context": "",
       "work": "Photography"
     }
   },
   {
     "slug": "milimetric",
-    "title": "MILIMETRIC",
+    "title": "Milimetric",
     "section": "Studio",
     "category": "Photography",
     "year": "2026",
@@ -74,14 +74,14 @@
     "height": 1082,
     "films": [],
     "caption": {
-      "title": "MILIMETRIC",
+      "title": "Milimetric",
       "context": "",
       "work": "Photography"
     }
   },
   {
     "slug": "desk",
-    "title": "MONT BLANC",
+    "title": "Mont Blanc",
     "section": "Studio",
     "category": "Photography",
     "year": "2026",
@@ -107,14 +107,14 @@
     "height": 676,
     "films": [],
     "caption": {
-      "title": "MONT BLANC",
+      "title": "Mont Blanc",
       "context": "",
       "work": "Photography"
     }
   },
   {
     "slug": "pelikan",
-    "title": "PELIKAN",
+    "title": "Pelikan",
     "section": "Studio",
     "category": "Photography",
     "year": "2026",
@@ -142,14 +142,14 @@
     "height": 676,
     "films": [],
     "caption": {
-      "title": "PELIKAN",
+      "title": "Pelikan",
       "context": "",
       "work": "Photography"
     }
   },
   {
     "slug": "nelumbo-studios",
-    "title": "NELUMBO STUDIOS | ARİF ÇEKDERİ",
+    "title": "Nelumbo Studios | Arif Çekderi",
     "category": "Photography",
     "year": "2026",
     "description": "Sculpture photography for Nelumbo Studios.",
@@ -175,14 +175,14 @@
     "height": 1082,
     "section": "Studio",
     "caption": {
-      "title": "NELUMBO STUDIOS",
+      "title": "Nelumbo Studios",
       "context": "Arif Çekderi · Chordata Nihil",
       "work": "Sculpture photography"
     }
   },
   {
     "slug": "macka-sanat-galerisi-gonul-nuhoglu",
-    "title": "MAÇKA SANAT GALERİSİ | GÖNÜL NUHOĞLU",
+    "title": "Maçka Sanat Galerisi | Gönül Nuhoğlu",
     "category": "Photography",
     "year": "2026",
     "description": "Exhibition photography at Maçka Sanat Galerisi.",
@@ -201,7 +201,7 @@
     "height": 1004,
     "section": "Studio",
     "caption": {
-      "title": "MAÇKA SANAT GALERİSİ",
+      "title": "Maçka Sanat Galerisi",
       "context": "Gönül Nuhoğlu",
       "work": "Exhibition photography"
     }
@@ -249,11 +249,11 @@
   },
   {
     "slug": "the-organics-advertising",
-    "title": "THE ORGANICS",
+    "title": "The Organics",
     "section": "Field",
     "category": "Photography",
     "year": "2022",
-    "description": "Advertising photography for THE ORGANICS by Red Bull, from concept design through the complete production.",
+    "description": "Advertising photography for The Organics by Red Bull, from concept design through the complete production.",
     "source": "https://kerimarslan.myportfolio.com/the-organics-advertising",
     "gallery": [
       "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/43d2ceff-491d-4035-b449-1ade5c17c8ca_rw_1200.jpg?h=45853b1e2f8515369683d40575893bd6",
@@ -282,13 +282,13 @@
       "721534827"
     ],
     "caption": {
-      "title": "THE ORGANICS",
+      "title": "The Organics",
       "context": "Client: Red Bull",
       "work": "Advertising photography",
       "scope": "Concept design & full production"
     },
     "client": "Red Bull",
-    "product": "THE ORGANICS",
+    "product": "The Organics",
     "services": [
       "Advertising photography",
       "Concept design",
@@ -335,13 +335,13 @@
     "section": "Field",
     "caption": {
       "title": "T.C. Çevre, Şehircilik ve İklim Değişikliği Bakanlığı",
-      "context": "Monumental Trees",
+      "context": "Monumental trees",
       "work": "Documentary photography",
       "scope": "150+ locations across 76 cities"
     },
     "client": "T.C. Çevre, Şehircilik ve İklim Değişikliği Bakanlığı",
     "client_url": "https://csb.gov.tr/",
-    "product": "Monumental Trees",
+    "product": "Monumental trees",
     "services": [
       "Documentary photography",
       "150+ locations across 76 cities"
@@ -379,7 +379,7 @@
   },
   {
     "slug": "adidas-sezon-kampi-2018",
-    "title": "ADIDAS",
+    "title": "Adidas",
     "section": "Field",
     "category": "Photography",
     "year": "2017",
@@ -395,14 +395,14 @@
       "324197193"
     ],
     "caption": {
-      "title": "ADIDAS",
-      "context": "Internal communications · PR & HR",
+      "title": "Adidas",
+      "context": "Internal communications · Public relations & human resources",
       "work": "Concept-led photography, compositing & visual applications",
       "agency": "Facetoface Eventsetter"
     },
     "client": "Adidas",
     "agency": "Facetoface Eventsetter",
-    "product": "Internal communications · PR & HR",
+    "product": "Internal communications · Public relations & human resources",
     "services": [
       "Concept-led photography",
       "Image compositing",
@@ -427,20 +427,20 @@
     "films": [],
     "caption": {
       "title": "Puma",
-      "context": "Türkiye National Basketball Team · Kit sponsorship",
+      "context": "Türkiye national basketball team · Kit sponsorship",
       "work": "Advertising photography with national team players",
       "agency": "Dükkan Prod"
     },
     "client": "Puma",
     "agency": "Dükkan Prod",
-    "product": "Türkiye National Basketball Team · Kit sponsorship",
+    "product": "Türkiye national basketball team · Kit sponsorship",
     "services": [
       "Advertising photography with national team players"
     ]
   },
   {
     "slug": "headshoulders-advertising",
-    "title": "Head&Shoulders",
+    "title": "Head & Shoulders",
     "section": "Field",
     "category": "Photography",
     "year": "2022",
@@ -547,7 +547,7 @@
   },
   {
     "slug": "freestyle-libre-aboott",
-    "title": "Freestyle Lıbre | Aboott",
+    "title": "FreeStyle Libre | Abbott",
     "section": "Field",
     "category": "Photography",
     "year": "2017",
@@ -582,7 +582,7 @@
     "title": "The Organics",
     "category": "Photography",
     "year": "2023",
-    "description": "Photography and films documenting THE ORGANICS events across Türkiye.",
+    "description": "Photography and films documenting The Organics events across Türkiye.",
     "source": "https://kerimarslan.myportfolio.com/the-organics-event",
     "gallery": [
       "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/f1057741-9cae-4581-9d55-95a36948b7a0_rw_1920.jpg?h=72ba6ee33b84b885e8cfa9240ddabf82",
@@ -616,12 +616,12 @@
     "height": 1082,
     "section": "Field",
     "caption": {
-      "title": "THE ORGANICS",
+      "title": "The Organics",
       "context": "Türkiye events · Client: Red Bull",
       "work": "Event photography & film"
     },
     "client": "Red Bull",
-    "product": "THE ORGANICS · Türkiye events",
+    "product": "The Organics · Türkiye events",
     "services": [
       "Event photography & film"
     ]
@@ -813,11 +813,11 @@
     "section": "Field",
     "caption": {
       "title": "Girişimcilik Vakfı",
-      "context": "Events & Fellow Program",
+      "context": "Events & Fellow program",
       "work": "Photography, film & ongoing event documentation"
     },
     "client": "Girişimcilik Vakfı",
-    "product": "Events & Fellow Program",
+    "product": "Events & Fellow program",
     "services": [
       "Event photography",
       "Film production",
@@ -870,10 +870,10 @@
   },
   {
     "slug": "mix-festival",
-    "title": "%100 Müzik / Mix Festival",
+    "title": "%100 Müzik / Mix festival",
     "category": "Film",
     "year": "",
-    "description": "A festival film capturing the music, movement and shared atmosphere of %100 Müzik / Mix Festival.",
+    "description": "A festival film capturing the music, movement and shared atmosphere of %100 Müzik / Mix festival.",
     "source": "https://improduction.co/",
     "gallery": [],
     "cover": "assets/work/mix-festival-hd.webp",
@@ -885,10 +885,10 @@
     "section": "Field",
     "caption": {
       "title": "%100 Müzik",
-      "context": "Mix Festival",
+      "context": "Mix festival",
       "work": "Festival film"
     },
-    "product": "Mix Festival",
+    "product": "Mix festival",
     "services": [
       "Festival film"
     ]

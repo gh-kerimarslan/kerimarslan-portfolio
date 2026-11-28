@@ -25,7 +25,7 @@ dialog.addEventListener('keydown', event => {
 });
 async function renderProject() {
   const slug = new URLSearchParams(location.search).get('slug');
-  const response = await fetch('content/projects.json?v=r08');
+  const response = await fetch('content/projects.json?v=r09');
   if (!response.ok) throw new Error('Project collection unavailable');
   const projects = await response.json();
   const project = projects.find(item => item.slug === slug);
@@ -41,9 +41,10 @@ async function renderProject() {
   const sectionLabel = sectionLink?.dataset.sectionLabel || project.section;
   const sectionHref = sectionLink?.getAttribute('href') || `./?section=${project.section.toLowerCase()}`;
   document.querySelector('.project-intro > .text-link').href = sectionHref;
-  document.querySelector('.project-intro > .text-link').textContent = `Back to ${sectionLabel.toUpperCase()}`;
+  document.querySelector('.project-intro > .text-link').textContent = 'Back';
+  document.querySelector('.project-intro > .text-link').setAttribute('data-back', '');
   document.querySelector('.project-footer > a').href = sectionHref;
-  document.querySelector('.project-footer > a').textContent = `All ${sectionLabel.toUpperCase()} work`;
+  document.querySelector('.project-footer > a').textContent = `All ${sectionLabel.toLowerCase()} projects`;
   document.title = `${project.title} — Kerim Arslan`;
   document.querySelector('meta[name="description"]').content = project.description;
   document.getElementById('project-title').textContent = project.title;
@@ -96,6 +97,7 @@ async function renderProject() {
   const next = sectionProjects[(sectionProjects.indexOf(project) + 1) % sectionProjects.length];
   const nextArea = document.getElementById('next-project'); nextArea.append(make('p', '', 'Next project'));
   const nextLink = make('a', '', next.title); nextLink.href = `project.html?slug=${encodeURIComponent(next.slug)}`; nextArea.append(nextLink);
+  window.portfolioHistory.restoreScroll();
 }
 renderProject().catch(() => {
   document.getElementById('project-description').textContent = 'This project could not be loaded. Please refresh, or return to selected work.';
