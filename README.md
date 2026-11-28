@@ -4,9 +4,9 @@
 
 English-first portfolio development for kerimarslan.com.tr.
 
-## Current preview / R05
+## Current preview / R06
 
-The main navigation follows the artist's original hierarchy: **STUDIO / FIELD / ART / ABOUT**. FIELD opens by default. The original 7 STUDIO, 12 FIELD and 4 ART projects retain their existing titles and sequence. Four additional IM Production films appear in FIELD.
+The main navigation follows the artist's original hierarchy: **STUDIO / FIELD / ART / ABOUT**. FIELD opens by default. The original 7 STUDIO, 12 FIELD and 4 ART projects retain their existing titles and sequence. Girişimcilik Vakfı and Mix Festival also appear in FIELD. Dyson and Grundig remain in the archive data but are omitted from the current collection and next-project sequence.
 
 Photography and film remain media within these contexts. They do not replace the original categories.
 
@@ -40,10 +40,10 @@ python3 scripts/build_index.py
 
 The restored original covers and interior galleries currently reference the artist's Adobe Portfolio CDN. Downloaded web assets are preserved separately. Localize the final approved selection before ending the Adobe service. The full-resolution photo masters and source videos are not stored in Git.
 
-Detailed personal credits, the two-sentence biography and final project text remain subject to artist review. No direct client relationship is inferred from a pictured brand or product.
+Client, product, agency and service credits supplied by the artist are now explicit in the collection captions and individual project pages. Unprovided client relationships are not inferred. The biography and remaining archival text are still review drafts.
 
 Preview pages carry `noindex`; robots.txt disallows crawling.
 
 ## Rights
 
-Photography, films, artworks and written material remain the property of their respective rights holders. No reuse rights are granted. Instrument Sans is distributed under the SIL Open Font License; see `assets/fonts/OFL.txt`.
+Photography, films, artworks and written material remain the property of their respective rights holders. No reuse rights are granted. The current CSS requests native Helvetica and disables synthesized weights. No Helvetica font binaries are bundled. Identical rendering across devices, including thin and medium cuts, requires the appropriate webfont files. Instrument Sans remains in the archive assets under the SIL Open Font License but is no longer loaded; see `assets/fonts/OFL.txt`.

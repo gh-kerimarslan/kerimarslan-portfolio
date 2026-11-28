@@ -211,7 +211,7 @@
     "title": "Samsung",
     "category": "Photography",
     "year": "2023",
-    "description": "A field collaboration with Samsung, following the textures and light of the natural world.",
+    "description": "Brand ambassador and photography and video content creator for the Samsung Galaxy series, with a role in developing product-focused creative projects.",
     "source": "https://kerimarslan.myportfolio.com/samsung-teamgalaxy-withgalaxy-isbirligi",
     "gallery": [
       "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/3f9af72d-e5ab-4cf2-92dc-03f811b75a9c_rw_1920.jpg?h=4e3c386b5afeb1f2e94c4f543db6df4b",
@@ -235,9 +235,17 @@
     "section": "Field",
     "caption": {
       "title": "Samsung",
-      "context": "#TeamGalaxy · #withGalaxy",
-      "work": "Photography"
-    }
+      "context": "Samsung Galaxy series",
+      "work": "Brand ambassador · Photography & video content",
+      "scope": "Product-focused creative development"
+    },
+    "client": "Samsung",
+    "product": "Samsung Galaxy series",
+    "services": [
+      "Brand ambassador",
+      "Photography & video content",
+      "Product-focused creative development"
+    ]
   },
   {
     "slug": "the-organics-advertising",
@@ -245,7 +253,7 @@
     "section": "Field",
     "category": "Photography",
     "year": "2022",
-    "description": "",
+    "description": "Advertising photography for THE ORGANICS by Red Bull, from concept design through the complete production.",
     "source": "https://kerimarslan.myportfolio.com/the-organics-advertising",
     "gallery": [
       "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/43d2ceff-491d-4035-b449-1ade5c17c8ca_rw_1200.jpg?h=45853b1e2f8515369683d40575893bd6",
@@ -275,16 +283,24 @@
     ],
     "caption": {
       "title": "THE ORGANICS",
-      "context": "",
-      "work": "Advertising photography"
-    }
+      "context": "Client: Red Bull",
+      "work": "Advertising photography",
+      "scope": "Concept design & full production"
+    },
+    "client": "Red Bull",
+    "product": "THE ORGANICS",
+    "services": [
+      "Advertising photography",
+      "Concept design",
+      "Full production"
+    ]
   },
   {
     "slug": "anit-agaclar-tabiatin-sessiz-taniklari",
     "title": "T.C. Çevre, Şehircilik ve İklim Değişikliği Bakanlığı",
     "category": "Photography",
     "year": "2020",
-    "description": "A photographic journey among the monumental trees of Anatolia, made for the Ministry of Environment, Urbanisation and Climate Change.",
+    "description": "A photographic documentary of monumental trees across Türkiye, photographed at more than 150 locations in 76 cities for the Ministry of Environment, Urbanisation and Climate Change.",
     "source": "https://kerimarslan.myportfolio.com/anit-agaclar-tabiatin-sessiz-taniklari",
     "gallery": [
       "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/9ad3bfe0-e7ea-48ad-85cb-3c0f645e8d26_rw_1920.jpg?h=68722b8d1fbb2ec8575cdb7b735ad1ec",
@@ -319,9 +335,17 @@
     "section": "Field",
     "caption": {
       "title": "T.C. Çevre, Şehircilik ve İklim Değişikliği Bakanlığı",
-      "context": "Ancient Trees",
-      "work": "Documentary photography"
-    }
+      "context": "Monumental Trees",
+      "work": "Documentary photography",
+      "scope": "150+ locations across 76 cities"
+    },
+    "client": "T.C. Çevre, Şehircilik ve İklim Değişikliği Bakanlığı",
+    "client_url": "https://csb.gov.tr/",
+    "product": "Monumental Trees",
+    "services": [
+      "Documentary photography",
+      "150+ locations across 76 cities"
+    ]
   },
   {
     "slug": "magaralar-turkiyenin-gizli-hazineleri",
@@ -329,7 +353,7 @@
     "section": "Field",
     "category": "Photography",
     "year": "2020",
-    "description": "",
+    "description": "A photographic documentary made in 50 caves across Türkiye for the Ministry of Environment, Urbanisation and Climate Change.",
     "source": "https://kerimarslan.myportfolio.com/magaralar-turkiyenin-gizli-hazineleri",
     "gallery": [
       "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/2164fa55-52ac-42d9-8918-9749ec142010_rw_1920.jpg?h=26a67e0c03e836b12a53fc1ce5821912",
@@ -342,8 +366,16 @@
     "caption": {
       "title": "T.C. Çevre, Şehircilik ve İklim Değişikliği Bakanlığı",
       "context": "Caves",
-      "work": "Documentary photography"
-    }
+      "work": "Documentary photography",
+      "scope": "50 caves across Türkiye"
+    },
+    "client": "T.C. Çevre, Şehircilik ve İklim Değişikliği Bakanlığı",
+    "client_url": "https://csb.gov.tr/",
+    "product": "Caves",
+    "services": [
+      "Documentary photography",
+      "50 caves across Türkiye"
+    ]
   },
   {
     "slug": "adidas-sezon-kampi-2018",
@@ -351,7 +383,7 @@
     "section": "Field",
     "category": "Photography",
     "year": "2017",
-    "description": "",
+    "description": "A bespoke photographic concept for internal communications, PR and HR, from the shoot and image compositing through to the final visual applications. Created with Facetoface Eventsetter.",
     "source": "https://kerimarslan.myportfolio.com/adidas-sezon-kampi-2018",
     "gallery": [
       "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/b3f45fe1-bbc4-43c3-bab2-e0d8e5da46d5_rw_3840.jpg?h=98d808ad90e77e6567eb3ada0329f2b4"
@@ -364,9 +396,18 @@
     ],
     "caption": {
       "title": "ADIDAS",
-      "context": "",
-      "work": "Event photography"
-    }
+      "context": "Internal communications · PR & HR",
+      "work": "Concept-led photography, compositing & visual applications",
+      "agency": "Facetoface Eventsetter"
+    },
+    "client": "Adidas",
+    "agency": "Facetoface Eventsetter",
+    "product": "Internal communications · PR & HR",
+    "services": [
+      "Concept-led photography",
+      "Image compositing",
+      "Visual applications"
+    ]
   },
   {
     "slug": "puma-advertising",
@@ -374,7 +415,7 @@
     "section": "Field",
     "category": "Photography",
     "year": "2022",
-    "description": "",
+    "description": "Advertising photographs featuring Türkiye national basketball team players and the team jersey for Puma’s kit sponsorship campaign. Agency: Dükkan Prod.",
     "source": "https://kerimarslan.myportfolio.com/puma-advertising",
     "gallery": [
       "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/71256153-745e-4ffa-8e91-2d4070056e9f_rw_1920.jpg?h=efd582fd43d83cdf8161824ff6ff5e48",
@@ -386,9 +427,16 @@
     "films": [],
     "caption": {
       "title": "Puma",
-      "context": "",
-      "work": "Advertising photography"
-    }
+      "context": "Türkiye National Basketball Team · Kit sponsorship",
+      "work": "Advertising photography with national team players",
+      "agency": "Dükkan Prod"
+    },
+    "client": "Puma",
+    "agency": "Dükkan Prod",
+    "product": "Türkiye National Basketball Team · Kit sponsorship",
+    "services": [
+      "Advertising photography with national team players"
+    ]
   },
   {
     "slug": "headshoulders-advertising",
@@ -396,7 +444,7 @@
     "section": "Field",
     "category": "Photography",
     "year": "2022",
-    "description": "",
+    "description": "Advertising photography for Head & Shoulders’ sponsorship collaboration with the Turkish Basketball Federation. Agency: Dükkan Prod.",
     "source": "https://kerimarslan.myportfolio.com/headshoulders-advertising",
     "gallery": [
       "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/c9db9f89-006e-4c97-8094-871cc80adc31_rw_1920.jpg?h=d030ceba46c262d62cd3b13a3aafc74c",
@@ -411,10 +459,17 @@
     "height": 833,
     "films": [],
     "caption": {
-      "title": "Head&Shoulders",
-      "context": "",
-      "work": "Advertising photography"
-    }
+      "title": "Head & Shoulders",
+      "context": "Turkish Basketball Federation sponsorship",
+      "work": "Advertising photography",
+      "agency": "Dükkan Prod"
+    },
+    "client": "Head & Shoulders",
+    "agency": "Dükkan Prod",
+    "product": "Turkish Basketball Federation sponsorship",
+    "services": [
+      "Advertising photography"
+    ]
   },
   {
     "slug": "bjk-seref-turu",
@@ -422,7 +477,7 @@
     "section": "Field",
     "category": "Photography",
     "year": "2018",
-    "description": "",
+    "description": "A complete launch production for BJK’s Şeref Turu, bringing together campaign photographs and promotional films. Agency: Facetoface.",
     "source": "https://kerimarslan.myportfolio.com/bjk-seref-turu",
     "gallery": [
       "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/3e214d29-0e9d-4e4b-823c-0c16f28499a9_rw_1920.jpg?h=0df0bbafb79f4111097bd1817c680673",
@@ -448,8 +503,17 @@
     "caption": {
       "title": "BJK",
       "context": "Şeref Turu",
-      "work": "Photography · TVC"
-    }
+      "work": "Campaign photography & films · Full launch production",
+      "agency": "Facetoface"
+    },
+    "client": "BJK",
+    "agency": "Facetoface",
+    "product": "Şeref Turu",
+    "services": [
+      "Campaign photography",
+      "Promotional films",
+      "Full launch production"
+    ]
   },
   {
     "slug": "metro-gross-market",
@@ -457,7 +521,7 @@
     "section": "Field",
     "category": "Photography",
     "year": "2020",
-    "description": "",
+    "description": "Product launch and advertising photographs introducing Metro Gross Market’s Super Smart checkout.",
     "source": "https://kerimarslan.myportfolio.com/metro-gross-market",
     "gallery": [
       "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/a2809b5f-ab3a-4784-930f-f16520bd82c1_rw_1920.jpg?h=dd71a386ee5cee28b550bc854a25a134",
@@ -471,9 +535,15 @@
     "films": [],
     "caption": {
       "title": "Metro Gross Market",
-      "context": "",
-      "work": "Advertising photography"
-    }
+      "context": "Super Smart checkout",
+      "work": "Product launch & advertising photography"
+    },
+    "client": "Metro Gross Market",
+    "product": "Super Smart checkout",
+    "services": [
+      "Product launch photography",
+      "Advertising photography"
+    ]
   },
   {
     "slug": "freestyle-libre-aboott",
@@ -481,7 +551,7 @@
     "section": "Field",
     "category": "Photography",
     "year": "2017",
-    "description": "",
+    "description": "Product and advertising photography, with stop-motion animation, for Abbott’s FreeStyle Libre. Agency: Kimm Marketing.",
     "source": "https://kerimarslan.myportfolio.com/freestyle-libre-aboott",
     "gallery": [
       "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/4e8c0071-b781-4a14-9f84-37ac3e25b34a_rw_1920.jpg?h=c7fe5103c74d98a30519d56dbf1c0c91",
@@ -494,17 +564,25 @@
     "films": [],
     "caption": {
       "title": "FreeStyle Libre",
-      "context": "Abbott",
-      "work": "Photography · TVC"
+      "context": "Client: Abbott",
+      "work": "Product & advertising photography · Stop-motion animation",
+      "agency": "Kimm Marketing"
     },
-    "cover_scale": 1.09
+    "cover_scale": 1.09,
+    "client": "Abbott",
+    "agency": "Kimm Marketing",
+    "product": "FreeStyle Libre",
+    "services": [
+      "Product & advertising photography",
+      "Stop-motion animation"
+    ]
   },
   {
     "slug": "the-organics-event",
     "title": "The Organics",
     "category": "Photography",
     "year": "2023",
-    "description": "People, encounters and the atmosphere of a live event.",
+    "description": "Photography and films documenting THE ORGANICS events across Türkiye.",
     "source": "https://kerimarslan.myportfolio.com/the-organics-event",
     "gallery": [
       "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/f1057741-9cae-4581-9d55-95a36948b7a0_rw_1920.jpg?h=72ba6ee33b84b885e8cfa9240ddabf82",
@@ -538,17 +616,22 @@
     "height": 1082,
     "section": "Field",
     "caption": {
-      "title": "The Organics",
-      "context": "",
-      "work": "Documentary & event photography"
-    }
+      "title": "THE ORGANICS",
+      "context": "Türkiye events · Client: Red Bull",
+      "work": "Event photography & film"
+    },
+    "client": "Red Bull",
+    "product": "THE ORGANICS · Türkiye events",
+    "services": [
+      "Event photography & film"
+    ]
   },
   {
     "slug": "red-bull",
     "title": "Red Bull",
     "category": "Photography",
     "year": "2023",
-    "description": "Events, gatherings and the moments between them. An ongoing photographic selection.",
+    "description": "Photography and films documenting Red Bull events in Türkiye, bringing together the people, atmosphere and moments of each gathering.",
     "source": "https://kerimarslan.myportfolio.com/red-bull",
     "gallery": [
       "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/4670d08a-001c-421a-bb76-17f69d063df3_rw_1920.jpg?h=84048668c62c959affdd3ff5d8789c53",
@@ -583,9 +666,14 @@
     "section": "Field",
     "caption": {
       "title": "Red Bull",
-      "context": "",
-      "work": "Documentary & event photography"
-    }
+      "context": "Türkiye events",
+      "work": "Event photography & film"
+    },
+    "client": "Red Bull",
+    "product": "Türkiye events",
+    "services": [
+      "Event photography & film"
+    ]
   },
   {
     "slug": "alamet-the-omen",
@@ -713,7 +801,7 @@
     "title": "Girişimcilik Vakfı",
     "category": "Film",
     "year": "2026",
-    "description": "The Fellow Program’s 12th class graduation. A film of a shared milestone.",
+    "description": "Ongoing photography and film production for Girişimcilik Vakfı events, including the Fellow Program. Individual gatherings build into longer narratives across the program. The film shown here documents the 12th class graduation.",
     "source": "https://improduction.co/",
     "gallery": [],
     "cover": "assets/work/girvak-fellow-hd.webp",
@@ -725,9 +813,16 @@
     "section": "Field",
     "caption": {
       "title": "Girişimcilik Vakfı",
-      "context": "Fellow Program · 12th Class Graduation",
-      "work": "Film"
-    }
+      "context": "Events & Fellow Program",
+      "work": "Photography, film & ongoing event documentation"
+    },
+    "client": "Girişimcilik Vakfı",
+    "product": "Events & Fellow Program",
+    "services": [
+      "Event photography",
+      "Film production",
+      "Multi-event storytelling"
+    ]
   },
   {
     "slug": "dyson",
@@ -748,7 +843,8 @@
       "title": "Dyson",
       "context": "Supersonic",
       "work": "Event film"
-    }
+    },
+    "in_collection": false
   },
   {
     "slug": "grundig",
@@ -769,14 +865,15 @@
       "title": "Grundig",
       "context": "Ruhun Doysun",
       "work": "Event film"
-    }
+    },
+    "in_collection": false
   },
   {
     "slug": "mix-festival",
     "title": "%100 Müzik / Mix Festival",
     "category": "Film",
     "year": "",
-    "description": "Music, movement and a crowd sharing the same moment.",
+    "description": "A festival film capturing the music, movement and shared atmosphere of %100 Müzik / Mix Festival.",
     "source": "https://improduction.co/",
     "gallery": [],
     "cover": "assets/work/mix-festival-hd.webp",
@@ -789,7 +886,11 @@
     "caption": {
       "title": "%100 Müzik",
       "context": "Mix Festival",
-      "work": "Event film"
-    }
+      "work": "Festival film"
+    },
+    "product": "Mix Festival",
+    "services": [
+      "Festival film"
+    ]
   }
 ]

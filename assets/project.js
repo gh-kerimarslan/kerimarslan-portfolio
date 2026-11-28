@@ -25,7 +25,7 @@ dialog.addEventListener('keydown', event => {
 });
 async function renderProject() {
   const slug = new URLSearchParams(location.search).get('slug');
-  const response = await fetch('content/projects.json?v=r05');
+  const response = await fetch('content/projects.json?v=r06');
   if (!response.ok) throw new Error('Project collection unavailable');
   const projects = await response.json();
   const project = projects.find(item => item.slug === slug);
@@ -46,6 +46,19 @@ async function renderProject() {
   document.getElementById('project-title').textContent = project.title;
   document.getElementById('project-meta').textContent = [project.section, project.year].filter(Boolean).join(' / ');
   document.getElementById('project-description').textContent = project.description;
+  const credits = document.getElementById('project-credits');
+  const addCredit = (label, value, href) => {
+    if (!value) return;
+    const row = make('div'); row.append(make('dt', '', label));
+    const entry = make('dd');
+    if (href) { const link = make('a', '', value); link.href = href; link.target = '_blank'; link.rel = 'noopener noreferrer'; entry.append(link); }
+    else entry.textContent = value;
+    row.append(entry); credits.append(row);
+  };
+  addCredit('Client', project.client, project.client_url);
+  addCredit('Project / product', project.product);
+  addCredit('Work', project.services?.join(' · '));
+  addCredit('Agency', project.agency);
   const media = document.getElementById('project-media');
   for (const id of project.films) {
     const player = make('div', 'project-film');
@@ -76,7 +89,7 @@ async function renderProject() {
   details.append(make('p', '', `Selected from ${project.category.toLowerCase()} work.`));
   const original = make('a', '', 'View original project'); original.href = project.source; original.target = '_blank'; original.rel = 'noopener noreferrer';
   const originalText = make('p'); originalText.append(original); details.append(originalText);
-  const sectionProjects = projects.filter(item => item.section === project.section);
+  const sectionProjects = projects.filter(item => item.section === project.section && item.in_collection !== false);
   const next = sectionProjects[(sectionProjects.indexOf(project) + 1) % sectionProjects.length];
   const nextArea = document.getElementById('next-project'); nextArea.append(make('p', '', 'Next project'));
   const nextLink = make('a', '', next.title); nextLink.href = `project.html?slug=${encodeURIComponent(next.slug)}`; nextArea.append(nextLink);
