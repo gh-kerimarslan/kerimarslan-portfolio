@@ -1,6 +1,17 @@
 (() => {
   'use strict';
   const pendingKey = 'kerim:pending-navigation';
+  const version = 'r09a';
+  function decorateLinks() {
+    for (const link of document.querySelectorAll('a[href]')) {
+      const raw = link.getAttribute('href');
+      if (!raw || raw.startsWith('#')) continue;
+      const url = new URL(link.href, location.href);
+      if (url.origin !== location.origin) continue;
+      url.searchParams.set('v', version);
+      link.href = url.href;
+    }
+  }
   let scrollTimer;
   const entryId = () => `${Date.now().toString(36)}-${Math.random().toString(36).slice(2)}`;
   const sameSite = value => { try { return new URL(value, location.href).origin === location.origin; } catch { return false; } };
@@ -51,6 +62,7 @@
   window.addEventListener('pagehide', saveScroll);
   window.addEventListener('pageshow', event => { if (event.persisted) restoreScroll(); });
   window.addEventListener('popstate', () => { clearTimeout(scrollTimer); update(); });
-  window.portfolioHistory = { push, back, saveScroll, restoreScroll, update };
+  window.portfolioHistory = { push, back, saveScroll, restoreScroll, update, decorateLinks };
+  decorateLinks();
   update();
 })();

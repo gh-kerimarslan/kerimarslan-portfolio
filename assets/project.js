@@ -25,7 +25,7 @@ dialog.addEventListener('keydown', event => {
 });
 async function renderProject() {
   const slug = new URLSearchParams(location.search).get('slug');
-  const response = await fetch('content/projects.json?v=r09');
+  const response = await fetch('content/projects.json?v=r09a');
   if (!response.ok) throw new Error('Project collection unavailable');
   const projects = await response.json();
   const project = projects.find(item => item.slug === slug);
@@ -97,6 +97,7 @@ async function renderProject() {
   const next = sectionProjects[(sectionProjects.indexOf(project) + 1) % sectionProjects.length];
   const nextArea = document.getElementById('next-project'); nextArea.append(make('p', '', 'Next project'));
   const nextLink = make('a', '', next.title); nextLink.href = `project.html?slug=${encodeURIComponent(next.slug)}`; nextArea.append(nextLink);
+  window.portfolioHistory.decorateLinks();
   window.portfolioHistory.restoreScroll();
 }
 renderProject().catch(() => {

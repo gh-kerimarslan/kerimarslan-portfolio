@@ -20,7 +20,7 @@ def build_headers(root,projects):
         tag='h1' if filename=='index.html' else 'p'
         back='<button class="history-back" type="button" data-history-back hidden aria-label="Go back to the previous page">Back</button>' if filename=='index.html' else ''
         page_nav=nav.replace('NAV_BACK',back)
-        header=f'''<header class="header"><div class="masthead-row"><a class="brand-home" href="./" aria-label="Kerim Arslan, home"><img class="brand-mark" src="assets/brand/kerim-arslan-symbol.svg?v=r09" width="1048" height="912" alt=""><span class="wordmark">KERİM ARSLAN</span></a><{tag} class="masthead-slogan">Creating, curating, capturing.</{tag}><a class="header-mail" href="mailto:mail@kerimarslan.com.tr">Let’s talk</a></div>{page_nav}</header>'''
+        header=f'''<header class="header"><div class="masthead-row"><a class="brand-home" href="./" aria-label="Kerim Arslan, home"><img class="brand-mark" src="assets/brand/kerim-arslan-symbol.svg?v=r09a" width="1048" height="912" alt=""><span class="wordmark">KERİM ARSLAN</span></a><{tag} class="masthead-slogan">Creating, curating, capturing.</{tag}><a class="header-mail" href="mailto:mail@kerimarslan.com.tr">Let’s talk</a></div>{page_nav}</header>'''
         page=root/filename;s=page.read_text();s=re.sub(r'<header class="header">.*?</header>',lambda _:header,s,flags=re.S);page.write_text(s)
 
 if __name__=='__main__':
