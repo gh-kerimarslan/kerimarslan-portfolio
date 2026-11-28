@@ -3,7 +3,7 @@
   "navigation": [
     "Studio",
     "Field",
-    "Art",
+    "Practice",
     "About"
   ],
   "original_project_order": {
@@ -42,5 +42,17 @@
     "dyson",
     "grundig",
     "mix-festival"
-  ]
+  ],
+  "section_labels": {
+    "Studio": "Studio",
+    "Field": "Field",
+    "Art": "Practice",
+    "About": "About"
+  },
+  "section_slugs": {
+    "Studio": "studio",
+    "Field": "field",
+    "Art": "practice",
+    "About": "about"
+  }
 }

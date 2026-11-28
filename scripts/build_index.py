@@ -28,3 +28,6 @@ print('Built',len(parts),'collection projects in the original structure')
 
 from build_header import build_headers
 build_headers(root,projects)
+
+from build_about import build_about
+build_about(root)

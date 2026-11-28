@@ -116,5 +116,12 @@
     "width": 719,
     "height": 629,
     "derivative": "Original embedded PNG bytes; no redraw, recolouring or generative editing"
+  },
+  {
+    "file": "assets/about/kerim-arslan.webp",
+    "source": "Artist-supplied ACC archive / Kerim_Arslan_Artists_Avatar_BW.jpg",
+    "derivative": "Web-sized WebP, fit within 960 × 1200, original proportions; no crop or retouching",
+    "width": 960,
+    "height": 1200
   }
 ]

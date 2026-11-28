@@ -1,27 +1,30 @@
 'use strict';
 const links = [...document.querySelectorAll('[data-section-link]')];
 const cards = [...document.querySelectorAll('.work-card')];
-const title = document.getElementById('work-title');
-const validSections = ['Studio', 'Field', 'Art'];
+const work = document.getElementById('work');
+const about = document.getElementById('about');
 function readSection() {
+  if (location.hash === '#about') return 'About';
   const value = new URLSearchParams(location.search).get('section')?.toLowerCase();
-  return validSections.find(section => section.toLowerCase() === value) || 'Field';
+  return links.find(link => link.dataset.sectionSlug === value || link.dataset.sectionLink.toLowerCase() === value)?.dataset.sectionLink || 'Field';
 }
 function showSection(section) {
+  const label = links.find(link => link.dataset.sectionLink === section)?.dataset.sectionLabel || section;
   window.setCollectionSection?.(section);
+  work.hidden = section === 'About';
+  about.hidden = section !== 'About';
+  work.setAttribute('aria-label', `${label} collection`);
   for (const card of cards) card.hidden = card.dataset.section !== section;
-  for (const link of links) {
-    if (link.dataset.sectionLink === section) link.setAttribute('aria-current', 'page');
-    else link.removeAttribute('aria-current');
-  }
-  title.textContent = section.toUpperCase();
+  document.getElementById('collection-status').textContent = section === 'About' ? 'About Kerim Arslan' : `${label} collection`;
+  document.title = `${label} — Kerim Arslan`;
 }
 for (const link of links) {
   link.addEventListener('click', event => {
+    if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
     event.preventDefault();
     history.pushState({}, '', link.href);
     showSection(link.dataset.sectionLink);
-    document.getElementById('work').scrollIntoView();
+    window.scrollTo({ top: 0, behavior: 'instant' });
   });
 }
 window.addEventListener('popstate', () => showSection(readSection()));

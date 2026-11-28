@@ -4,15 +4,15 @@
 
 English-first portfolio development for kerimarslan.com.tr.
 
-## Current preview / R07
+## Current preview / R08
 
-The main navigation follows the artist's original hierarchy: **STUDIO / FIELD / ART / ABOUT**. FIELD opens by default. The original 7 STUDIO, 12 FIELD and 4 ART projects retain their existing titles and sequence. Girişimcilik Vakfı and Mix Festival also appear in FIELD. Dyson and Grundig remain in the archive data but are omitted from the current collection and next-project sequence.
+The main navigation follows the artist's original hierarchy: **STUDIO / FIELD / PRACTICE / ABOUT**. FIELD opens by default. The original 7 STUDIO, 12 FIELD and 4 ART projects retain their existing titles and sequence. Girişimcilik Vakfı and Mix Festival also appear in FIELD. Dyson and Grundig remain in the archive data but are omitted from the current collection and next-project sequence.
 
 Photography and film remain media within these contexts. They do not replace the original categories.
 
 Covers run edge to edge in a responsive 16:8 frame with a centred crop. Project photographs also run edge to edge and retain their source proportions. Decorative dividers and link underlines have been removed; text retains readable side margins and keyboard focus remains visible. Six low-resolution cover selections were corrected using larger source images or full project frames; see `docs/image-quality-r03.md`. The red navigation accent is exploratory.
 
-The header stays visible while scrolling. It carries the artist’s original red K mark, a centred Creating, Curating, Capturing. masthead and a separate navigation row. STUDIO / FIELD / ART open accessible project disclosures with a view-all link. The same mark also appears in the contact footer. Centred three- or four-line captions frame the collection with the brand or work title, context when documented, medium and published year. Project counts and the introductory location label have been removed. The homepage introduction is compact. The two-sentence biography reflects listening and accompanying people in how they and their work wish to be seen. The final Nelumbo Studios / IM Production panels and contact footer are preserved from R01.
+The header stays visible while scrolling. It carries the artist’s original red K mark, a centred Creating, Curating, Capturing. masthead and a separate navigation row. Category names navigate directly to their collection; adjacent chevrons open project disclosures. Navigation is right-aligned and active categories are red, bold and underlined. The original Art grouping is presented as Practice; old art links remain supported. About opens its own view with a source-based biography, selected milestones and two Apaçık Radyo archive links. The same mark also appears in the contact footer. Centred three- or four-line captions frame the collection with the brand or work title, context when documented, medium and published year. Project counts and the introductory location label have been removed. The homepage introduction is compact. The expanded biography and selected milestones use the supplied ACC archive and the artist’s account of cultural documentation in 2010. The final Nelumbo Studios / IM Production panels and contact footer are preserved from R01.
 
 ## Development
 

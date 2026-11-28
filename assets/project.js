@@ -25,7 +25,7 @@ dialog.addEventListener('keydown', event => {
 });
 async function renderProject() {
   const slug = new URLSearchParams(location.search).get('slug');
-  const response = await fetch('content/projects.json?v=r07');
+  const response = await fetch('content/projects.json?v=r08');
   if (!response.ok) throw new Error('Project collection unavailable');
   const projects = await response.json();
   const project = projects.find(item => item.slug === slug);
@@ -37,15 +37,17 @@ async function renderProject() {
   }
   currentTitle = project.title;
   window.setCollectionSection?.(project.section);
-  const sectionHref = `./?section=${project.section.toLowerCase()}#work`;
+  const sectionLink = document.querySelector(`[data-section-link="${project.section}"]`);
+  const sectionLabel = sectionLink?.dataset.sectionLabel || project.section;
+  const sectionHref = sectionLink?.getAttribute('href') || `./?section=${project.section.toLowerCase()}`;
   document.querySelector('.project-intro > .text-link').href = sectionHref;
-  document.querySelector('.project-intro > .text-link').textContent = `Back to ${project.section.toUpperCase()}`;
+  document.querySelector('.project-intro > .text-link').textContent = `Back to ${sectionLabel.toUpperCase()}`;
   document.querySelector('.project-footer > a').href = sectionHref;
-  document.querySelector('.project-footer > a').textContent = `All ${project.section.toUpperCase()} work`;
+  document.querySelector('.project-footer > a').textContent = `All ${sectionLabel.toUpperCase()} work`;
   document.title = `${project.title} — Kerim Arslan`;
   document.querySelector('meta[name="description"]').content = project.description;
   document.getElementById('project-title').textContent = project.title;
-  document.getElementById('project-meta').textContent = [project.section, project.year].filter(Boolean).join(' / ');
+  document.getElementById('project-meta').textContent = [sectionLabel, project.year].filter(Boolean).join(' / ');
   document.getElementById('project-description').textContent = project.description;
   const credits = document.getElementById('project-credits');
   const addCredit = (label, value, href) => {
