@@ -15,6 +15,8 @@
   }
   function sync(record) {
     const { video, card } = record;
+    const rect = card.querySelector('.work-image').getBoundingClientRect();
+    record.visible = !card.hidden && rect.bottom > 0 && rect.top < innerHeight;
     const allowed = !reduced.matches && (!connection?.saveData || record.optedIn);
     if (!record.visible || card.hidden || document.hidden || !allowed || record.manualPaused || record.blocked) {
       video.pause(); controls(record); return;
@@ -71,6 +73,11 @@
     video.addEventListener('error', () => { video.classList.remove('has-frame'); record.blocked = true; controls(record); });
     observer.observe(video);
   }
+  let scrollFrame = 0;
+  window.addEventListener('scroll', () => {
+    if (!scrollFrame) scrollFrame = requestAnimationFrame(() => { scrollFrame = 0; update(); });
+  }, { passive: true });
+  window.addEventListener('resize', update);
   mobile.addEventListener('change', update);
   reduced.addEventListener('change', update);
   connection?.addEventListener('change', update);

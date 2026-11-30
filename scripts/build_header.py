@@ -19,7 +19,7 @@ def build_headers(root,projects):
     for filename in ['index.html','project.html']:
         tag='h1' if filename=='index.html' else 'p'
         page_nav=nav
-        header=f'''<header class="header"><div class="masthead-row"><div class="masthead-brand"><a class="brand-home" href="./?section=field" data-home aria-label="Kerim Arslan, home"><img class="brand-mark" src="assets/brand/kerim-arslan-symbol.svg?v=r13" width="1048" height="912" alt=""><span class="wordmark">KERİM ARSLAN</span></a></div><{tag} class="masthead-slogan"><a href="./?section=field" data-home aria-label="Home, Field collection">Creating, curating, capturing.</a></{tag}>{page_nav}</div></header>'''
+        header=f'''<header class="header"><div class="masthead-row"><div class="masthead-brand"><a class="brand-home" href="./?section=field" data-home aria-label="Kerim Arslan, home"><img class="brand-mark" src="assets/brand/kerim-arslan-symbol.svg?v=r13a" width="1048" height="912" alt=""><span class="wordmark">KERİM ARSLAN</span></a></div><{tag} class="masthead-slogan"><a href="./?section=field" data-home aria-label="Home, Field collection">Creating, curating, capturing.</a></{tag}>{page_nav}</div></header>'''
         page=root/filename;s=page.read_text();s=re.sub(r'<header class="header">.*?</header>',lambda _:header,s,flags=re.S);page.write_text(s)
 
 if __name__=='__main__':
