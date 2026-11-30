@@ -17,6 +17,7 @@ function showSection(section) {
   for (const card of cards) card.hidden = card.dataset.section !== section;
   document.getElementById('collection-status').textContent = section === 'About' ? 'About Kerim Arslan' : `${label} collection`;
   document.title = `${label} — Kerim Arslan`;
+  window.portfolioMotion?.update();
 }
 for (const link of [...links, ...document.querySelectorAll('[data-home]')]) {
   link.addEventListener('click', event => {

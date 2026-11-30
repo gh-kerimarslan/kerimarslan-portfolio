@@ -1,0 +1,384 @@
+[
+  {
+    "slug": "patek-philippe",
+    "duration_seconds": 4,
+    "fps": 24,
+    "method": "Composited softbox reflection over a static artist photograph; no generative reconstruction",
+    "wide": {
+      "source": "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/7a54a016-4260-4a46-bb4d-d137d1d6a5fe_rwc_0x322x1920x1082x1920.jpg?h=451281697f9792cc14256d6e30584a62",
+      "cache_file": "patek-philippe.jpg",
+      "size": [
+        1920,
+        960
+      ],
+      "light": {
+        "mode": "glass",
+        "centre": [
+          0.50156,
+          0.528125
+        ],
+        "radius": [
+          0.19114583333333332,
+          0.375
+        ],
+        "strength": 0.36,
+        "edge": 0.095,
+        "start": 0.17,
+        "travel": 0.7,
+        "width": 0.067
+      }
+    },
+    "mobile": {
+      "source": "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/f9f74a12-ae18-404b-a58b-4ef566c31386_rw_1920.jpg?h=574d2474a1b51bd7931e68720e46a66a",
+      "cache_file": "patek-philippe-gallery.jpg",
+      "size": [
+        768,
+        960
+      ],
+      "light": {
+        "mode": "glass",
+        "centre": [
+          0.5,
+          0.5
+        ],
+        "radius": [
+          0.4,
+          0.32
+        ],
+        "strength": 0.36,
+        "edge": 0.095,
+        "start": -0.12,
+        "travel": 1.24,
+        "width": 0.12
+      }
+    }
+  },
+  {
+    "slug": "rolex",
+    "duration_seconds": 4,
+    "fps": 24,
+    "method": "Composited softbox reflection over a static artist photograph; no generative reconstruction",
+    "wide": {
+      "source": "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/0f63f8f1-aa8b-4bd1-8130-bea8a0591ea5_rwc_0x0x3834x2161x3834.jpg?h=a8fb77f0a0eddbc8057b50dddbc53eb4",
+      "cache_file": "rolex.jpg",
+      "size": [
+        1920,
+        960
+      ],
+      "light": {
+        "mode": "metal",
+        "centre": [
+          0.52,
+          0.54
+        ],
+        "radius": [
+          0.18,
+          0.46
+        ],
+        "strength": 0.38,
+        "edge": 0.1,
+        "width": 0.075,
+        "colour": [
+          1,
+          0.98,
+          0.94
+        ]
+      }
+    },
+    "mobile": {
+      "source": "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/0f63f8f1-aa8b-4bd1-8130-bea8a0591ea5_rwc_0x0x3834x2161x3834.jpg?h=a8fb77f0a0eddbc8057b50dddbc53eb4",
+      "cache_file": "rolex.jpg",
+      "size": [
+        768,
+        960
+      ],
+      "light": {
+        "mode": "metal",
+        "centre": [
+          0.53,
+          0.53
+        ],
+        "radius": [
+          0.38,
+          0.39
+        ],
+        "strength": 0.38,
+        "edge": 0.1,
+        "width": 0.12,
+        "colour": [
+          1,
+          0.98,
+          0.94
+        ]
+      }
+    }
+  },
+  {
+    "slug": "milimetric",
+    "duration_seconds": 4,
+    "fps": 24,
+    "method": "Composited softbox reflection over a static artist photograph; no generative reconstruction",
+    "wide": {
+      "source": "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/01d243df-7cf0-46d1-9df1-c3028962debc_rwc_0x17x1920x1082x1920.jpg?h=02bfec5106f4c9db8a50f219a42beed1",
+      "cache_file": "milimetric.jpg",
+      "size": [
+        1920,
+        960
+      ],
+      "light": {
+        "mode": "fabric",
+        "strength": 0.22,
+        "edge": 0.02,
+        "width": 0.16,
+        "colour": [
+          1,
+          0.98,
+          0.95
+        ]
+      }
+    },
+    "mobile": {
+      "source": "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/9aa74ed5-4c7b-4bfc-ba98-a27ca65f89f9_rw_1920.jpg?h=5a046481fd468423c58da1146d1d31e7",
+      "cache_file": "milimetric-gallery.jpg",
+      "size": [
+        768,
+        960
+      ],
+      "light": {
+        "mode": "fabric",
+        "strength": 0.22,
+        "edge": 0.02,
+        "width": 0.16,
+        "colour": [
+          1,
+          0.98,
+          0.95
+        ]
+      }
+    }
+  },
+  {
+    "slug": "desk",
+    "duration_seconds": 4,
+    "fps": 24,
+    "method": "Composited softbox reflection over a static artist photograph; no generative reconstruction",
+    "wide": {
+      "source": "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/7abdb8b0-647a-445f-8446-ae131a0c8850_rwc_0x436x1200x676x1200.jpg?h=82bcb8ae3157125e8b2a20946182e560",
+      "cache_file": "desk.jpg",
+      "size": [
+        1200,
+        600
+      ],
+      "light": {
+        "mode": "metal",
+        "centre": [
+          0.5,
+          0.43
+        ],
+        "radius": [
+          0.06,
+          0.52
+        ],
+        "strength": 0.4,
+        "edge": 0.14,
+        "width": 0.035,
+        "colour": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    "mobile": {
+      "source": "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/d40c3757-7104-4b56-85bb-10e97c57f464_rw_1200.jpg?h=a98d261b174df1c13302c6a07914a2e4",
+      "cache_file": "desk-gallery.jpg",
+      "size": [
+        768,
+        960
+      ],
+      "light": {
+        "mode": "metal",
+        "centre": [
+          0.5,
+          0.52
+        ],
+        "radius": [
+          0.15,
+          0.5
+        ],
+        "strength": 0.4,
+        "edge": 0.14,
+        "width": 0.075,
+        "colour": [
+          1,
+          1,
+          1
+        ]
+      },
+      "crop": [
+        200,
+        100,
+        1000,
+        1100
+      ]
+    }
+  },
+  {
+    "slug": "pelikan",
+    "duration_seconds": 4,
+    "fps": 24,
+    "method": "Composited softbox reflection over a static artist photograph; no generative reconstruction",
+    "wide": {
+      "source": "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/8409fe1b-ed88-41c5-8f06-bb05675bc582_rwc_0x343x1200x676x1200.jpg?h=e7e3e9be864632b45bb36ad80ab87d66",
+      "cache_file": "pelikan.jpg",
+      "size": [
+        1200,
+        600
+      ],
+      "light": {
+        "mode": "gold",
+        "centre": [
+          0.5,
+          0.43
+        ],
+        "radius": [
+          0.07,
+          0.42
+        ],
+        "strength": 0.34,
+        "edge": 0.12,
+        "width": 0.038,
+        "colour": [
+          1,
+          0.98,
+          0.88
+        ]
+      }
+    },
+    "mobile": {
+      "source": "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/f3b45d2f-0cf9-4837-87e6-967fa43b5021_rw_1200.jpg?h=0b501d61639a27755bdcab96258b002d",
+      "cache_file": "pelikan-gallery-07.jpg",
+      "size": [
+        768,
+        960
+      ],
+      "light": {
+        "mode": "gold",
+        "centre": [
+          0.5,
+          0.45
+        ],
+        "radius": [
+          0.18,
+          0.45
+        ],
+        "strength": 0.34,
+        "edge": 0.12,
+        "width": 0.1,
+        "colour": [
+          1,
+          0.98,
+          0.88
+        ]
+      },
+      "crop": [
+        216,
+        100,
+        984,
+        1060
+      ]
+    }
+  },
+  {
+    "slug": "nelumbo-studios",
+    "duration_seconds": 4,
+    "fps": 24,
+    "method": "Composited softbox reflection over a static artist photograph; no generative reconstruction",
+    "wide": {
+      "source": "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/df1a13c6-bed7-49ef-95d4-f99e8c02234c_rwc_0x1221x1920x1082x1920.jpg?h=85fbe19219bc9ab0b27d31bc2edea1f9",
+      "cache_file": "nelumbo-studios.jpg",
+      "size": [
+        1920,
+        960
+      ],
+      "light": {
+        "mode": "sculpture",
+        "strength": 0.29,
+        "edge": 0.08,
+        "width": 0.1,
+        "colour": [
+          0.87,
+          0.95,
+          1
+        ]
+      }
+    },
+    "mobile": {
+      "source": "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/c08549c5-caee-499c-bb39-8b93490f2d2d_rw_1920.jpg?h=386372f4fd350711eb5afc5677417631",
+      "cache_file": "nelumbo-studios-gallery.jpg",
+      "size": [
+        768,
+        960
+      ],
+      "light": {
+        "mode": "sculpture",
+        "strength": 0.29,
+        "edge": 0.08,
+        "width": 0.1,
+        "colour": [
+          0.87,
+          0.95,
+          1
+        ]
+      }
+    }
+  },
+  {
+    "slug": "macka-sanat-galerisi-gonul-nuhoglu",
+    "duration_seconds": 4,
+    "fps": 24,
+    "method": "Composited softbox reflection over a static artist photograph; no generative reconstruction",
+    "wide": {
+      "source": "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/e7bafd98-ff86-4efa-b5ec-2a4b031fad2f_rwc_64x194x1782x1004x1782.jpg?h=1228f58c0338627a1a099010a3118bbf",
+      "cache_file": "macka-sanat-galerisi-gonul-nuhoglu.jpg",
+      "size": [
+        1760,
+        880
+      ],
+      "light": {
+        "mode": "gallery",
+        "strength": 0.14,
+        "edge": 0.02,
+        "width": 0.16,
+        "colour": [
+          1,
+          0.96,
+          0.88
+        ]
+      }
+    },
+    "mobile": {
+      "source": "https://cdn.myportfolio.com/76a57b92-50b9-4849-8fe0-88b2eefa259c/e7bafd98-ff86-4efa-b5ec-2a4b031fad2f_rwc_64x194x1782x1004x1782.jpg?h=1228f58c0338627a1a099010a3118bbf",
+      "cache_file": "macka-sanat-galerisi-gonul-nuhoglu.jpg",
+      "size": [
+        768,
+        960
+      ],
+      "light": {
+        "mode": "gallery",
+        "strength": 0.14,
+        "edge": 0.02,
+        "width": 0.16,
+        "colour": [
+          1,
+          0.96,
+          0.88
+        ]
+      },
+      "centering": [
+        0.34,
+        0.5
+      ]
+    }
+  }
+]

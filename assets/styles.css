@@ -287,3 +287,15 @@ dialog{max-width:none;max-height:none;width:100vw;height:100dvh;border:0;padding
  .header .collection-link,.header .about-nav{letter-spacing:.03em}
  .header .menu-panel{top:100%}
 }
+
+/* R13: four-second lighting loops, with individually framed portrait covers. */
+.motion-cover .work-cover-link{position:absolute;inset:0;display:block}
+.motion-cover picture{display:block;width:100%;height:100%}
+.motion-cover .cover-motion{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;opacity:0;pointer-events:none}
+.motion-cover .cover-motion.has-frame{opacity:1}
+.motion-card a:hover img{opacity:1}
+.cover-motion-toggle{position:absolute;z-index:1;right:1rem;bottom:1rem;border:0;border-radius:0;background:rgba(244,244,242,.92);padding:.55rem .8rem;font-size:.875rem;font-weight:400;letter-spacing:.02em;line-height:1.4;min-height:2.75rem;min-width:3.5rem}
+.cover-motion-toggle[hidden]{display:none}
+.cover-motion-toggle:hover{color:var(--accent)}
+@media(max-width:650px){.work-image.motion-cover{aspect-ratio:4/5}}
+@media(prefers-reduced-motion:reduce){.cover-motion,.cover-motion-toggle{display:none!important}}
