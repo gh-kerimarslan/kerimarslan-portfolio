@@ -63,17 +63,6 @@
       "title": "Rolex",
       "context": "",
       "work": "Photography"
-    },
-    "cover_motion": {
-      "desktop": "assets/motion/rolex-wide.mp4",
-      "mobile": "assets/motion/rolex-mobile.mp4",
-      "desktop_poster": "assets/motion/rolex-wide.webp",
-      "mobile_poster": "assets/motion/rolex-mobile.webp",
-      "desktop_width": 1920,
-      "desktop_height": 960,
-      "mobile_width": 768,
-      "mobile_height": 960,
-      "duration_seconds": 4
     }
   },
   {
@@ -99,17 +88,6 @@
       "title": "Milimetric",
       "context": "",
       "work": "Photography"
-    },
-    "cover_motion": {
-      "desktop": "assets/motion/milimetric-wide.mp4",
-      "mobile": "assets/motion/milimetric-mobile.mp4",
-      "desktop_poster": "assets/motion/milimetric-wide.webp",
-      "mobile_poster": "assets/motion/milimetric-mobile.webp",
-      "desktop_width": 1920,
-      "desktop_height": 960,
-      "mobile_width": 768,
-      "mobile_height": 960,
-      "duration_seconds": 4
     }
   },
   {
@@ -143,17 +121,6 @@
       "title": "Mont Blanc",
       "context": "",
       "work": "Photography"
-    },
-    "cover_motion": {
-      "desktop": "assets/motion/desk-wide.mp4",
-      "mobile": "assets/motion/desk-mobile.mp4",
-      "desktop_poster": "assets/motion/desk-wide.webp",
-      "mobile_poster": "assets/motion/desk-mobile.webp",
-      "desktop_width": 1200,
-      "desktop_height": 600,
-      "mobile_width": 768,
-      "mobile_height": 960,
-      "duration_seconds": 4
     }
   },
   {
@@ -189,17 +156,6 @@
       "title": "Pelikan",
       "context": "",
       "work": "Photography"
-    },
-    "cover_motion": {
-      "desktop": "assets/motion/pelikan-wide.mp4",
-      "mobile": "assets/motion/pelikan-mobile.mp4",
-      "desktop_poster": "assets/motion/pelikan-wide.webp",
-      "mobile_poster": "assets/motion/pelikan-mobile.webp",
-      "desktop_width": 1200,
-      "desktop_height": 600,
-      "mobile_width": 768,
-      "mobile_height": 960,
-      "duration_seconds": 4
     }
   },
   {
@@ -233,17 +189,6 @@
       "title": "Nelumbo Studios",
       "context": "Arif Çekderi · Chordata Nihil",
       "work": "Sculpture photography"
-    },
-    "cover_motion": {
-      "desktop": "assets/motion/nelumbo-studios-wide.mp4",
-      "mobile": "assets/motion/nelumbo-studios-mobile.mp4",
-      "desktop_poster": "assets/motion/nelumbo-studios-wide.webp",
-      "mobile_poster": "assets/motion/nelumbo-studios-mobile.webp",
-      "desktop_width": 1920,
-      "desktop_height": 960,
-      "mobile_width": 768,
-      "mobile_height": 960,
-      "duration_seconds": 4
     }
   },
   {
@@ -270,17 +215,6 @@
       "title": "Maçka Sanat Galerisi",
       "context": "Gönül Nuhoğlu",
       "work": "Exhibition photography"
-    },
-    "cover_motion": {
-      "desktop": "assets/motion/macka-sanat-galerisi-gonul-nuhoglu-wide.mp4",
-      "mobile": "assets/motion/macka-sanat-galerisi-gonul-nuhoglu-mobile.mp4",
-      "desktop_poster": "assets/motion/macka-sanat-galerisi-gonul-nuhoglu-wide.webp",
-      "mobile_poster": "assets/motion/macka-sanat-galerisi-gonul-nuhoglu-mobile.webp",
-      "desktop_width": 1760,
-      "desktop_height": 880,
-      "mobile_width": 768,
-      "mobile_height": 960,
-      "duration_seconds": 4
     }
   },
   {
