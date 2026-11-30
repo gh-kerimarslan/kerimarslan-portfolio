@@ -18,9 +18,8 @@ def build_headers(root,projects):
     nav='<nav class="collection-nav" aria-label="Collections">'+''.join(menus)+'<a class="about-nav" href="./?section=about" data-section-link="About" data-section-label="About" data-section-slug="about">ABOUT</a></nav>'
     for filename in ['index.html','project.html']:
         tag='h1' if filename=='index.html' else 'p'
-        back='<button class="history-back" type="button" data-history-back hidden aria-label="Go back to the previous page">Back</button>' if filename=='index.html' else ''
         page_nav=nav
-        header=f'''<header class="header"><div class="masthead-row"><div class="masthead-brand"><a class="brand-home" href="./?section=field" data-home aria-label="Kerim Arslan, home"><img class="brand-mark" src="assets/brand/kerim-arslan-symbol.svg?v=r11" width="1048" height="912" alt=""><span class="wordmark">KERİM ARSLAN</span></a>{back}</div><{tag} class="masthead-slogan"><a href="./?section=field" data-home aria-label="Home, Field collection">Creating, curating, capturing.</a></{tag}>{page_nav}</div></header>'''
+        header=f'''<header class="header"><div class="masthead-row"><div class="masthead-brand"><a class="brand-home" href="./?section=field" data-home aria-label="Kerim Arslan, home"><img class="brand-mark" src="assets/brand/kerim-arslan-symbol.svg?v=r12" width="1048" height="912" alt=""><span class="wordmark">KERİM ARSLAN</span></a></div><{tag} class="masthead-slogan"><a href="./?section=field" data-home aria-label="Home, Field collection">Creating, curating, capturing.</a></{tag}>{page_nav}</div></header>'''
         page=root/filename;s=page.read_text();s=re.sub(r'<header class="header">.*?</header>',lambda _:header,s,flags=re.S);page.write_text(s)
 
 if __name__=='__main__':

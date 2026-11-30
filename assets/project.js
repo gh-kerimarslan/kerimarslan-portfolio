@@ -25,7 +25,7 @@ dialog.addEventListener('keydown', event => {
 });
 async function renderProject() {
   const slug = new URLSearchParams(location.search).get('slug');
-  const response = await fetch('content/projects.json?v=r11');
+  const response = await fetch('content/projects.json?v=r12');
   if (!response.ok) throw new Error('Project collection unavailable');
   const projects = await response.json();
   const project = projects.find(item => item.slug === slug);
@@ -40,9 +40,6 @@ async function renderProject() {
   const sectionLink = document.querySelector(`[data-section-link="${project.section}"]`);
   const sectionLabel = sectionLink?.dataset.sectionLabel || project.section;
   const sectionHref = sectionLink?.getAttribute('href') || `./?section=${project.section.toLowerCase()}`;
-  document.querySelector('.project-intro > .text-link').href = sectionHref;
-  document.querySelector('.project-intro > .text-link').textContent = 'Back';
-  document.querySelector('.project-intro > .text-link').setAttribute('data-back', '');
   document.querySelector('.project-footer > a').href = sectionHref;
   document.querySelector('.project-footer > a').textContent = `All ${sectionLabel.toLowerCase()} projects`;
   document.title = `${project.title} — Kerim Arslan`;
