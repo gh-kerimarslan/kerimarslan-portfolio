@@ -75,7 +75,7 @@ let ilk=true;try{ilk=!sessionStorage.selam;sessionStorage.selam=1}catch{}
 if(!ilk||matchMedia("(prefers-reduced-motion:reduce)").matches)return;
 const yaz=(y,ms,ara)=>{const g=document.createElement("span");g.setAttribute("aria-hidden","true");
 for(const h of y){const i=document.createElement("i");i.textContent=h;i.style.animationDelay=ms+"ms";g.append(i);ms+=h==="."?ara*6:ara}return[g,ms]};
-const w=document.createElement("div");w.className="hosgeldin";w.append(yaz("Welcome.",120,45)[0]);const ad=yaz("Capturing, creating, curating.",500,28)[0];ad.className="ad";w.append(ad);k.append(w);
+const w=document.createElement("div");w.className="hosgeldin";w.append(yaz("Welcome.",120,45)[0]);const ad=yaz("Capturing, Creating, Curating.",500,28)[0];ad.className="ad";w.append(ad);k.append(w);
 let ms=3400;for(const p of[a,b]){const o=document.createElement("span"),[g,son]=yaz(p.textContent,ms,18);
 o.className="gec";o.textContent=p.textContent;p.replaceChildren(o,g);ms=son+60}
 const d=document.documentElement;d.style.setProperty("--giris",ms+400+"ms");d.classList.add("giris");
@@ -237,7 +237,7 @@ def yaz(slug, baslik, arama, govde, menu="", resim="kerim-arslan-anit-agaclar-ka
 <body>
 <a class="gec" href="#icerik">Skip to content</a>
 <header class="ust">
-<a class="logo" lang="en" href="./" aria-label="Kerim Arslan, photographer, artist and curator. Capturing, creating, curating."><span>Capturing, creating, curating.</span><span class="isim" aria-hidden="true">Kerim Arslan</span></a>
+<a class="logo" lang="en" href="./" aria-label="Kerim Arslan, photographer, artist and curator. Capturing, creating, curating."><span>Capturing, Creating, Curating.</span><span class="isim" aria-hidden="true">Kerim Arslan</span></a>
 <div class="panel"><nav lang="en" aria-label="Menu">{nav}</nav><div class="sosyal">{sos}<button class="isik-dugme" type="button" aria-label="Day or night view" title="Day / night"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 3.8a8.2 8.2 0 0 1 0 16.4z"/></svg></button></div></div>
 <button class="menu-ac" type="button" aria-label="Menu" aria-expanded="false"><i></i><i></i><i></i></button>
 </header>
