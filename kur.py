@@ -61,12 +61,22 @@ MEKAN = {"@type": "Place", "name": "Nelumbo Studios", "address": "Caferağa, Şe
 KURATORLUK = [{"@type": "ExhibitionEvent", "name": ad, "url": f"{SITE}/{s}", "startDate": bas, **({"endDate": son} if son else {}), "location": MEKAN,
                "contributor": {"@type": "Role", "roleName": "Curator", "contributor": BEN}}
               for s, ad, bas, son in (("the-exit", "The Exit", "2025-05-04", "2025-06-05"), ("curator-of-nelumbo-studios-kopyasi", "Trying to Re-Connect", "2024", ""), ("beyaz-lotus", "White Lotus", "2021", ""))]
-# Ana sayfadaki "What brings you here?" seçenekleri; adres sonuna #brands gibi yazılınca doğrudan açılır.
+# Ana sayfadaki "Where would you like to begin?" seçenekleri; adres sonuna #brands gibi yazılınca doğrudan açılır.
 SECIM = [("all", "Everything", "", "", ""),
          ("brands", "Work for brands", "Campaigns, launches and nights that happen only once.", "contact", "Tell Kerim about yours"),
          ("documentary", "Documentary", "Long roads, patient light. If there is a place that should be seen, let us talk.", "contact", "Write to Kerim"),
          ("art", "Art", "Exhibitions and series. Signed prints are available from Nelumbo Studios.", "https://nelumbostudios.com/collections/kerim-arslan", "See the works"),
          ("curating", "Curating", "Exhibitions made with artists, one question at a time.", "art#curating", "See them all")]
+# Selam ziyaretçinin saatine göre değişir; harfler oturumda bir kez silikten belirir. Sayfanın içinde durur ki yazı önce görünüp sonra kaybolmasın.
+SELAM = """<script>(k=>{const s=new Date().getHours(),[a,b]=k.querySelectorAll("p");
+a.textContent=(s<5||s>=22?"It\u2019s late.":s<12?"Good morning.":s<18?"Good afternoon.":"Good evening.")+" Glad you came.";
+let ilk=true;try{ilk=!sessionStorage.selam;sessionStorage.selam=1}catch{}
+if(!ilk||matchMedia("(prefers-reduced-motion:reduce)").matches)return;
+let ms=250;for(const p of[a,b]){const y=p.textContent,o=document.createElement("span"),g=document.createElement("span");
+o.className="gec";o.textContent=y;g.setAttribute("aria-hidden","true");
+for(const h of y){const i=document.createElement("i");i.textContent=h;i.style.animationDelay=ms+"ms";g.append(i);ms+=h==="."?200:h===" "?40:28}
+p.replaceChildren(o,g);ms+=150}
+k.classList.add("yaziliyor")})(document.currentScript.parentNode)</script>"""
 WEB = {"@type": "WebSite", "@id": SITE + "/#site", "url": SITE + "/", "name": "Kerim Arslan", "inLanguage": ["en", "tr"], "publisher": BEN}
 e = html.escape
 # Dosya değişince adresi de değişir, ziyaretçi eski halini görmez.
@@ -155,8 +165,8 @@ def ana_sayfa(kapaklar):
     dugme = "".join(f'<button type="button" data-sec="{k}" aria-pressed="{"true" if k == "all" else "false"}">{ad}</button>' for k, ad, *_ in SECIM)
     notlar = "".join(f'<p data-not="{k}" hidden>{e(n)} <a href="{h}">{e(b)}</a></p>' for k, _, n, h, b in SECIM if n)
     return (f'<h1 class="gec">Kerim Arslan, photographic artist and curator</h1>'
-            f'<section class="karsilama"><p><span data-selam>Welcome.</span> What brings you here?</p><div role="group" aria-label="Choose what to see">{dugme}</div>'
-            f'<div class="not" aria-live="polite">{notlar}</div></section>'
+            f'<section class="karsilama"><p class="selam">Glad you came.</p><p class="soru">Where would you like to begin?</p><div role="group" aria-label="Choose what to see">{dugme}</div>'
+            f'<div class="not" aria-live="polite">{notlar}</div>{SELAM}</section>'
             f'<div class="isler">{"".join(is_karti(k, i) for i, k in enumerate(kapaklar))}</div>'
             '<section class="kunye"><p>Kerim Arslan is a photographic artist and curator based in Istanbul. He founded <a href="selected-works-from-imphoto">IM Production</a>, '
             'co-founded <a href="beyaz-lotus">Nelumbo Studios</a>, and serves on the board of the <a href="https://www.rhmd.org">Painting and Sculpture Museums Association</a>.</p>'

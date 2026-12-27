@@ -38,13 +38,11 @@
       kutu.classList.add('gidiyor'); setTimeout(() => kutu.remove(), 700);
     };
     setTimeout(git, 7000);
-  }, 1200);
+  }, 4000);
 
-  // Ana sayfa: gelenin saatine göre selam, ilgisine göre işler.
+  // Ana sayfa: gelenin ilgisine göre işler (selam kur.py içinde).
   const isler = [...document.querySelectorAll('.is')];
   if (document.querySelector('.karsilama')) {
-    const s = new Date().getHours();
-    document.querySelector('[data-selam]').textContent = s < 5 || s >= 22 ? 'Good night, and welcome.' : s < 12 ? 'Good morning.' : s < 18 ? 'Good afternoon.' : 'Good evening.';
     const dugmeler = [...document.querySelectorAll('[data-sec]')], ilkTam = isler.map(i => i.classList.contains('tam'));
     const sec = tur => {
       const hepsi = tur === 'all', acik = isler.filter(i => hepsi ? !('gizli' in i.dataset) : i.dataset.tur === tur);
