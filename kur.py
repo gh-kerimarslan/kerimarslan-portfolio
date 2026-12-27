@@ -23,15 +23,15 @@ HAKKIMDA = (KOK / "icerik/hakkimda.html").read_text()
 TURKCE = (KOK / "icerik/tr.html").read_text()
 SAYFA, METIN = VERI["sayfalar"], VERI["gorsel_metinleri"]
 
-KIMLIK = "Kerim Arslan, İstanbul’da yaşayan fotoğraf sanatçısı ve küratör. IM Production’ın kurucusu (2011), Nelumbo Studios’un kurucu ortağı (2020), Resim ve Heykel Müzeleri Derneği’nin saymanı."
-IDENTITY = "Kerim Arslan is a photographic artist and curator based in Istanbul. He is the founder of IM Production (2011), co-founder of Nelumbo Studios (2020) and treasurer of the Painting and Sculpture Museums Association (RHMD)."
+KIMLIK = "Kerim Arslan, İstanbul’da yaşayan fotoğrafçı, sanatçı ve küratör. IM Production’ın kurucusu (2011), Nelumbo Studios’un kurucu ortağı (2020), Resim ve Heykel Müzeleri Derneği’nin saymanı."
+IDENTITY = "Kerim Arslan is a photographer, artist and curator based in Istanbul. He is the founder of IM Production (2011), co-founder of Nelumbo Studios (2020) and treasurer of the Painting and Sculpture Museums Association (RHMD)."
 MENU = [("studio", "Studio"), ("field", "Field"), ("art", "Practice"), ("about", "About")]
 GALERI = {
-    "index": ("Kerim Arslan | Photographic artist and curator, Istanbul", "Kerim Arslan is a photographic artist and curator based in Istanbul, founder of IM Production and co-founder of Nelumbo Studios. Exhibitions, documentary and work for brands."),
+    "index": ("Kerim Arslan | Photographer, artist and curator, Istanbul", "Kerim Arslan is a photographer, artist and curator based in Istanbul, founder of IM Production and co-founder of Nelumbo Studios. Exhibitions, documentary and work for brands."),
     "field": ("Field: documentary and commissioned work | Kerim Arslan", "Documentary, advertising and event photography by Kerim Arslan: Monumental Trees, Caves, Samsung, Red Bull, Adidas, Puma."),
     "studio": ("Studio photography | Kerim Arslan", "Studio work by Kerim Arslan: watches, pens, clothing and artworks."),
     "art": ("Practice: art, curating and writing | Kerim Arslan", "The artistic practice of Kerim Arslan: Alamet / The Omen and other series, exhibitions curated at Nelumbo Studios such as The Exit, essays and conversations."),
-    "about": ("About Kerim Arslan, photographic artist and curator", "Kerim Arslan: photographic artist and curator, co-founder of Nelumbo Studios, founder of IM Production, board member of RHMD. Biography, statement, curated and solo exhibitions."),
+    "about": ("About Kerim Arslan, photographer, artist and curator", "Kerim Arslan: photographer, artist and curator, co-founder of Nelumbo Studios, founder of IM Production, board member of RHMD. Biography, statement, curated and solo exhibitions."),
 }
 # Tek başına okununca anlaşılmayan başlıkların arama motorundaki hali.
 ARAMA_BASLIGI = {
@@ -47,7 +47,7 @@ KISI = {
     "image": SITE + "/gorsel/kerim-arslan-portre-1600.webp", "birthDate": "1991",
     "birthPlace": {"@type": "City", "name": "İstanbul"},
     "homeLocation": {"@type": "City", "name": "İstanbul"},
-    "jobTitle": ["Photographic artist", "Curator", "Documentary photographer"],
+    "jobTitle": ["Photographer", "Artist", "Curator"],
     "description": IDENTITY,
     "knowsAbout": ["Fine art photography", "Curating", "Contemporary art", "Documentary photography", "Event documentary", "Advertising photography", "Monumental trees of Türkiye", "Caves of Türkiye", "Nature photography"],
     "worksFor": [{"@type": "Organization", "name": "Nelumbo Studios", "url": "https://nelumbostudios.com", "foundingDate": "2020"},
@@ -75,8 +75,8 @@ let ilk=true;try{ilk=!sessionStorage.selam;sessionStorage.selam=1}catch{}
 if(!ilk||matchMedia("(prefers-reduced-motion:reduce)").matches)return;
 const yaz=(y,ms,ara)=>{const g=document.createElement("span");g.setAttribute("aria-hidden","true");
 for(const h of y){const i=document.createElement("i");i.textContent=h;i.style.animationDelay=ms+"ms";g.append(i);ms+=h==="."?ara*6:ara}return[g,ms]};
-const w=document.createElement("div");w.className="hosgeldin";w.append(yaz("Welcome.",120,45)[0]);const ad=yaz("Kerim Arslan, photographic artist and curator",430,13)[0];ad.className="ad";w.append(ad);k.append(w);
-let ms=1900;for(const p of[a,b]){const o=document.createElement("span"),[g,son]=yaz(p.textContent,ms,18);
+const w=document.createElement("div");w.className="hosgeldin";w.append(yaz("Welcome.",120,45)[0]);const ad=yaz("Capturing, creating, curating.",500,28)[0];ad.className="ad";w.append(ad);k.append(w);
+let ms=3400;for(const p of[a,b]){const o=document.createElement("span"),[g,son]=yaz(p.textContent,ms,18);
 o.className="gec";o.textContent=p.textContent;p.replaceChildren(o,g);ms=son+60}
 const d=document.documentElement;d.style.setProperty("--giris",ms+400+"ms");d.classList.add("giris");
 const gec=()=>d.classList.remove("giris");for(const o of["wheel","touchmove","pointerdown","keydown"])addEventListener(o,gec,{once:true,passive:true})})(document.currentScript.parentNode)</script>"""
@@ -167,11 +167,11 @@ def is_karti(k, i):
 def ana_sayfa(kapaklar):
     dugme = "".join(f'<button type="button" data-sec="{k}" aria-pressed="{"true" if k == "all" else "false"}">{ad}</button>' for k, ad, *_ in SECIM)
     notlar = "".join(f'<p data-not="{k}" hidden>{e(n)} <a href="{h}">{e(b)}</a></p>' for k, _, n, h, b in SECIM if n)
-    return (f'<h1 class="gec">Kerim Arslan, photographic artist and curator</h1>'
+    return (f'<h1 class="gec">Kerim Arslan, photographer, artist and curator</h1>'
             f'<section class="karsilama"><p class="selam">I’m glad you came.</p><p class="soru">Where would you like to begin?</p><div role="group" aria-label="Choose what to see">{dugme}</div>'
             f'<div class="not" aria-live="polite">{notlar}</div>{SELAM}</section>'
             f'<div class="isler">{"".join(is_karti(k, i) for i, k in enumerate(kapaklar))}</div>'
-            '<section class="kunye"><p>Kerim Arslan is a photographic artist and curator based in Istanbul. He founded <a href="selected-works-from-imphoto">IM Production</a>, '
+            '<section class="kunye"><p>Kerim Arslan is a photographer, artist and curator based in Istanbul. He founded <a href="selected-works-from-imphoto">IM Production</a>, '
             'co-founded <a href="beyaz-lotus">Nelumbo Studios</a>, and serves on the board of the <a href="https://www.rhmd.org">Painting and Sculpture Museums Association</a>.</p>'
             '<p class="yollar"><a href="studio">All studio work</a><a href="field">All field work</a><a href="about">About</a><a href="about#contact">Contact</a></p></section>')
 
@@ -226,7 +226,7 @@ def yaz(slug, baslik, arama, govde, menu="", resim="kerim-arslan-anit-agaclar-ka
 <body>
 <a class="gec" href="#icerik">Skip to content</a>
 <header class="ust">
-<a class="logo" lang="en" href="./" aria-label="Kerim Arslan, photographic artist and curator. Capturing, creating, curating."><span>Capturing, creating, curating.</span><small>Kerim Arslan, photographic artist and curator</small></a>
+<a class="logo" lang="en" href="./" aria-label="Kerim Arslan, photographer, artist and curator. Capturing, creating, curating."><span>Capturing, creating, curating.</span><small>Kerim Arslan</small></a>
 <div class="panel"><nav lang="en" aria-label="Menu">{nav}</nav><div class="sosyal">{sos}<button class="isik-dugme" type="button" aria-label="Day or night view" title="Day / night"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 3.8a8.2 8.2 0 0 1 0 16.4z"/></svg></button></div></div>
 <button class="menu-ac" type="button" aria-label="Menu" aria-expanded="false"><i></i><i></i><i></i></button>
 </header>
@@ -252,7 +252,7 @@ ESLER = f'\n<link rel="alternate" hreflang="en" href="{SITE}/about">\n<link rel=
 
 
 def turkce():
-    yaz("tr", "Kerim Arslan | Fotoğraf sanatçısı, küratör", "Kerim Arslan, İstanbul’da yaşayan fotoğraf sanatçısı ve küratör. IM Production ve Nelumbo Studios’un kurucularından. Biyografi, sanatçı beyanı, sergiler, Alamet.",
+    yaz("tr", "Kerim Arslan | Fotoğrafçı, sanatçı, küratör", "Kerim Arslan, İstanbul’da yaşayan fotoğrafçı, sanatçı ve küratör. IM Production ve Nelumbo Studios’un kurucularından. Biyografi, sanatçı beyanı, sergiler, Alamet.",
         TURKCE, "about", veri=[{"@type": "ProfilePage", "url": SITE + "/tr", "inLanguage": "tr", "description": KIMLIK, "mainEntity": BEN}], dil="tr", esler=ESLER)
     return "tr", []
 
