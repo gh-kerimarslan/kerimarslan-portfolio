@@ -18,18 +18,18 @@
      "baslik": "Samsung"
     },
     {
-     "sayfa": "bjk-seref-turu",
-     "gorsel": "kerim-arslan-bjk-seref-turu-kapak",
-     "baslik": "Beşiktaş JK | Tour of Honour"
-    },
-    {
      "sayfa": "red-bull",
      "gorsel": "kerim-arslan-red-bull-kapak",
      "baslik": "Red Bull"
     },
     {
+     "sayfa": "bjk-seref-turu",
+     "gorsel": "kerim-arslan-bjk-seref-turu-kapak",
+     "baslik": "Beşiktaş JK | Tour of Honour"
+    },
+    {
      "sayfa": "puma-advertising",
-     "gorsel": "kerim-arslan-puma-advertising-01",
+     "gorsel": "kerim-arslan-puma-advertising-ikili-kapak",
      "baslik": "Puma"
     },
     {
@@ -159,8 +159,8 @@
    "menu": "about",
    "baslik": "Founder of IM Production",
    "alt_satir": "BEING PRESENT.\n\nIM Production is an Istanbul-based visual studio built on 15 years of observation, sharp precision, and clean storytelling.\n\nOur work comes down to one simple thing: being present. We are there when the crowd erupts, when a team celebrates a milestone, and when an audience connects with a shared vision. From massive music festivals and global brand launches to fine art exhibitions and institutional summits, our focus never changes. We simply capture the actual atmosphere of the room.\n\nOver the years, this approach has allowed us to collaborate with a wide range of partners from cultural networks like Red Bull and %100 Müzik, to global brands like Elidor and Grundig, as well as foundations and banks. Whether documenting the heavy energy of a festival or the quiet stillness of an art show with Nelumbo Studios, we handle every space with the same steady responsibility.\n\nYou create the experience. We make sure it stays with you.",
-   "yil": "2013",
-   "arama": "IM Production, the Istanbul studio for event documentary and visual production founded by Kerim Arslan in 2013.",
+   "yil": "2011",
+   "arama": "IM Production, the Istanbul studio for event documentary and visual production founded by Kerim Arslan in 2011.",
    "gorsel_metni": "IM Production, event and concert photograph",
    "moduller": [
     {
@@ -2166,14 +2166,13 @@
      "tanim": "Watches, set among the things they live with."
     },
     {
-     "sayfa": "puma-advertising",
-     "gorsel": "kerim-arslan-puma-advertising-01",
-     "baslik": "Puma",
+     "sayfa": "red-bull",
+     "gorsel": "kerim-arslan-red-bull-kapak",
+     "baslik": "Red Bull",
      "tur": "brands",
-     "ad": "Advertising",
-     "tanim": "Basketball themed advertising photographs.",
-     "tam": true,
-     "konum": "50% 10%"
+     "ad": "Event documentary",
+     "tanim": "On site at Red Bull events, from the sky to the crowd.",
+     "tam": true
     },
     {
      "sayfa": "macka-sanat-galerisi-gonul-nuhoglu",
@@ -2192,14 +2191,6 @@
      "tanim": "The opening exhibition of Nelumbo Studios, on the theme of rebirth."
     },
     {
-     "sayfa": "red-bull",
-     "gorsel": "kerim-arslan-red-bull-kapak",
-     "baslik": "Red Bull",
-     "tur": "brands",
-     "ad": "Event documentary",
-     "tanim": "On site at Red Bull events, from the sky to the crowd."
-    },
-    {
      "sayfa": "bjk-seref-turu",
      "gorsel": "kerim-arslan-bjk-seref-turu-kapak",
      "baslik": "Beşiktaş JK",
@@ -2208,12 +2199,20 @@
      "tanim": "Tour of Honour: photographs and films for the football club."
     },
     {
+     "sayfa": "puma-advertising",
+     "gorsel": "kerim-arslan-puma-advertising-ikili-kapak",
+     "baslik": "Puma",
+     "tur": "brands",
+     "ad": "Advertising",
+     "tanim": "Basketball themed advertising photographs."
+    },
+    {
      "sayfa": "selected-works-from-imphoto",
      "gorsel": "kerim-arslan-im-production-kapak",
      "baslik": "IM Production",
      "tur": "brands",
      "ad": "Concerts, festivals, launches",
-     "tanim": "The studio he founded in 2013, built on being present."
+     "tanim": "The studio he founded in 2011, built on being present."
     },
     {
      "sayfa": "f-a-l-l",

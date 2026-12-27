@@ -23,8 +23,8 @@ HAKKIMDA = (KOK / "icerik/hakkimda.html").read_text()
 TURKCE = (KOK / "icerik/tr.html").read_text()
 SAYFA, METIN = VERI["sayfalar"], VERI["gorsel_metinleri"]
 
-KIMLIK = "Kerim Arslan, İstanbul’da yaşayan fotoğraf sanatçısı ve küratör. IM Production’ın kurucusu (2013), Nelumbo Studios’un kurucu ortağı (2020), Resim ve Heykel Müzeleri Derneği’nin saymanı."
-IDENTITY = "Kerim Arslan is a photographic artist and curator based in Istanbul. He is the founder of IM Production (2013), co-founder of Nelumbo Studios (2020) and treasurer of the Painting and Sculpture Museums Association (RHMD)."
+KIMLIK = "Kerim Arslan, İstanbul’da yaşayan fotoğraf sanatçısı ve küratör. IM Production’ın kurucusu (2011), Nelumbo Studios’un kurucu ortağı (2020), Resim ve Heykel Müzeleri Derneği’nin saymanı."
+IDENTITY = "Kerim Arslan is a photographic artist and curator based in Istanbul. He is the founder of IM Production (2011), co-founder of Nelumbo Studios (2020) and treasurer of the Painting and Sculpture Museums Association (RHMD)."
 MENU = [("studio", "Studio"), ("field", "Field"), ("art", "Practice"), ("about", "About")]
 GALERI = {
     "index": ("Kerim Arslan | Photographic artist and curator, Istanbul", "Kerim Arslan is a photographic artist and curator based in Istanbul, founder of IM Production and co-founder of Nelumbo Studios. Exhibitions, documentary and work for brands."),
@@ -51,7 +51,7 @@ KISI = {
     "description": IDENTITY,
     "knowsAbout": ["Fine art photography", "Curating", "Contemporary art", "Documentary photography", "Event documentary", "Advertising photography", "Monumental trees of Türkiye", "Caves of Türkiye", "Nature photography"],
     "worksFor": [{"@type": "Organization", "name": "Nelumbo Studios", "url": "https://nelumbostudios.com", "foundingDate": "2020"},
-                 {"@type": "Organization", "name": "IM Production", "url": SITE + "/selected-works-from-imphoto", "foundingDate": "2013"}],
+                 {"@type": "Organization", "name": "IM Production", "url": SITE + "/selected-works-from-imphoto", "foundingDate": "2011"}],
     "memberOf": {"@type": "OrganizationRole", "roleName": "Treasurer and board member",
                  "memberOf": {"@type": "Organization", "name": "Resim ve Heykel Müzeleri Derneği", "alternateName": ["RHMD", "Painting and Sculpture Museums Association"], "url": "https://www.rhmd.org", "foundingDate": "1980"}},
     "sameAs": [s["adres"] for s in SOSYAL] + ["https://nelumbostudios.com/collections/kerim-arslan"],
