@@ -103,6 +103,11 @@ def modul(m, s, kolon=False):
     if t == "izgara":
         ic = "".join(buyut(a, s, "(max-width: 932px) 60vw, 480px", f' style="--o:{GORSEL[a]["w"] / GORSEL[a]["h"]:.4f}"') for a in m["gorseller"])
         return f'<div class="modul izgara">{ic}</div>'
+    if t == "notlar":
+        ic = "".join(
+            f'<article><h3>{e(n["ad"])}{f" <i>{e(n['latince'])}</i>" if n["latince"] else ""}</h3><p class="yer">{e(n["yer"])}</p><p>{e(n["yazi"])}</p></article>'
+            for n in m["notlar"])
+        return f'<section class="modul notlar"><h2>{e(m["baslik"])}</h2><p class="giris">{e(m["giris"])}</p><div>{ic}</div></section>'
     if t == "video":
         # Dikey videolar ekrandan uzun olmasın.
         en = min(m["en"], 1400 if m["oran"] < 150 else 480)
@@ -215,7 +220,7 @@ def projeler():
         }]
         if s == "alamet-the-omen":
             veri.append({
-                "@type": "ExhibitionEvent", "name": "Alamet / The Omen", "url": f"{SITE}/{s}", "startDate": "2024", "description": p["arama"],
+                "@type": "ExhibitionEvent", "name": "Alamet / The Omen", "url": f"{SITE}/{s}", "startDate": "2024-06-02", "description": p["arama"],
                 "performer": BEN, "organizer": {"@type": "Organization", "name": "Nelumbo Studios", "url": "https://nelumbostudios.com"},
                 "contributor": {"@type": "Person", "name": "Yasemin Green", "jobTitle": "Küratör"},
                 "location": {"@type": "Place", "name": "Nelumbo Studios", "address": "İstanbul"}, "image": f"{SITE}/{dosya(kendi)}",

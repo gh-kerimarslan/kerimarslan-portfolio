@@ -55,6 +55,12 @@ h1,h2{font-weight:300;color:#111;margin:0}
 .diger h2{font-size:24px;line-height:26px;text-align:center;padding-bottom:30px}
 .diger div{display:grid;grid-template-columns:1fr 1fr;gap:5px}.diger .kapak{margin:0}
 
+.notlar{padding:70px 0 60px}
+.notlar h2{font-size:24px;line-height:28px;text-align:center}
+.notlar .giris{max-width:620px;margin:12px auto 48px;text-align:center}
+.notlar div{display:grid;grid-template-columns:1fr 1fr;gap:40px 6%}
+.notlar h3{font-weight:400;font-size:20px;line-height:26px;color:#111;margin:0}.notlar h3 i{font-weight:300;color:#767676}
+.notlar p{margin:6px 0 0}.notlar .yer{margin:0;font-size:17px;color:#767676}
 /* hakkımda ve iletişim */
 .bio{width:92%;max-width:1400px;margin:0 auto;padding:30px 0 60px;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:36px 6%;align-items:start}
 .bio.alt{grid-template-columns:1fr 1fr;padding-bottom:90px}
@@ -105,7 +111,7 @@ html.acik{overflow:hidden}
 }
 @media (max-width:540px){
 body{font-size:18px}.ust{padding:12px 5%}
-.baslik{padding-bottom:44px}.kolonlar{flex-direction:column}.metin{width:90%}
+.baslik{padding-bottom:44px}.kolonlar{flex-direction:column}.notlar{width:90%;padding:44px 0 36px}.notlar div{grid-template-columns:1fr;gap:30px}.metin{width:90%}
 .izgara{--satir:120px;gap:5px}
 .diger .kapak span{font-size:13px;line-height:16px;padding:0 6px 8px}.diger small{display:none}
 .yukari{right:16px;bottom:16px;width:48px;height:48px}.isik img{padding:60px 0}

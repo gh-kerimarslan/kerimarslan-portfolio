@@ -779,6 +779,73 @@
      ]
     },
     {
+     "tip": "notlar",
+     "baslik": "Yol notları",
+     "giris": "Dağ tepelerinden mağara derinliklerine. Denize girerek başladığım gün, belime kadar kara batarak bitti.",
+     "notlar": [
+      {
+       "ad": "Porsuk",
+       "latince": "Taxus baccata",
+       "yer": "Gümeli, Zonguldak · 4116 yaşında",
+       "yazi": "Göz yaşartacak kadar güzel korunuyor. Alandan bir yaprak bile almanız yasak."
+      },
+      {
+       "ad": "Toros sediri",
+       "latince": "Cedrus libani",
+       "yer": "Pozantı, Adana · 635 yaşında",
+       "yazi": "Katran da derler. 35 metrelik bu dostumuz 635 yıldır orada, dert sandıklarımız var olmadan çok öncesinden."
+      },
+      {
+       "ad": "Kestane",
+       "latince": "Castanea sativa",
+       "yer": "İbradı, Antalya · 1000 yılı aşkın",
+       "yazi": "Yaşlılığı mı gençliği mi diye tanımlayayım bilemediğim bu karmaşık hali çok etkiliydi. Tanıdıklarımın arasında en ihtişamlısıydı."
+      },
+      {
+       "ad": "Doğu çınarı",
+       "latince": "Platanus orientalis",
+       "yer": "Ağlasun, Burdur · 1200 yılı aşkın",
+       "yazi": "1200 yılı çoktan devirmiş, olduğu yerde hâlâ nefes olmaya devam ediyor."
+      },
+      {
+       "ad": "Ardıç",
+       "latince": "",
+       "yer": "Taşkent, Konya",
+       "yazi": "Yaklaşık 17 saatlik bir yolculuğun ardından varmıştık. Gecenin bile güzelliğini gizleyemediği bu ağacın hemen yanına kamp kurduk. Bizi defineci sananlara öyle olmadığımızı anlattık. Sabah uyandığımızda fotoğraf için güzel bir ışık vardı."
+      },
+      {
+       "ad": "Dut",
+       "latince": "Morus",
+       "yer": "İdil, Şırnak",
+       "yazi": "Meryem Ana Kilisesi’nde bulunuyor. En çok büyülendiğim şehirdi Şırnak. Cudi Dağı’nın muhteşem manzarasıyla günü bitirdik."
+      },
+      {
+       "ad": "İran palamut meşesi",
+       "latince": "Quercus brantii",
+       "yer": "Keldağ, Gaziantep · 230 yaşında",
+       "yazi": "Arabanın gidebildiği kadar gidip, inip arabayı öylece bırakıp, epey yürüyerek ulaştık ona. Değerli olmak için hiçbir şey yapmıyor."
+      },
+      {
+       "ad": "Kavak",
+       "latince": "Populus",
+       "yer": "Tavas, Denizli",
+       "yazi": "Bizi ağaca muhtar götürdü. İsim kazıma huyumuz nereden geliyor bilmiyorum ama üzerinde asırlık aşklar var."
+      },
+      {
+       "ad": "Zeytin",
+       "latince": "Olea europaea",
+       "yer": "Lagina Antik Kenti, Muğla · 800 yaşında",
+       "yazi": "Antik kentte yaşıyor olması, zihnime yerleşmiş zaman ve insan kavramlarını sorgulattı."
+      },
+      {
+       "ad": "Karaçam",
+       "latince": "Pinus nigra",
+       "yer": "Şahmelek, Tavşanlı, Kütahya · 264 yaşında",
+       "yazi": "Yıldızların süslediği ağaç. Yolculuğun buradaki son durağı."
+      }
+     ]
+    },
+    {
      "tip": "gorsel",
      "gorseller": [
       "kerim-arslan-anit-agaclar-27"
@@ -805,7 +872,7 @@
     {
      "tip": "metin",
      "ortala": true,
-     "html": "<p><a href=\"http://magaralar.gov.tr\">magaralar.gov.tr</a><br/></p>"
+     "html": "<p>Antalya’da Damlataş, Kocain, Geyikbayırı, Yalan Dünya ve Zeytintaşı. Mersin’de Gilindere ve Taşkuyu. Isparta’da Zindan, Bartın’da Gürcüoluk, Zonguldak’ta Çayır Mağarası. Anıt ağaçlarla aynı yolculukta, yerin altında fotoğrafladığım duraklardan bazıları.</p><p><a href=\"http://magaralar.gov.tr\">magaralar.gov.tr</a><br/></p>"
     }
    ]
   },
@@ -1440,7 +1507,7 @@
   "alamet-the-omen": {
    "menu": "art",
    "baslik": "Alamet / The Omen",
-   "alt_satir": "2. kişisel sergi | Nelumbo Studios, İstanbul | 2024\nKüratör: Yasemin Green",
+   "alt_satir": "2. kişisel sergi | Nelumbo Studios, İstanbul | Haziran–Temmuz 2024\nKüratör: Yasemin Green",
    "yil": "2024",
    "arama": "Kerim Arslan’ın ikinci kişisel sergisi Alamet. 400 günlük bir bakma pratiğinden doğdu. Küratör: Yasemin Green. Nelumbo Studios, İstanbul, 2024.",
    "gorsel_metni": "Alamet sergisinden görünüm, Nelumbo Studios, 2024",
