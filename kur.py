@@ -4,6 +4,7 @@
 Kullanım: python3 kur.py
 İletişim sayfasında e-posta görünsün istenirse: SITE_EPOSTA=... python3 kur.py
 """
+import hashlib
 import html
 import json
 import os
@@ -55,6 +56,8 @@ KISI = {
 BEN = {"@id": KISI["@id"]}
 WEB = {"@type": "WebSite", "@id": SITE + "/#site", "url": SITE + "/", "name": "Kerim Arslan", "inLanguage": ["tr", "en"], "publisher": BEN}
 e = html.escape
+# Dosya değişince adresi de değişir, ziyaretçi eski halini görmez.
+SURUM = {f: hashlib.md5((DOCS / f).read_bytes()).hexdigest()[:8] for f in ("site.css", "site.js")}
 
 
 def buyuk(s):
@@ -145,7 +148,7 @@ def yaz(slug, baslik, arama, govde, menu="", resim="kerim-arslan-anit-agaclar-ka
 <link rel="icon" href="icon-512.png" sizes="512x512">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preload" href="font/jost-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="site.css?v={SURUM["site.css"]}">
 <script type="application/ld+json">{ld}</script>
 </head>
 <body>
@@ -160,7 +163,7 @@ def yaz(slug, baslik, arama, govde, menu="", resim="kerim-arslan-anit-agaclar-ka
 </main>
 <footer lang="en">Copyright © Kerim Arslan – All Rights Reserved.</footer>
 <button class="yukari" type="button" aria-label="Yukarı çık"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="#282828" stroke-width="1.5" aria-hidden="true"><path d="M3 14l8-8 8 8"/></svg></button>
-<script src="site.js" defer></script>
+<script src="site.js?v={SURUM["site.js"]}" defer></script>
 </body>
 </html>
 ''')
