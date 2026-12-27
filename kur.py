@@ -68,7 +68,7 @@ SECIM = [("all", "Everything", "", "", ""),
          ("documentary", "Documentary", "Long roads, patient light. If there is a place that should be seen, let us talk.", "contact", "Write to Kerim"),
          ("art", "Art", "Exhibitions and series. Signed prints are available from Nelumbo Studios.", "https://nelumbostudios.com/collections/kerim-arslan", "See the works"),
          ("curating", "Curating", "Exhibitions made with artists, one question at a time.", "art#curating", "See them all")]
-# Selam ziyaretçinin saatine göre değişir; harfler oturumda bir kez silikten belirir. Sayfanın içinde durur ki yazı önce görünüp sonra kaybolmasın.
+# Selam ziyaretçinin saatine göre değişir; harfler oturumda bir kez silikten belirir. Sayfanın kalanı cümle bitince gelir; kaydıran ya da tıklayan beklemez. Sayfanın içinde durur ki yazı önce görünüp sonra kaybolmasın.
 SELAM = """<script>(k=>{const s=new Date().getHours(),[a,b]=k.querySelectorAll("p");
 a.textContent=(s<5||s>=22?"It\u2019s late.":s<12?"Good morning.":s<18?"Good afternoon.":"Good evening.")+" I\u2019m\u00a0glad\u00a0you\u00a0came.";
 let ilk=true;try{ilk=!sessionStorage.selam;sessionStorage.selam=1}catch{}
@@ -77,7 +77,8 @@ let ms=120;for(const p of[a,b]){const y=p.textContent,o=document.createElement("
 o.className="gec";o.textContent=y;g.setAttribute("aria-hidden","true");
 for(const h of y){const i=document.createElement("i");i.textContent=h;i.style.animationDelay=ms+"ms";g.append(i);ms+=h==="."?110:h===" "?24:18}
 p.replaceChildren(o,g);ms+=60}
-k.classList.add("yaziliyor")})(document.currentScript.parentNode)</script>"""
+const d=document.documentElement;d.style.setProperty("--giris",ms+450+"ms");d.classList.add("giris");
+const gec=()=>d.classList.remove("giris");for(const o of["wheel","touchmove","pointerdown","keydown"])addEventListener(o,gec,{once:true,passive:true})})(document.currentScript.parentNode)</script>"""
 WEB = {"@type": "WebSite", "@id": SITE + "/#site", "url": SITE + "/", "name": "Kerim Arslan", "inLanguage": ["en", "tr"], "publisher": BEN}
 e = html.escape
 # Dosya değişince adresi de değişir, ziyaretçi eski halini görmez.
