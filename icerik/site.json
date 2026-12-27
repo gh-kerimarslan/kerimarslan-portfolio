@@ -3,16 +3,6 @@
   "field": {
    "kapaklar": [
     {
-     "sayfa": "samsung-teamgalaxy-withgalaxy-isbirligi",
-     "gorsel": "kerim-arslan-samsung-galaxy-kapak",
-     "baslik": "Samsung"
-    },
-    {
-     "sayfa": "the-organics-advertising",
-     "gorsel": "kerim-arslan-the-organics-advertising-kapak",
-     "baslik": "The Organics"
-    },
-    {
      "sayfa": "anit-agaclar-tabiatin-sessiz-taniklari",
      "gorsel": "kerim-arslan-anit-agaclar-kapak",
      "baslik": "Anıt Ağaçlar"
@@ -21,6 +11,16 @@
      "sayfa": "magaralar-turkiyenin-gizli-hazineleri",
      "gorsel": "kerim-arslan-magaralar-kapak",
      "baslik": "Mağaralar"
+    },
+    {
+     "sayfa": "samsung-teamgalaxy-withgalaxy-isbirligi",
+     "gorsel": "kerim-arslan-samsung-galaxy-kapak",
+     "baslik": "Samsung"
+    },
+    {
+     "sayfa": "red-bull",
+     "gorsel": "kerim-arslan-red-bull-kapak",
+     "baslik": "Red Bull"
     },
     {
      "sayfa": "adidas-sezon-kampi-2018",
@@ -33,14 +33,19 @@
      "baslik": "Puma"
     },
     {
+     "sayfa": "bjk-seref-turu",
+     "gorsel": "kerim-arslan-bjk-seref-turu-kapak",
+     "baslik": "BJK | Şeref Turu"
+    },
+    {
      "sayfa": "headshoulders-advertising",
      "gorsel": "kerim-arslan-headshoulders-advertising-kapak",
      "baslik": "Head & Shoulders"
     },
     {
-     "sayfa": "bjk-seref-turu",
-     "gorsel": "kerim-arslan-bjk-seref-turu-kapak",
-     "baslik": "BJK | Şeref Turu"
+     "sayfa": "the-organics-advertising",
+     "gorsel": "kerim-arslan-the-organics-advertising-kapak",
+     "baslik": "The Organics"
     },
     {
      "sayfa": "metro-gross-market",
@@ -48,19 +53,14 @@
      "baslik": "Metro Gross Market"
     },
     {
-     "sayfa": "freestyle-libre-aboott",
-     "gorsel": "kerim-arslan-freestyle-libre-abbott-kapak",
-     "baslik": "FreeStyle Libre | Abbott"
-    },
-    {
      "sayfa": "the-organics-event",
      "gorsel": "kerim-arslan-the-organics-event-kapak",
      "baslik": "The Organics"
     },
     {
-     "sayfa": "red-bull",
-     "gorsel": "kerim-arslan-red-bull-kapak",
-     "baslik": "Red Bull"
+     "sayfa": "freestyle-libre-aboott",
+     "gorsel": "kerim-arslan-freestyle-libre-abbott-kapak",
+     "baslik": "FreeStyle Libre | Abbott"
     }
    ]
   },
