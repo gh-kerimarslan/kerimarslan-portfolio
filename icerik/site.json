@@ -2391,7 +2391,7 @@
      "sayfa": "red-bull",
      "gorsel": "kerim-arslan-red-bull-kapak",
      "baslik": "Red Bull",
-     "tur": "brands",
+     "tur": "field",
      "ad": "Event documentary",
      "tanim": "On site at Red Bull events, from the sky to the crowd.",
      "tam": true
@@ -2416,7 +2416,7 @@
      "sayfa": "bjk-seref-turu",
      "gorsel": "kerim-arslan-bjk-seref-turu-kapak",
      "baslik": "Beşiktaş JK",
-     "tur": "brands",
+     "tur": "field",
      "ad": "Advertising and film",
      "tanim": "Tour of Honour: photographs and films for the football club."
     },
@@ -2432,7 +2432,7 @@
      "sayfa": "selected-works-from-imphoto",
      "gorsel": "kerim-arslan-im-production-kapak",
      "baslik": "IM Production",
-     "tur": "brands",
+     "tur": "field",
      "ad": "Concerts, festivals, launches",
      "tanim": "The studio he founded in 2011, built on being present."
     },
@@ -2466,7 +2466,7 @@
      "sayfa": "adidas-sezon-kampi-2018",
      "gorsel": "kerim-arslan-adidas-sezon-kampi-kapak",
      "baslik": "Adidas",
-     "tur": "brands",
+     "tur": "field",
      "ad": "Event and film",
      "tanim": "Photographs and film from the Season Camp.",
      "gizli": true

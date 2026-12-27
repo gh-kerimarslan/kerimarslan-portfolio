@@ -62,12 +62,13 @@ KURATORLUK = [{"@type": "ExhibitionEvent", "name": ad, "url": f"{SITE}/{s}", "st
                "contributor": {"@type": "Role", "roleName": "Curator", "contributor": BEN}}
               for s, ad, bas, son in (("the-exit", "The Exit", "2025-05-04", "2025-06-05"), ("curator-of-nelumbo-studios-kopyasi", "Trying to Re-Connect", "2024", ""), ("beyaz-lotus", "White Lotus", "2021", ""))]
 # Ana sayfadaki "Where would you like to begin?" seçenekleri; adres sonuna #brands gibi yazılınca doğrudan açılır.
-SECIM = [("all", "Everything", "", "", ""),
-         ("brands", "Work for brands", "Campaigns, launches and nights that happen only once.", "contact", "Tell Kerim about yours"),
-         ("studio", "Studio", "Watches, pens, clothing and artworks, photographed slowly and up close.", "studio", "See all studio work"),
-         ("documentary", "Documentary", "Long roads, patient light. If there is a place that should be seen, let us talk.", "contact", "Write to Kerim"),
-         ("art", "Art", "Exhibitions and series. Signed prints are available from Nelumbo Studios.", "https://nelumbostudios.com/collections/kerim-arslan", "See the works"),
-         ("curating", "Curating", "Exhibitions made with artists, one question at a time.", "art#curating", "See them all")]
+SECIM = [("all", "All", "", "", ""),
+         ("brands", "For brands", "Campaigns, films and collaborations, made with the people behind the brand.", "contact", "Tell Kerim about yours"),
+         ("field", "In the field", "Concerts, festivals and launches. Nights that happen only once.", "field", "See all field work"),
+         ("studio", "Led by light", "Studio work. Watches, pens, clothing and artworks, photographed slowly and up close.", "studio", "See all studio work"),
+         ("documentary", "Following the story", "Long roads, patient light. If there is a place that should be seen, let us talk.", "contact", "Write to Kerim"),
+         ("art", "As an artist", "Exhibitions and series. Signed prints are available from Nelumbo Studios.", "https://nelumbostudios.com/collections/kerim-arslan", "See the works"),
+         ("curating", "As a curator", "Exhibitions made with artists, one question at a time.", "art#curating", "See them all")]
 # Selam ziyaretçinin saatine göre değişir; harfler oturumda bir kez silikten belirir. Sıra: Welcome, selam ve soru, sonra sayfa parça parça kurulur (site.css, .giris); kaydıran ya da tıklayan beklemez. Sayfanın içinde durur ki yazı önce görünüp sonra kaybolmasın.
 SELAM = """<script>(k=>{const s=new Date().getHours(),[a,b]=k.querySelectorAll("p");
 a.textContent=(s<5||s>=22?"It\u2019s late.":s<12?"Good morning.":s<18?"Good afternoon.":"Good evening.")+" I\u2019m\u00a0Kerim\u00a0Arslan, and\u00a0I\u2019m\u00a0glad\u00a0you\u00a0came.";
