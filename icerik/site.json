@@ -5,12 +5,12 @@
     {
      "sayfa": "anit-agaclar-tabiatin-sessiz-taniklari",
      "gorsel": "kerim-arslan-anit-agaclar-kapak",
-     "baslik": "Anıt Ağaçlar"
+     "baslik": "Monumental Trees"
     },
     {
      "sayfa": "magaralar-turkiyenin-gizli-hazineleri",
      "gorsel": "kerim-arslan-magaralar-kapak",
-     "baslik": "Mağaralar"
+     "baslik": "Caves"
     },
     {
      "sayfa": "samsung-teamgalaxy-withgalaxy-isbirligi",
@@ -18,14 +18,14 @@
      "baslik": "Samsung"
     },
     {
+     "sayfa": "bjk-seref-turu",
+     "gorsel": "kerim-arslan-bjk-seref-turu-kapak",
+     "baslik": "Beşiktaş JK | Tour of Honour"
+    },
+    {
      "sayfa": "red-bull",
      "gorsel": "kerim-arslan-red-bull-kapak",
      "baslik": "Red Bull"
-    },
-    {
-     "sayfa": "adidas-sezon-kampi-2018",
-     "gorsel": "kerim-arslan-adidas-sezon-kampi-kapak",
-     "baslik": "Adidas"
     },
     {
      "sayfa": "puma-advertising",
@@ -33,9 +33,9 @@
      "baslik": "Puma"
     },
     {
-     "sayfa": "bjk-seref-turu",
-     "gorsel": "kerim-arslan-bjk-seref-turu-kapak",
-     "baslik": "BJK | Şeref Turu"
+     "sayfa": "adidas-sezon-kampi-2018",
+     "gorsel": "kerim-arslan-adidas-sezon-kampi-kapak",
+     "baslik": "Adidas"
     },
     {
      "sayfa": "headshoulders-advertising",
@@ -67,15 +67,15 @@
   "f-a-l-l": {
    "menu": "art",
    "baslik": "F A L L",
-   "alt_satir": "Karadeniz | 2014",
+   "alt_satir": "Black Sea | 2014",
    "yil": "2014",
-   "arama": "Kerim Arslan’ın Karadeniz’de çektiği, sis ve dağlardan oluşan 2014 tarihli fotoğraf serisi.",
-   "gorsel_metni": "F A L L serisinden Karadeniz dağları ve sis, 2014",
+   "arama": "F A L L, a 2014 photographic series by Kerim Arslan made in the mist and mountains of the Black Sea region.",
+   "gorsel_metni": "Black Sea mountains in mist, from the series F A L L, 2014",
    "moduller": [
     {
      "tip": "metin",
      "ortala": true,
-     "html": "<p>B L A C K S E A / T U R K E Y 2 0 1 4</p>"
+     "html": "<p>B L A C K S E A / T Ü R K İ Y E 2 0 1 4</p>"
     },
     {
      "tip": "video",
@@ -160,8 +160,8 @@
    "baslik": "Founder of IM Production",
    "alt_satir": "BEING PRESENT.\n\nIM Production is an Istanbul-based visual studio built on 15 years of observation, sharp precision, and clean storytelling.\n\nOur work comes down to one simple thing: being present. We are there when the crowd erupts, when a team celebrates a milestone, and when an audience connects with a shared vision. From massive music festivals and global brand launches to fine art exhibitions and institutional summits, our focus never changes. We simply capture the actual atmosphere of the room.\n\nOver the years, this approach has allowed us to collaborate with a wide range of partners from cultural networks like Red Bull and %100 Müzik, to global brands like Elidor and Grundig, as well as foundations and banks. Whether documenting the heavy energy of a festival or the quiet stillness of an art show with Nelumbo Studios, we handle every space with the same steady responsibility.\n\nYou create the experience. We make sure it stays with you.",
    "yil": "2013",
-   "arama": "IM Production, Kerim Arslan’ın 2013’te kurduğu İstanbul merkezli etkinlik belgeseli ve görsel üretim stüdyosu.",
-   "gorsel_metni": "IM Production, etkinlik ve konser fotoğrafı",
+   "arama": "IM Production, the Istanbul studio for event documentary and visual production founded by Kerim Arslan in 2013.",
+   "gorsel_metni": "IM Production, event and concert photograph",
    "moduller": [
     {
      "tip": "gorsel",
@@ -405,16 +405,16 @@
   },
   "degerli-cag": {
    "menu": "art",
-   "baslik": "Değerli Çağ",
-   "alt_satir": "Fotoğraf projesi ve dergi | 2013",
+   "baslik": "Değerli Çağ / Precious Era",
+   "alt_satir": "Photography project and magazine | 2013",
    "yil": "2013",
-   "arama": "Kerim Arslan’ın çocuklukla yetişkinlik arasındaki eşiğe bakan fotoğraf projesi ve dergisi, 2013.",
-   "gorsel_metni": "Değerli Çağ dergisinden sayfa, 2013",
+   "arama": "Değerli Çağ (Precious Era), a photography project and magazine by Kerim Arslan about the threshold between childhood and adulthood, 2013.",
+   "gorsel_metni": "Page from the magazine Değerli Çağ, 2013",
    "moduller": [
     {
      "tip": "metin",
      "ortala": true,
-     "html": "<p>Değerli Çağ;</p><p>Çocuklukla yetişkinlik arasında.</p>"
+     "html": "<p>Değerli Çağ, the Precious Era.</p><p>Between childhood and adulthood.</p>"
     },
     {
      "tip": "gorsel",
@@ -554,15 +554,15 @@
   "up-yukari": {
    "menu": "art",
    "baslik": "Up",
-   "alt_satir": "Beyaz tavana bakmaya alışmışlara\nTo the ones who are used to looking at white ceilings",
+   "alt_satir": "To the ones who are used to looking at white ceilings",
    "yil": "2014",
-   "arama": "Kerim Arslan’ın gökyüzüne bakan 2014 tarihli fotoğraf serisi. Beyaz tavana bakmaya alışmışlara.",
-   "gorsel_metni": "Up serisinden gece göğü fotoğrafı, 2014",
+   "arama": "Up, a 2014 photographic series by Kerim Arslan that looks at the sky. To the ones who are used to looking at white ceilings.",
+   "gorsel_metni": "Night sky, from the series Up, 2014",
    "moduller": [
     {
      "tip": "metin",
      "ortala": true,
-     "html": "<p>up | yukarı</p><p>\"To the ones who are used to looking at white ceilings\" | \"Beyaz tavana bakmaya alışmışlara\"</p><p>Canon EOS 5D Mark II and Canon EF 16-35mm f/2.8 L II USM, Canon EF 24-70mm f/2.8L USM, Canon EF 70-200mm f/4 L USM. </p><p>Adobe Photoshop CC.</p><p>Türkiye | Turkey </p><p>2014</p>"
+     "html": "<p>up</p><p>\"To the ones who are used to looking at white ceilings\"</p><p>Canon EOS 5D Mark II and Canon EF 16-35mm f/2.8 L II USM, Canon EF 24-70mm f/2.8L USM, Canon EF 70-200mm f/4 L USM. </p><p>Adobe Photoshop CC.</p><p>Türkiye </p><p>2014</p>"
     },
     {
      "tip": "gorsel",
@@ -627,8 +627,8 @@
    "baslik": "FreeStyle Libre | Abbott",
    "alt_satir": "TVC",
    "yil": "2017",
-   "arama": "Abbott FreeStyle Libre için üretilen stop motion reklam filmi ve fotoğraflar. Kerim Arslan.",
-   "gorsel_metni": "Abbott FreeStyle Libre reklam çalışması",
+   "arama": "Stop motion commercial and photographs for Abbott FreeStyle Libre. Kerim Arslan.",
+   "gorsel_metni": "Advertising work for Abbott FreeStyle Libre",
    "moduller": [
     {
      "tip": "gorsel",
@@ -668,10 +668,10 @@
   "metro-gross-market": {
    "menu": "field",
    "baslik": "Metro Gross Market",
-   "alt_satir": "Reklam fotoğrafı",
+   "alt_satir": "Advertising",
    "yil": "2020",
-   "arama": "Kerim Arslan’ın Metro Gross Market’in Metro Fast hizmeti için çektiği reklam fotoğrafları.",
-   "gorsel_metni": "Metro Gross Market reklam fotoğrafı",
+   "arama": "Advertising photographs by Kerim Arslan for Metro Fast, a service of Metro Gross Market.",
+   "gorsel_metni": "Advertising photograph for Metro Gross Market",
    "moduller": [
     {
      "tip": "gorsel",
@@ -697,17 +697,17 @@
     {
      "tip": "metin",
      "ortala": true,
-     "html": "<p><a href=\"https://www.metro-tr.com/hizmetlerimiz/metro-fast?itm_pm=cookie_consent_accept_button\">METRO GROSS MARKET FAST</a></p><p>October 2020 İstanbul</p>"
+     "html": "<p><a href=\"https://www.metro-tr.com/hizmetlerimiz/metro-fast?itm_pm=cookie_consent_accept_button\">METRO GROSS MARKET FAST</a></p><p>October 2020, Istanbul</p>"
     }
    ]
   },
   "adidas-sezon-kampi-2018": {
    "menu": "field",
    "baslik": "Adidas",
-   "alt_satir": "Sezon Kampı | Etkinlik",
+   "alt_satir": "Season Camp | Event",
    "yil": "2018",
-   "arama": "Kerim Arslan’ın Adidas Sezon Kampı için çektiği etkinlik fotoğrafı ve film.",
-   "gorsel_metni": "Adidas Sezon Kampı etkinlik fotoğrafı",
+   "arama": "Event photography and film by Kerim Arslan for the Adidas Season Camp.",
+   "gorsel_metni": "Adidas Season Camp event photograph",
    "moduller": [
     {
      "tip": "izgara",
@@ -725,16 +725,16 @@
   },
   "anit-agaclar-tabiatin-sessiz-taniklari": {
    "menu": "field",
-   "baslik": "Anıt Ağaçlar",
-   "alt_satir": "Türkiye’nin 150 anıt ağacı\nT.C. Çevre, Şehircilik ve İklim Değişikliği Bakanlığı | Belgesel",
+   "baslik": "Monumental Trees",
+   "alt_satir": "150 ancient trees of Türkiye\nMinistry of Environment, Urbanisation and Climate Change | Documentary",
    "yil": "2019",
-   "arama": "Kerim Arslan’ın Türkiye’nin anıt ağaçlarını belgelediği fotoğraf çalışması. 74 şehir, 200 nokta, 150 anıt ağaç. T.C. Çevre, Şehircilik ve İklim Değişikliği Bakanlığı için.",
-   "gorsel_metni": "Türkiye’nin anıt ağaçlarından biri",
+   "arama": "Kerim Arslan’s photographic record of the monumental trees of Türkiye. 74 cities, 200 sites, 150 trees, for the Ministry of Environment, Urbanisation and Climate Change.",
+   "gorsel_metni": "One of the monumental trees of Türkiye",
    "moduller": [
     {
      "tip": "metin",
      "ortala": true,
-     "html": "<p>Türkiye’nin anıt ağaçlarını fotoğraflamak için yola çıktım. Bakanlık için 74 şehirde 200 noktaya gittim, 150’si anıt ağaçtı. Bazılarını ararken kayboldum, bazılarını bulduğumda.</p><p>Her biri için muazzam heyecanlar hissettiğim, gördüğümde durduğum, sustuğum ve ifade edemeyeceğim bir sürü hisse vesile olan kadim dostlarımıza: Zonguldak’taki porsuk ağacından (<i>Taxus baccata</i>) Çankırı’da Dokuz Kardeşler olarak anılan karaçama (<i>Pinus nigra</i>), Gaziantep’te zirvede tek başına yaşayan 230 yaşındaki İran palamut meşesine (<i>Quercus brantii</i>), Anadolu’nun dört bir yanına dağılmış anıt ağaçlara.</p><p>Yolculuğumuza duraklar olmalarını umut ediyorum.</p><p>Ankara Nallıhan’da bulunan kokulu ardıç (<i>Juniperus foetidissima</i>) ile başlayalım, kendisi 1082 yaşında. Servigiller (<i>Cupressaceae</i>) ailesindendir, dalları göğe bakan, orta boylu bir ardıç türüdür.</p><p>Huzur diliyorum 🙏</p>\n<p lang=\"en\">Kerim Arslan photographed 200 sites in 74 cities across Türkiye, including 150 monumental trees, for the Ministry of Environment, Urbanisation and Climate Change.</p>"
+     "html": "<p>I set out to photograph the monumental trees of Türkiye. For the Ministry I went to 200 sites in 74 cities, and 150 of them were trees. Some I got lost looking for. In some I got lost once I found them.</p><p>For our ancient friends, each of which stirred an immense excitement in me, before whom I stopped, fell silent, and felt things I cannot put into words: from the yew of Zonguldak (<i>Taxus baccata</i>) to the black pine of Çankırı known as the Nine Siblings (<i>Pinus nigra</i>), from the 230-year-old Brant’s oak living alone on a summit in Gaziantep (<i>Quercus brantii</i>) to the monumental trees scattered across every corner of Anatolia.</p><p>I hope they become stops along our journey.</p><p>Let us begin with the foetid juniper (<i>Juniperus foetidissima</i>) of Nallıhan, Ankara. It is 1,082 years old, a medium-sized juniper of the cypress family (<i>Cupressaceae</i>) whose branches look to the sky.</p><p>I wish you peace 🙏</p>"
     },
     {
      "tip": "gorsel",
@@ -780,68 +780,68 @@
     },
     {
      "tip": "notlar",
-     "baslik": "Yol notları",
-     "giris": "Dağ tepelerinden mağara derinliklerine. Denize girerek başladığım gün, belime kadar kara batarak bitti.",
+     "baslik": "Notes from the road",
+     "giris": "From mountain tops to the depths of caves. A day I began by walking into the sea ended waist-deep in snow.",
      "notlar": [
       {
-       "ad": "Porsuk",
+       "ad": "Yew",
        "latince": "Taxus baccata",
-       "yer": "Gümeli, Zonguldak · 4116 yaşında",
-       "yazi": "Göz yaşartacak kadar güzel korunuyor. Alandan bir yaprak bile almanız yasak."
+       "yer": "Gümeli, Zonguldak · 4,116 years old",
+       "yazi": "It is protected so beautifully it could bring you to tears. You may not take even a single leaf."
       },
       {
-       "ad": "Toros sediri",
+       "ad": "Lebanon cedar",
        "latince": "Cedrus libani",
-       "yer": "Pozantı, Adana · 635 yaşında",
-       "yazi": "Katran da derler. 35 metrelik bu dostumuz 635 yıldır orada, dert sandıklarımız var olmadan çok öncesinden."
+       "yer": "Pozantı, Adana · 635 years old",
+       "yazi": "They also call it katran. This 35-metre friend has stood there for 635 years, since long before the things we take for troubles existed."
       },
       {
-       "ad": "Kestane",
+       "ad": "Sweet chestnut",
        "latince": "Castanea sativa",
-       "yer": "İbradı, Antalya · 1000 yılı aşkın",
-       "yazi": "Yaşlılığı mı gençliği mi diye tanımlayayım bilemediğim bu karmaşık hali çok etkiliydi. Tanıdıklarımın arasında en ihtişamlısıydı."
+       "yer": "İbradı, Antalya · over 1,000 years old",
+       "yazi": "I could not decide whether to call it old age or youth, and that tangled state moved me deeply. It was the most magnificent of all those I have met."
       },
       {
-       "ad": "Doğu çınarı",
+       "ad": "Oriental plane",
        "latince": "Platanus orientalis",
-       "yer": "Ağlasun, Burdur · 1200 yılı aşkın",
-       "yazi": "1200 yılı çoktan devirmiş, olduğu yerde hâlâ nefes olmaya devam ediyor."
+       "yer": "Ağlasun, Burdur · over 1,200 years old",
+       "yazi": "It left 1,200 years behind long ago, and where it stands it still goes on being breath."
       },
       {
-       "ad": "Ardıç",
+       "ad": "Juniper",
        "latince": "",
        "yer": "Taşkent, Konya",
-       "yazi": "Yaklaşık 17 saatlik bir yolculuğun ardından varmıştık. Gecenin bile güzelliğini gizleyemediği bu ağacın hemen yanına kamp kurduk. Bizi defineci sananlara öyle olmadığımızı anlattık. Sabah uyandığımızda fotoğraf için güzel bir ışık vardı."
+       "yazi": "We arrived after a journey of about 17 hours. Even the night could not hide its beauty, and we camped right beside it. We had to explain to people that we were not treasure hunters. When we woke in the morning, there was a beautiful light for photography."
       },
       {
-       "ad": "Dut",
+       "ad": "Mulberry",
        "latince": "Morus",
        "yer": "İdil, Şırnak",
-       "yazi": "Meryem Ana Kilisesi’nde bulunuyor. En çok büyülendiğim şehirdi Şırnak. Cudi Dağı’nın muhteşem manzarasıyla günü bitirdik."
+       "yazi": "It lives at the Church of the Virgin Mary. Şırnak was the city that enchanted me most. We ended the day with the magnificent view of Mount Cudi."
       },
       {
-       "ad": "İran palamut meşesi",
+       "ad": "Brant’s oak",
        "latince": "Quercus brantii",
-       "yer": "Keldağ, Gaziantep · 230 yaşında",
-       "yazi": "Arabanın gidebildiği kadar gidip, inip arabayı öylece bırakıp, epey yürüyerek ulaştık ona. Değerli olmak için hiçbir şey yapmıyor."
+       "yer": "Keldağ, Gaziantep · 230 years old",
+       "yazi": "We drove as far as the car could go, got out, left it just like that, and reached the tree after a long walk. It does nothing to be valuable."
       },
       {
-       "ad": "Kavak",
+       "ad": "Poplar",
        "latince": "Populus",
        "yer": "Tavas, Denizli",
-       "yazi": "Bizi ağaca muhtar götürdü. İsim kazıma huyumuz nereden geliyor bilmiyorum ama üzerinde asırlık aşklar var."
+       "yazi": "The village headman took us to the tree. I do not know where our habit of carving names comes from, but it carries loves a century old."
       },
       {
-       "ad": "Zeytin",
+       "ad": "Olive",
        "latince": "Olea europaea",
-       "yer": "Lagina Antik Kenti, Muğla · 800 yaşında",
-       "yazi": "Antik kentte yaşıyor olması, zihnime yerleşmiş zaman ve insan kavramlarını sorgulattı."
+       "yer": "Ancient city of Lagina, Muğla · 800 years old",
+       "yazi": "That it lives in an ancient city made me question the ideas of time and of people settled in my mind."
       },
       {
-       "ad": "Karaçam",
+       "ad": "Black pine",
        "latince": "Pinus nigra",
-       "yer": "Şahmelek, Tavşanlı, Kütahya · 264 yaşında",
-       "yazi": "Yıldızların süslediği ağaç. Yolculuğun buradaki son durağı."
+       "yer": "Şahmelek, Tavşanlı, Kütahya · 264 years old",
+       "yazi": "The tree adorned by stars. The last stop of the journey here."
       }
      ]
     },
@@ -856,11 +856,11 @@
   },
   "magaralar-turkiyenin-gizli-hazineleri": {
    "menu": "field",
-   "baslik": "Mağaralar",
-   "alt_satir": "Türkiye’nin gizli hazineleri\nT.C. Çevre, Şehircilik ve İklim Değişikliği Bakanlığı | Belgesel",
+   "baslik": "Caves",
+   "alt_satir": "The hidden treasures of Türkiye\nMinistry of Environment, Urbanisation and Climate Change | Documentary",
    "yil": "2020",
-   "arama": "Kerim Arslan’ın Türkiye’nin mağaralarını belgelediği fotoğraf çalışması. T.C. Çevre, Şehircilik ve İklim Değişikliği Bakanlığı için.",
-   "gorsel_metni": "Türkiye’nin mağaralarından belgesel fotoğraf",
+   "arama": "Kerim Arslan’s photographic record of the caves of Türkiye, for the Ministry of Environment, Urbanisation and Climate Change.",
+   "gorsel_metni": "Documentary photograph from the caves of Türkiye",
    "moduller": [
     {
      "tip": "izgara",
@@ -872,22 +872,22 @@
     {
      "tip": "metin",
      "ortala": true,
-     "html": "<p>Antalya’da Damlataş, Kocain, Geyikbayırı, Yalan Dünya ve Zeytintaşı. Mersin’de Gilindere ve Taşkuyu. Isparta’da Zindan, Bartın’da Gürcüoluk, Zonguldak’ta Çayır Mağarası. Anıt ağaçlarla aynı yolculukta, yerin altında fotoğrafladığım duraklardan bazıları.</p><p><a href=\"http://magaralar.gov.tr\">magaralar.gov.tr</a><br/></p>"
+     "html": "<p>Damlataş, Kocain, Geyikbayırı, Yalan Dünya and Zeytintaşı in Antalya. Gilindere and Taşkuyu in Mersin. Zindan in Isparta, Gürcüoluk in Bartın, Çayır in Zonguldak. Some of the stops I photographed underground, on the same journey as the monumental trees.</p><p><a href=\"http://magaralar.gov.tr\">magaralar.gov.tr</a></p>"
     }
    ]
   },
   "samsung-teamgalaxy-withgalaxy-isbirligi": {
    "menu": "field",
    "baslik": "Samsung",
-   "alt_satir": "#teamGalaxy #withGalaxy | İşbirliği",
+   "alt_satir": "#teamGalaxy #withGalaxy | Collaboration",
    "yil": "2023",
-   "arama": "Kerim Arslan’ın Samsung Türkiye işbirliğiyle, Galaxy S23 Ultra kullanarak ürettiği doğa fotoğrafları ve videolar.",
-   "gorsel_metni": "Samsung Galaxy S23 Ultra ile doğa fotoğrafı",
+   "arama": "Nature photographs and films made by Kerim Arslan with the Galaxy S23 Ultra, in collaboration with Samsung Türkiye.",
+   "gorsel_metni": "Nature photograph made with the Samsung Galaxy S23 Ultra",
    "moduller": [
     {
      "tip": "metin",
      "ortala": true,
-     "html": "<p>Merhaba,<br/>Samsung Türkiye ile yeni bir yolculuğa başladık ve <a href=\"https://www.instagram.com/explore/tags/galaxy/\">#Galaxy</a> ailesine ben de dahil oldum.<br/><br/>Geçtiğimiz hafta boyunca paylaştığım tüm içerikler Samsung <a href=\"https://www.instagram.com/explore/tags/galaxys23/\">#GalaxyS23</a> Ultra ile üretildi. ✨️ Yenilikçi teknolojinin yapabildiklerini sizinle paylaşmak için sabırsızlanıyorum!<br/>Devamı için takipte kalın.<br/>🤗🙏✌️<br/><br/>Teşekkürler.<br/><a href=\"https://www.instagram.com/samsungturkiye/\">@samsungturkiye</a><br/><a href=\"https://www.instagram.com/explore/tags/teamgalaxy/\">#TeamGalaxy</a><br/><a href=\"https://www.instagram.com/explore/tags/withgalaxy/\">#withgalaxy</a><br/></p>"
+     "html": "<p>Hello,<br/>We have set out on a new journey with Samsung Türkiye, and I have joined the <a href=\"https://www.instagram.com/explore/tags/galaxy/\">#Galaxy</a> family.</p><p>Everything I shared over the past week was made with the Samsung <a href=\"https://www.instagram.com/explore/tags/galaxys23/\">#GalaxyS23</a> Ultra. I cannot wait to show you what innovative technology can do.</p><p><a href=\"https://www.instagram.com/samsungturkiye/\">@samsungturkiye</a> <a href=\"https://www.instagram.com/explore/tags/teamgalaxy/\">#TeamGalaxy</a> <a href=\"https://www.instagram.com/explore/tags/withgalaxy/\">#withGalaxy</a></p>"
     },
     {
      "tip": "video",
@@ -898,7 +898,7 @@
     {
      "tip": "metin",
      "ortala": true,
-     "html": "<p>Sabah yürüyüşlerinde yanımda dört farklı lens ♥️ ben 🌞<br/><br/>Teşekkürler ✌️<br/><br/><a href=\"https://www.instagram.com/samsungturkiye/\">@samsungturkiye</a><br/><a href=\"https://www.instagram.com/explore/tags/teamgalaxy/\">#TeamGalaxy</a><br/><a href=\"https://www.instagram.com/explore/tags/withgalaxy/\">#withgalaxy</a><br/></p>"
+     "html": "<p>Four different lenses beside me on my morning walks ♥️<br/><a href=\"https://www.instagram.com/samsungturkiye/\">@samsungturkiye</a> <a href=\"https://www.instagram.com/explore/tags/teamgalaxy/\">#TeamGalaxy</a> <a href=\"https://www.instagram.com/explore/tags/withgalaxy/\">#withGalaxy</a></p>"
     },
     {
      "tip": "izgara",
@@ -914,7 +914,7 @@
     {
      "tip": "metin",
      "ortala": true,
-     "html": "<p>Evde otururken doğanın güzelliklerini görebilmek🥰<br/><a href=\"https://www.instagram.com/explore/tags/galaxys23ultra/\">#galaxys23ultra</a> 'nın 200mp kamerası ve Space Zoom özelliği sayesinde uzak mesafeden çok güzel ayrıntılar inceleyebilmek 💙<br/><a href=\"https://www.instagram.com/samsungturkiye/\">@samsungturkiye</a> <a href=\"https://www.instagram.com/explore/tags/teamgalaxy/\">#TeamGalaxy</a> <a href=\"https://www.instagram.com/explore/tags/withgalaxy/\">#withGalaxy</a> <a href=\"https://www.instagram.com/explore/tags/i%C5%9Fbirli%C4%9Fi/\">#işbirliği</a><br/></p>"
+     "html": "<p>Seeing the beauties of nature while sitting at home. With the 200 MP camera and Space Zoom of the <a href=\"https://www.instagram.com/explore/tags/galaxys23ultra/\">#GalaxyS23Ultra</a>, I can study beautiful details from far away.<br/><a href=\"https://www.instagram.com/samsungturkiye/\">@samsungturkiye</a> <a href=\"https://www.instagram.com/explore/tags/teamgalaxy/\">#TeamGalaxy</a> <a href=\"https://www.instagram.com/explore/tags/withgalaxy/\">#withGalaxy</a></p>"
     },
     {
      "tip": "video",
@@ -925,7 +925,7 @@
     {
      "tip": "metin",
      "ortala": true,
-     "html": "<p>Doğada geçirdiğim zamanlarda anları kolayca yakalayıp paylaşabilmek için <a href=\"https://www.instagram.com/explore/tags/galaxys23/\">#GalaxyS23</a> Ultra'nın yanımda olmasını seviyorum. 🌿<br/><br/><a href=\"https://www.instagram.com/samsungturkiye/\">@samsungturkiye</a><br/><a href=\"https://www.instagram.com/explore/tags/teamgalaxy/\">#TeamGalaxy</a> <a href=\"https://www.instagram.com/explore/tags/withgalaxy/\">#withGalaxy</a> <a href=\"https://www.instagram.com/explore/tags/i%C5%9Fbirli%C4%9Fi/\">#işbirliği</a></p>"
+     "html": "<p>I love having the <a href=\"https://www.instagram.com/explore/tags/galaxys23/\">#GalaxyS23</a> Ultra with me in nature, so that I can easily catch and share the moments. 🌿<br/><a href=\"https://www.instagram.com/samsungturkiye/\">@samsungturkiye</a> <a href=\"https://www.instagram.com/explore/tags/teamgalaxy/\">#TeamGalaxy</a> <a href=\"https://www.instagram.com/explore/tags/withgalaxy/\">#withGalaxy</a></p>"
     },
     {
      "tip": "izgara",
@@ -961,7 +961,7 @@
     {
      "sayfa": "degerli-cag",
      "gorsel": "kerim-arslan-degerli-cag-kapak",
-     "baslik": "Değerli Çağ"
+     "baslik": "Değerli Çağ / Precious Era"
     }
    ]
   },
@@ -970,8 +970,8 @@
    "baslik": "Founder of Nelumbo Studios",
    "alt_satir": "Nelumbo Studios\n\nFounded in 2020 by Dilara Altınkepçe Arslan and Kerim Arslan, Nelumbo Studios is an artist-led production and exhibition space located in Kadıköy, Istanbul. Nelumbo provides a versatile venue for all kinds of alternative artistic pursuits, especially for emerging artists. The studio offers an interdisciplinary approach through both traditional and new media, including painting, sculpture, photography, music, and installation art.\nEncounters and interactions shape this space, while the artist's perspective and creative process remain at its core. This approach strengthens communication between traditional and contemporary forms of expression, offering viewers a layered narrative. Named after the white lotus flower that blooms in the marsh, Nelumbo embraces conscious practices that do not harm any living being or phenomenon, in accordance with its ethos of respect for life.\nNelumbo Studios continues to operate as an open and flexible space for artistic production, prioritising conceptual thinking. The studio supports and promotes the artists it represents on an international stage while preserving their uniqueness.",
    "yil": "2021",
-   "arama": "Nelumbo Studios, 2020’de Dilara Altınkepçe Arslan ve Kerim Arslan tarafından kuruldu. Açılış sergisi Beyaz Lotus, 2021.",
-   "gorsel_metni": "Beyaz Lotus sergi açılışı, Nelumbo Studios, 2021",
+   "arama": "Nelumbo Studios was founded in 2020 by Dilara Altınkepçe Arslan and Kerim Arslan. Its opening exhibition was White Lotus, 2021.",
+   "gorsel_metni": "Opening of White Lotus, Nelumbo Studios, 2021",
    "moduller": [
     {
      "tip": "kolonlar",
@@ -981,7 +981,7 @@
        {
         "tip": "metin",
         "ortala": false,
-        "html": "<p>Beyaz Lotus, yolculuğumuzda bize iyi geldi. Hayallerimizi ona atfettik, konuşacaklarımızın olduğu bir<br/>alan yarattık. Beyaz Lotus, yeniden doğuştan hikayelerine vakıf etti bizi<br/>ve 14 güzel insanla bir araya toplandık. 9 Temmuz'da açılış serginin yanı başında sokakta raks edelim.<br/><a href=\"https://www.instagram.com/explore/tags/opening/\">#opening</a><br/><a href=\"https://www.instagram.com/explore/tags/exhibition/\">#exhibition</a><br/><br/>Aydınlığa susadık, karanlığa susadık mı?<br/>Susamadık, susamadık.<br/><br/>Bataklığın içinden yeniden doğuşun hikayesini yani Nelumbo'nun hikayesini anlattığımız sergimizi hazırladık.<br/><br/>Yalnızlıklarımızı birbirimize göstermek için bir araya geliyoruz. Aydınlığa susayıp karanlığa susamayanlar, bekliyoruz.<br/></p>"
+        "html": "<p>White Lotus was good for us on our journey. We dedicated our dreams to it and created a space for the things we had to talk about. It let us into its stories of rebirth, and we came together with 14 beautiful people. On 9 July, let us dance in the street beside the opening exhibition.</p><p>We thirsted for light, but did we thirst for darkness?<br/>We did not, we did not.</p><p>We prepared our exhibition, which tells of being born again from within the marsh: the story of Nelumbo.</p><p>We are coming together to show one another our solitudes. Those who thirst for light and cannot thirst for darkness, we are waiting for you.</p>"
        }
       ],
       [
@@ -1043,10 +1043,10 @@
   "red-bull": {
    "menu": "field",
    "baslik": "Red Bull",
-   "alt_satir": "Belgesel ve etkinlik",
+   "alt_satir": "Documentary and event",
    "yil": "2023",
-   "arama": "Kerim Arslan’ın Red Bull etkinliklerinden belgesel fotoğrafları.",
-   "gorsel_metni": "Red Bull etkinliğinden belgesel fotoğraf",
+   "arama": "Documentary photographs by Kerim Arslan from Red Bull events.",
+   "gorsel_metni": "Documentary photograph from a Red Bull event",
    "moduller": [
     {
      "tip": "gorsel",
@@ -1180,10 +1180,10 @@
   "the-organics-event": {
    "menu": "field",
    "baslik": "The Organics",
-   "alt_satir": "Belgesel ve etkinlik",
+   "alt_satir": "Documentary and event",
    "yil": "2023",
-   "arama": "Kerim Arslan’ın The Organics by Red Bull etkinliklerinden belgesel fotoğrafları.",
-   "gorsel_metni": "The Organics etkinlik fotoğrafı",
+   "arama": "Documentary photographs by Kerim Arslan from The Organics by Red Bull events.",
+   "gorsel_metni": "Event photograph for The Organics",
    "moduller": [
     {
      "tip": "gorsel",
@@ -1254,10 +1254,10 @@
   "the-organics-advertising": {
    "menu": "field",
    "baslik": "The Organics",
-   "alt_satir": "Reklam fotoğrafı",
+   "alt_satir": "Advertising",
    "yil": "2022",
-   "arama": "Kerim Arslan’ın The Organics by Red Bull için çektiği reklam fotoğrafları ve filmler.",
-   "gorsel_metni": "The Organics reklam fotoğrafı",
+   "arama": "Advertising photographs and films by Kerim Arslan for The Organics by Red Bull.",
+   "gorsel_metni": "Advertising photograph for The Organics",
    "moduller": [
     {
      "tip": "izgara",
@@ -1328,10 +1328,10 @@
   "puma-advertising": {
    "menu": "field",
    "baslik": "Puma",
-   "alt_satir": "Reklam fotoğrafı",
+   "alt_satir": "Advertising",
    "yil": "2022",
-   "arama": "Kerim Arslan’ın Puma için çektiği basketbol temalı reklam fotoğrafları.",
-   "gorsel_metni": "Puma reklam fotoğrafı",
+   "arama": "Basketball themed advertising photographs by Kerim Arslan for Puma.",
+   "gorsel_metni": "Advertising photograph for Puma",
    "moduller": [
     {
      "tip": "izgara",
@@ -1351,10 +1351,10 @@
   "headshoulders-advertising": {
    "menu": "field",
    "baslik": "Head & Shoulders",
-   "alt_satir": "Reklam fotoğrafı",
+   "alt_satir": "Advertising",
    "yil": "2022",
-   "arama": "Kerim Arslan’ın Head & Shoulders için çektiği reklam fotoğrafları.",
-   "gorsel_metni": "Head & Shoulders reklam fotoğrafı",
+   "arama": "Advertising photographs by Kerim Arslan for Head & Shoulders.",
+   "gorsel_metni": "Advertising photograph for Head & Shoulders",
    "moduller": [
     {
      "tip": "gorsel",
@@ -1401,11 +1401,11 @@
   },
   "bjk-seref-turu": {
    "menu": "field",
-   "baslik": "BJK | Şeref Turu",
-   "alt_satir": "Reklam | TVC",
+   "baslik": "Beşiktaş JK | Tour of Honour",
+   "alt_satir": "Advertising | TVC",
    "yil": "2018",
-   "arama": "Kerim Arslan’ın Beşiktaş’ın Şeref Turu projesi için ürettiği fotoğraf ve filmler.",
-   "gorsel_metni": "Beşiktaş Şeref Turu fotoğrafı",
+   "arama": "Photographs and films by Kerim Arslan for the Şeref Turu (Tour of Honour) project of the football club Beşiktaş JK.",
+   "gorsel_metni": "Photograph from the Beşiktaş JK Tour of Honour",
    "moduller": [
     {
      "tip": "izgara",
@@ -1456,10 +1456,10 @@
   "curator-of-nelumbo-studios-kopyasi": {
    "menu": "about",
    "baslik": "Curator of Nelumbo Studios",
-   "alt_satir": "Trying to Re-Connect | Karma sergi | 2024",
+   "alt_satir": "Trying to Re-Connect | Group exhibition | 2024",
    "yil": "2024",
-   "arama": "Kerim Arslan’ın küratörlüğünü yaptığı karma sergi Trying to Re-Connect, Nelumbo Studios, İstanbul, 2024.",
-   "gorsel_metni": "Trying to Re-Connect sergisinden eser, Nelumbo Studios, 2024",
+   "arama": "Trying to Re-Connect, a group exhibition curated by Kerim Arslan at Nelumbo Studios, Istanbul, 2024.",
+   "gorsel_metni": "Work from Trying to Re-Connect, Nelumbo Studios, 2024",
    "moduller": [
     {
      "tip": "kolonlar",
@@ -1500,22 +1500,22 @@
     {
      "tip": "metin",
      "ortala": false,
-     "html": "<p>Nelumbo Studios açılış sergisi<br/>Beyaz Lotus, yolculuğumuzda bize iyi geldi. <br/>Hayallerimizi ona atfettik, konuşacaklarımızın olduğu bir<br/>alan yarattık. Beyaz Lotus, yeniden doğuştan hikayelerine vakıf etti bizi<br/>ve 14 güzel insanla bir araya toplandık. 9 Temmuz'da açılış serginin yanı başında sokakta raks edelim.<br/><a href=\"https://www.instagram.com/explore/tags/opening/\">#opening</a><br/><a href=\"https://www.instagram.com/explore/tags/exhibition/\">#exhibition</a><br/><br/>Aydınlığa susadık, karanlığa susadık mı?<br/>Susamadık, susamadık.<br/><br/>Bataklığın içinden yeniden doğuşun hikayesini yani Nelumbo'nun hikayesini anlattığımız sergimizi hazırladık.<br/><br/>Yalnızlıklarımızı birbirimize göstermek için bir araya geliyoruz. Aydınlığa susayıp karanlığa susamayanlar, bekliyoruz.<br/></p>"
+     "html": "<p>The opening exhibition of Nelumbo Studios</p><p>White Lotus was good for us on our journey. We dedicated our dreams to it and created a space for the things we had to talk about. It let us into its stories of rebirth, and we came together with 14 beautiful people. On 9 July, let us dance in the street beside the opening exhibition.</p><p>We thirsted for light, but did we thirst for darkness?<br/>We did not, we did not.</p><p>We prepared our exhibition, which tells of being born again from within the marsh: the story of Nelumbo.</p><p>We are coming together to show one another our solitudes. Those who thirst for light and cannot thirst for darkness, we are waiting for you.</p>"
     }
    ]
   },
   "alamet-the-omen": {
    "menu": "art",
    "baslik": "Alamet / The Omen",
-   "alt_satir": "2. kişisel sergi | Nelumbo Studios, İstanbul | Haziran–Temmuz 2024\nKüratör: Yasemin Green",
+   "alt_satir": "Second solo exhibition | Nelumbo Studios, Istanbul | June–July 2024\nCurator: Yasemin Green",
    "yil": "2024",
-   "arama": "Kerim Arslan’ın ikinci kişisel sergisi Alamet. 400 günlük bir bakma pratiğinden doğdu. Küratör: Yasemin Green. Nelumbo Studios, İstanbul, 2024.",
-   "gorsel_metni": "Alamet sergisinden görünüm, Nelumbo Studios, 2024",
+   "arama": "Alamet (The Omen), the second solo exhibition of Kerim Arslan, grew out of a 400-day practice of looking. Curated by Yasemin Green at Nelumbo Studios, Istanbul, 2024.",
+   "gorsel_metni": "Installation view, Alamet / The Omen, Nelumbo Studios, Istanbul, 2024",
    "moduller": [
     {
      "tip": "metin",
      "ortala": false,
-     "html": "<p>Gelişin, varışından önce müjdelenişi.</p><p>İnsan zamanla mücadelesi esnasında sayısız kutlu keşifte bulunduysa da, geleceğe dair olan bilinmezliğe karşı sayısız kez yenik de düşmüştür. Kabulleniş ve teslimiyet bilinmezlik atmosferinde nefes almaya başlamıştır demek yine tam da bu sebeple yerinde olacaktır. Teslimiyette gözlem için açılan bu yeni alanda her birey artık kendi tekrarını izliyordur, ya da öyle sanıyordur. İlk yenilgi böylece adını müjdeler: “Amor Fati”. </p><p>Gören ve görünen arasındaki sırlı sözleşme, yani kader, kurtarıcıyı yeniden tanımlamaktadır. Yine Nietzsche’nin alıntısı ile hatırlamak mümkün: “ Gerçeklikten ölmemek için, sanatımız var.”</p><p>“Etrafına bak, görüneni fark et”, “İçine bak, görünmeyi fark et”, “Hareket et, deneyimine müdahaleni gör” ve “Tekrarını tasarla, Alamet” kademelerinin izleğinde dört bölümle kurgulanan sergi, izleyicisini “görmeye ve görünmeye” davet ediyor. </p><p>Küratör, Yasemin Green</p><p>Antalya 2024</p><p>2022 yılının son aylarında, nihayetinde 400 gün sürecek olan yolculuğunu planlamaya başlayan Kerim, yolculuğunun ilk safhasında etrafına bakıp görüneni fark etme üzerine pratikler gerçekleştirdi. Süreç boyunca, önceden tasarlamış olduğu tekrarlar kapsamında okumalar yapan, yeni lisan pratikleri üzerine çalışan, varlık felsefesi, doğa, fotoğraf gibi konularda araştırmalar yapan sanatçı günlük rutinlerini bu rutine uygun olacak biçimde tasarladığı spor aktiviteleriyle destekledi. 400 günlük süreç boyunca sanatçı, ‘göz’ olarak adlandırdığı makinesiyle birlikte her gün bulunduğu ortamın, farklı perspektiflerde görülen gerçekliklerini tarayarak görüneni fark etme pratiğini deneyimledi. Bu pratikler, sanatçının iç dünyasına öğrenilmiş engelleri keşfedip bertaraf etme çabası olarak yansıdı ve “içine bak, görünmeyi fark et” olarak cümleleşti. Tüm bu deneyimlerin esnasında ve sonucunda sanatçı, hareketin deneyime olan müdahalesi ve etkisi üzerine yoğunlaştı.</p><p>Tıpkı bu sürecin yolculuğu gibi ALAMET sergisi de söz konusu dönemlerin üretimleri ile bu dönemlerin izleğinde dört kademe halinde kurgulandı. </p><p>‘Etrafına bak, görüneni fark et’ diye seslenen ilk kademe, İstanbul’da birçok kişinin günlük rotası üzerinde bulunan, ancak henüz yine birçok kişi tarafından fark edilmemiş olan 15 adet farklı kuştan oluşmakta.</p><p>‘İçine bak, görünmeyi fark et’ adlı ikinci kademede ise ‘Güneşten Sıcak’ adlı siyah beyaz bir fotoğrafla karşı karşıya kalıyorsunuz. Bu tek eserlik kademe, kış güneşi altında hayata ve zamanın getireceği iyi veya kötü her şeye aynı duruşla hazır bekleyen köpek kız Jess’in portresi. </p><p>‘Hareket et, deneyimine müdahaleni gör’ kademesinde ise aynı kurbağanın üç farklı açıdan fotoğraflanması, bakış açısının görünen üzerindeki farklılığı üzerindeki etkisini izleyicisi ile sorgulamakta. Fotoğraf serisinde izlenen hareket ivmesi izinde konumlandırılan bu üç kurbağa fotoğrafı, izleyiciyi harekete teşvik ederek deneyimin içine dahil ediyor.</p><p>“Yaşamak şakaya gelmez,</p><p>Büyük bir ciddiyetle yaşayacaksın</p><p>Bir sincap gibi mesela,</p><p>Yani, yaşamın dışında ve ötesinde hiçbir şey beklemeden</p><p>Yani, bütün işin gücün yaşamak olacak.”</p><p> Nâzım Hikmet, Yaşamaya Dair</p><p>Kurbağaların hemen ardından, Nâzım Hikmet’in bu dizelerindeki gibi sincap eşlik ediyor bize. Neredeyse sanatçının otoportresi olarak yorumlanabilecek olan sincapların sergilenme biçimi, sanatçının kalıp ve sınırlara karşı duruşunu temsil etmekte.</p><p>‘Tekrarını tasarla’ söylemi altında toplanan son kademede yer alan ve gözleri merkeze alınmış 6 adet farklı martının dairesel biçimde kendisini tekrar etmesiyle oluşturulmuş ‘Alamet’ serisi, sanatçının programlanmış ve deneyimlenmiş tekrarının yansıtmakta. </p><p>Aynı kademede yer alan ‘İstanbul’ adlı eserde, dairesel kompozisyonda tekrarlanmış martıya Haydarpaşa Garı eşlik etmekte. </p><p>Kademenin sonunda Bulut Ege Mumcular ile ortak çalışma olan ve ‘Naklen’ ismini taşıyan yerleştirmede, katmanlı olarak dairesel formda saydam yüzeylere basılmış martının fotoğrafları, arduino yazılım ve sensör yardımı ile bir illüzyon gerçekleştirmekte. İzleyicinin esere olan mesafesi, bu dönüşün durmasını sağlayarak izleyiciyi kendi tekrarını tasarlamaya yönlendirmekte.</p><p>Sergi sonunda dijital fotoğraf baskı üzerine mürekkep tekniği ile oluşturulmuş eserler bulunmakta. Kaligrafi Sanatçısı Selçuk Pol ile ortak çalışma olan bu iki eser, serginin kavramsal yapılarından biri olan ikiliğe işaret etmekte. </p><p>Sanatçı’nın, 400 gün boyunca süren deneyim sürecindeki birikimlerini, belgesel ve hikâye anlatıcılığının arasında oldukça dengeli bir konumda durarak ifade ettiği bu sergi; ‘alamet’ kelimesinin anlamı olan ‘gelişin varışından önce müjdelenişi’ gibi, tasarlanmış tekrarların da alamete dönüşmesini müjdelemekte.</p><p>Sanat Danışmanı, Dilara Altınkepçe Arslan</p><p>Moda, 2024</p>"
+     "html": "<p>The heralding of a coming, before its arrival.</p><p>Although humankind has made countless blessed discoveries in its struggle with time, it has just as often been defeated by the unknown that belongs to the future. For this very reason one may say that acceptance and surrender have begun to breathe in the atmosphere of the unknown. In this new space that surrender opens for observation, each individual now watches their own repetition, or believes they do. The first defeat thus heralds its name: “Amor Fati”.</p><p>The secret contract between the one who sees and the one who is seen, that is, fate, redefines the saviour. We may recall it with Nietzsche once more: we have art in order not to die of the truth.</p><p>Built in four parts along the steps “Look around, notice the visible”, “Look inside, notice the unseen”, “Move, see your intervention in your experience” and “Design your repetition, Alamet”, the exhibition invites its viewer “to see and to be seen”.</p><p>Yasemin Green, Curator<br/>Antalya, 2024</p><p>In the last months of 2022 Kerim began planning a journey that would last 400 days. In its first phase he practised looking around and noticing the visible. Within the repetitions he had designed in advance, he read, worked on new language practices, researched the philosophy of existence, nature and photography, and supported his daily routine with sport. Every day for 400 days, with the camera he calls his “eye”, he scanned the realities of his surroundings from different perspectives. These practices were reflected in his inner world as an effort to discover and remove learned obstacles, and became the sentence “look inside, notice the unseen”. During and after these experiences he concentrated on how movement intervenes in experience.</p><p>Like the journey itself, the exhibition was built in four stages that follow these periods.</p><p>“Look around, notice the visible” consists of 15 different birds that live along the daily routes of many people in Istanbul and are still unnoticed by many of them.</p><p>In “Look inside, notice the unseen” you come face to face with a single black and white photograph, “Hotter than the Sun”: a portrait of the dog Jess, who waits under the winter sun with the same composure, ready for whatever good or bad life and time may bring.</p><p>In “Move, see your intervention in your experience”, the same frog photographed from three angles questions, together with the viewer, how the point of view changes what is seen. Placed along the momentum of the movement in the series, the three photographs encourage the viewer to move and draw them into the experience.</p><p>Right after the frogs a squirrel joins us, like the one in Nâzım Hikmet’s poem “On Living”. The way the squirrels are shown, almost a self-portrait of the artist, represents a stand against moulds and borders.</p><p>In the last stage, “Design your repetition”, the “Alamet” series is formed by six different seagulls repeating in a circle with their eyes at the centre. It reflects the programmed and experienced repetition of the artist. In the work “Istanbul”, Haydarpaşa Station accompanies the repeated seagull.</p><p>At the end of this stage is “Naklen”, an installation made with Bulut Ege Mumcular. Photographs of a seagull printed on layered transparent circles create an illusion with the help of Arduino software and a sensor. The distance of the viewer stops the rotation, and leads the viewer to design their own repetition.</p><p>The exhibition closes with two works in ink on digital photographic print, made with the calligraphy artist Selçuk Pol. They point to duality, one of the conceptual structures of the exhibition.</p><p>Standing in balance between documentary and storytelling, the exhibition expresses what the artist gathered over 400 days. Like the meaning of the word alamet, the heralding of a coming before its arrival, it announces that designed repetitions, too, turn into omens.</p><p>Dilara Altınkepçe Arslan, Art Advisor<br/>Moda, 2024</p>"
     },
     {
      "tip": "gorsel",
@@ -1599,10 +1599,10 @@
   "desk": {
    "menu": "studio",
    "baslik": "Montblanc",
-   "alt_satir": "Stüdyo",
+   "alt_satir": "Studio",
    "yil": "2026",
-   "arama": "Kerim Arslan’ın stüdyo ürün fotoğrafları: Montblanc dolma kalemler.",
-   "gorsel_metni": "Montblanc kalem, stüdyo fotoğrafı",
+   "arama": "Studio product photographs by Kerim Arslan: Montblanc fountain pens.",
+   "gorsel_metni": "Montblanc pen, studio photograph",
    "moduller": [
     {
      "tip": "gorsel",
@@ -1700,10 +1700,10 @@
   "patek-philippe": {
    "menu": "studio",
    "baslik": "Patek Philippe",
-   "alt_satir": "Stüdyo",
+   "alt_satir": "Studio",
    "yil": "2026",
-   "arama": "Kerim Arslan’ın stüdyo saat fotoğrafları: Patek Philippe Calatrava, Perpetual Calendar Chronograph, Aquanaut.",
-   "gorsel_metni": "Patek Philippe stüdyo fotoğrafı",
+   "arama": "Studio watch photography by Kerim Arslan: Patek Philippe Calatrava, Perpetual Calendar Chronograph, Aquanaut.",
+   "gorsel_metni": "Patek Philippe, studio photograph",
    "moduller": [
     {
      "tip": "gorsel",
@@ -1764,10 +1764,10 @@
   "rolex": {
    "menu": "studio",
    "baslik": "Rolex",
-   "alt_satir": "Stüdyo",
+   "alt_satir": "Studio",
    "yil": "2026",
-   "arama": "Kerim Arslan’ın stüdyo saat fotoğrafları: Rolex.",
-   "gorsel_metni": "Rolex stüdyo saat fotoğrafı",
+   "arama": "Studio watch photography by Kerim Arslan: Rolex.",
+   "gorsel_metni": "Rolex, studio watch photograph",
    "moduller": [
     {
      "tip": "gorsel",
@@ -1830,10 +1830,10 @@
   "nelumbo-studios": {
    "menu": "studio",
    "baslik": "Nelumbo Studios | Arif Çekderi",
-   "alt_satir": "Chordata Nihil, heykel sergisi",
+   "alt_satir": "Chordata Nihil, sculpture exhibition",
    "yil": "2026",
-   "arama": "Arif Çekderi’nin Chordata Nihil heykel sergisi için eser fotoğrafları. Fotoğraf: Kerim Arslan.",
-   "gorsel_metni": "Arif Çekderi heykeli, Chordata Nihil",
+   "arama": "Photographs of Chordata Nihil, the sculpture exhibition by Arif Çekderi. Photography: Kerim Arslan.",
+   "gorsel_metni": "Sculpture by Arif Çekderi, Chordata Nihil",
    "moduller": [
     {
      "tip": "metin",
@@ -1941,10 +1941,10 @@
   "pelikan": {
    "menu": "studio",
    "baslik": "Pelikan",
-   "alt_satir": "Stüdyo",
+   "alt_satir": "Studio",
    "yil": "2026",
-   "arama": "Kerim Arslan’ın stüdyo ürün fotoğrafları: Pelikan dolma kalemler.",
-   "gorsel_metni": "Pelikan kalem, stüdyo fotoğrafı",
+   "arama": "Studio product photographs by Kerim Arslan: Pelikan fountain pens.",
+   "gorsel_metni": "Pelikan pen, studio photograph",
    "moduller": [
     {
      "tip": "gorsel",
@@ -2056,10 +2056,10 @@
   "macka-sanat-galerisi-gonul-nuhoglu": {
    "menu": "studio",
    "baslik": "Maçka Sanat Galerisi | Gönül Nuhoğlu",
-   "alt_satir": "Eser ve sergi fotoğrafı",
+   "alt_satir": "Artwork and exhibition photography",
    "yil": "2026",
-   "arama": "Maçka Sanat Galerisi’nde Gönül Nuhoğlu eserlerinin sergi fotoğrafları. Fotoğraf: Kerim Arslan.",
-   "gorsel_metni": "Gönül Nuhoğlu eseri, Maçka Sanat Galerisi",
+   "arama": "Photographs of works by Gönül Nuhoğlu at Maçka Sanat Galerisi, Istanbul. Photography: Kerim Arslan.",
+   "gorsel_metni": "Work by Gönül Nuhoğlu, Maçka Sanat Galerisi",
    "moduller": [
     {
      "tip": "gorsel",
@@ -2108,10 +2108,10 @@
   "milimetric": {
    "menu": "studio",
    "baslik": "Milimetric",
-   "alt_satir": "Stüdyo",
+   "alt_satir": "Studio",
    "yil": "2026",
-   "arama": "Kerim Arslan’ın Milimetric smokinleri için stüdyo ürün fotoğrafları.",
-   "gorsel_metni": "Milimetric smokin, stüdyo fotoğrafı",
+   "arama": "Studio product photographs by Kerim Arslan for Milimetric tuxedos.",
+   "gorsel_metni": "Milimetric tuxedo, studio photograph",
    "moduller": [
     {
      "tip": "gorsel",
@@ -2152,36 +2152,36 @@
   }
  },
  "gorsel_metinleri": {
-  "kerim-arslan-alamet-alamet-01": "Alamet 01, Kerim Arslan, 2024. Dairesel martı kompozisyonu, 80 cm çap",
-  "kerim-arslan-alamet-alamet-02": "Alamet 02, Kerim Arslan, 2024. Dairesel martı kompozisyonu, 80 cm çap",
-  "kerim-arslan-alamet-alamet-03": "Alamet 03, Kerim Arslan, 2024. Dairesel martı kompozisyonu, 80 cm çap",
-  "kerim-arslan-alamet-alamet-04": "Alamet 04, Kerim Arslan, 2024. Dairesel martı kompozisyonu, 80 cm çap",
-  "kerim-arslan-alamet-alamet-05": "Alamet 05, Kerim Arslan, 2024. Dairesel martı kompozisyonu, 80 cm çap",
-  "kerim-arslan-alamet-alamet-06": "Alamet 06, Kerim Arslan, 2024. Dairesel martı kompozisyonu, 80 cm çap",
-  "kerim-arslan-alamet-naklen": "Naklen, Kerim Arslan ve Bulut Ege Mumcular, 2024. Dijital baskı ve Arduino sensör",
-  "kerim-arslan-alamet-gunesten-sicak": "Güneşten Sıcak, Kerim Arslan. Köpek Jess’in siyah beyaz portresi",
-  "kerim-arslan-alamet-sudan-ciplak": "Sudan Çıplak üçlemesi, Alamet sergisi, Nelumbo Studios, 2024",
-  "kerim-arslan-alamet-yasamaya-dair": "Yaşamaya Dair, Kerim Arslan. Ağaç gövdesinde sincap, köşeye katlanan tuval baskı",
-  "kerim-arslan-alamet-moda": "Kerim Arslan ve Selçuk Pol, 2024. Yunus fotoğrafı üzerine mürekkep kaligrafi",
-  "kerim-arslan-alamet-ink-stained-moon": "Ink-Stained Moon: Calligraphy Lunar Portrait, Kerim Arslan ve Selçuk Pol, 2024",
-  "kerim-arslan-alamet-sergi-kuslar": "Alamet sergisinden görünüm: İstanbul’un kuşları serisi ve Güneşten Sıcak, Nelumbo Studios, 2024",
-  "kerim-arslan-alamet-sergi-kurulum": "Kerim Arslan, Alamet sergisinde kuş fotoğraflarını yerleştirirken, 2024",
-  "kerim-arslan-anit-agaclar-01": "Anıt Ağaçlar serisinden ağaç adları, yaşları ve yerleri, 2019",
-  "kerim-arslan-anit-agaclar-02": "Kokulu ardıç (Juniperus foetidissima), 1082 yaşında, Nallıhan, Ankara",
-  "kerim-arslan-anit-agaclar-03": "Anıt ağacın yeşil tacı, alttan görünüm",
-  "kerim-arslan-anit-agaclar-05": "Taş sekiyle çevrili yaşlı zeytin ağacı",
-  "kerim-arslan-anit-agaclar-09": "Yaşlı ağaç kabuğu, yakın plan",
-  "kerim-arslan-anit-agaclar-13": "Sürülmüş tarlada tek başına duran anıt ağaç",
-  "kerim-arslan-anit-agaclar-16": "Anıt ağacın geniş gövdesi",
-  "kerim-arslan-anit-agaclar-17": "Yaşlı ağacın oyuk gövdesi, yakın plan",
-  "kerim-arslan-anit-agaclar-19": "Yaşlı ağacın kıvrımlı gövdesi",
-  "kerim-arslan-anit-agaclar-21": "Antik kalıntılar arasında ağaçlar, havadan görünüm",
-  "kerim-arslan-anit-agaclar-23": "Dağ ormanında yükselen anıt ağaç",
-  "kerim-arslan-anit-agaclar-24": "Bulutlu gökyüzü altında tarladaki anıt ağaç",
-  "kerim-arslan-anit-agaclar-27": "Anıt Ağaçlar internet sitesinde kokulu ardıç sayfası",
-  "kerim-arslan-anit-agaclar-kapak": "Antik kalıntılar arasında anıt ağaçlar, havadan görünüm",
-  "kerim-arslan-magaralar-01": "Damlataş Mağarası, Alanya, Antalya",
-  "kerim-arslan-magaralar-02": "Gilindere Mağarası, Aydıncık, Mersin",
-  "kerim-arslan-magaralar-kapak": "Mağarada dev dikitler ve bir insan silüeti"
+  "kerim-arslan-alamet-alamet-01": "Alamet 01, Kerim Arslan, 2024. Circular seagull composition, 80 cm diameter",
+  "kerim-arslan-alamet-alamet-02": "Alamet 02, Kerim Arslan, 2024. Circular seagull composition, 80 cm diameter",
+  "kerim-arslan-alamet-alamet-03": "Alamet 03, Kerim Arslan, 2024. Circular seagull composition, 80 cm diameter",
+  "kerim-arslan-alamet-alamet-04": "Alamet 04, Kerim Arslan, 2024. Circular seagull composition, 80 cm diameter",
+  "kerim-arslan-alamet-alamet-05": "Alamet 05, Kerim Arslan, 2024. Circular seagull composition, 80 cm diameter",
+  "kerim-arslan-alamet-alamet-06": "Alamet 06, Kerim Arslan, 2024. Circular seagull composition, 80 cm diameter",
+  "kerim-arslan-alamet-naklen": "Naklen, Kerim Arslan and Bulut Ege Mumcular, 2024. Digital print and Arduino sensor",
+  "kerim-arslan-alamet-gunesten-sicak": "Hotter than the Sun, Kerim Arslan. Black and white portrait of the dog Jess",
+  "kerim-arslan-alamet-sudan-ciplak": "More Naked than Water, triptych, Alamet exhibition, Nelumbo Studios, 2024",
+  "kerim-arslan-alamet-yasamaya-dair": "On Living, Kerim Arslan. Squirrel on a tree trunk, canvas print folded into a corner",
+  "kerim-arslan-alamet-moda": "Kerim Arslan and Selçuk Pol, 2024. Ink calligraphy on a photograph of a dolphin",
+  "kerim-arslan-alamet-ink-stained-moon": "Ink-Stained Moon: Calligraphy Lunar Portrait, Kerim Arslan and Selçuk Pol, 2024",
+  "kerim-arslan-alamet-sergi-kuslar": "Installation view of Alamet: the birds of Istanbul and Hotter than the Sun, Nelumbo Studios, 2024",
+  "kerim-arslan-alamet-sergi-kurulum": "Kerim Arslan hanging bird photographs at the Alamet exhibition, 2024",
+  "kerim-arslan-anit-agaclar-01": "Names, ages and places of trees from the Monumental Trees series, 2019",
+  "kerim-arslan-anit-agaclar-02": "Foetid juniper (Juniperus foetidissima), 1,082 years old, Nallıhan, Ankara",
+  "kerim-arslan-anit-agaclar-03": "Green crown of a monumental tree, seen from below",
+  "kerim-arslan-anit-agaclar-05": "Old olive tree inside a stone ring",
+  "kerim-arslan-anit-agaclar-09": "Bark of an old tree, close-up",
+  "kerim-arslan-anit-agaclar-13": "Monumental tree standing alone in a ploughed field",
+  "kerim-arslan-anit-agaclar-16": "Broad trunk of a monumental tree",
+  "kerim-arslan-anit-agaclar-17": "Hollow trunk of an old tree, close-up",
+  "kerim-arslan-anit-agaclar-19": "Twisting trunk of an old tree",
+  "kerim-arslan-anit-agaclar-21": "Trees among ancient ruins, aerial view",
+  "kerim-arslan-anit-agaclar-23": "Monumental tree rising above a mountain forest",
+  "kerim-arslan-anit-agaclar-24": "Monumental tree in a field under a cloudy sky",
+  "kerim-arslan-anit-agaclar-27": "Foetid juniper page on the Monumental Trees website",
+  "kerim-arslan-anit-agaclar-kapak": "Monumental trees among ancient ruins, aerial view",
+  "kerim-arslan-magaralar-01": "Damlataş Cave, Alanya, Antalya",
+  "kerim-arslan-magaralar-02": "Gilindere Cave, Aydıncık, Mersin",
+  "kerim-arslan-magaralar-kapak": "Giant stalagmites in a cave with the silhouette of a person"
  }
 }

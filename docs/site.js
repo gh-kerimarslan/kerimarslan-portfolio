@@ -15,8 +15,8 @@
   const kareler = [...document.querySelectorAll('.buyut')];
   if (kareler.length && window.HTMLDialogElement) {
     const kutu = document.createElement('dialog');
-    kutu.className = 'isik'; kutu.setAttribute('aria-label', 'Büyük görüntü');
-    kutu.innerHTML = '<img alt=""><button class="geri" aria-label="Önceki">‹</button><button class="ileri" aria-label="Sonraki">›</button><button class="kapat" aria-label="Kapat">×</button>';
+    kutu.className = 'isik'; kutu.setAttribute('aria-label', 'Enlarged image');
+    kutu.innerHTML = '<img alt=""><button class="geri" aria-label="Previous">‹</button><button class="ileri" aria-label="Next">›</button><button class="kapat" aria-label="Close">×</button>';
     document.body.append(kutu);
     const resim = kutu.querySelector('img'); let sira = 0, x0 = null;
     const goster = i => {
@@ -44,6 +44,6 @@
   if (form) form.addEventListener('submit', e => {
     e.preventDefault();
     const v = new FormData(form);
-    location.href = 'mailto:' + form.dataset.adres + '?subject=' + encodeURIComponent('Site üzerinden: ' + v.get('ad')) + '&body=' + encodeURIComponent(v.get('mesaj') + '\n\n' + v.get('ad'));
+    location.href = 'mailto:' + form.dataset.adres + '?subject=' + encodeURIComponent('From the website: ' + v.get('ad')) + '&body=' + encodeURIComponent(v.get('mesaj') + '\n\n' + v.get('ad'));
   });
 })();
