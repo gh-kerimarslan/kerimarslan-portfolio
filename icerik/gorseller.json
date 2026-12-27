@@ -3544,5 +3544,61 @@
 "ws": [
 800
 ]
+},
+"kerim-arslan-im-production-kanye-ay": {
+"w": 2000,
+"h": 1333,
+"ws": [
+800,
+1800
+]
+},
+"kerim-arslan-im-production-kanye-dunya": {
+"w": 2000,
+"h": 1333,
+"ws": [
+800,
+1800
+]
+},
+"kerim-arslan-im-production-kanye-kirmizi": {
+"w": 2000,
+"h": 1333,
+"ws": [
+800,
+1800
+]
+},
+"kerim-arslan-im-production-zamna-dj": {
+"w": 2000,
+"h": 1333,
+"ws": [
+800,
+1800
+]
+},
+"kerim-arslan-im-production-zamna-lazer": {
+"w": 2000,
+"h": 1125,
+"ws": [
+800,
+1800
+]
+},
+"kerim-arslan-im-production-zamna-sahne": {
+"w": 2000,
+"h": 1333,
+"ws": [
+800,
+1800
+]
+},
+"kerim-arslan-im-production-zamna-turuncu": {
+"w": 2000,
+"h": 1125,
+"ws": [
+800,
+1800
+]
 }
 }

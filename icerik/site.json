@@ -165,22 +165,27 @@
    "moduller": [
     {
      "tip": "uzay",
-     "boy": 767.4,
-     "mboy": 1942.4,
+     "boy": 1012.9,
+     "mboy": 2422.4,
      "gorseller": [
-      "kerim-arslan-im-production-10",
+      "kerim-arslan-im-production-kanye-kirmizi",
       "kerim-arslan-im-production-03",
       "kerim-arslan-im-production-08",
-      "kerim-arslan-im-production-stadyum",
+      "kerim-arslan-im-production-kanye-dunya",
       "kerim-arslan-im-production-red-monday",
       "kerim-arslan-im-production-33",
       "kerim-arslan-im-production-zamna-04",
-      "kerim-arslan-im-production-09",
+      "kerim-arslan-im-production-kanye-ay",
+      "kerim-arslan-im-production-zamna-turuncu",
       "kerim-arslan-im-production-05",
+      "kerim-arslan-im-production-zamna-sahne",
+      "kerim-arslan-im-production-zamna-dj",
       "kerim-arslan-im-production-zamna-01",
       "kerim-arslan-im-production-zamna-02",
       "kerim-arslan-im-production-zamna-03",
       "kerim-arslan-im-production-zamna-05",
+      "kerim-arslan-im-production-zamna-lazer",
+      "kerim-arslan-im-production-10",
       "kerim-arslan-im-production-sonar",
       "kerim-arslan-im-production-sahne-arkasi",
       "kerim-arslan-im-production-re-acilis",
@@ -191,7 +196,7 @@
      ],
      "yer": [
       {
-       "gorsel": "kerim-arslan-im-production-10",
+       "gorsel": "kerim-arslan-im-production-kanye-kirmizi",
        "x": 16,
        "y": 0,
        "w": 70,
@@ -201,8 +206,8 @@
        "my": 0,
        "mw": 112,
        "kunye": [
-        "David Guetta",
-        "Küçükçiftlik Park, Istanbul"
+        "Kanye West",
+        "Atatürk Olympic Stadium, Istanbul, 2026"
        ],
        "taraf": "sag",
        "ic": 0,
@@ -216,7 +221,7 @@
        "derinlik": 0.9,
        "yon": 1,
        "mx": 4,
-       "my": 58,
+       "my": 89,
        "mw": 52,
        "kunye": [
         "Arch Enemy",
@@ -234,7 +239,7 @@
        "boy": 6,
        "hiza": "right",
        "mx": 12,
-       "my": 153,
+       "my": 184,
        "mw": 84
       },
       {
@@ -245,7 +250,7 @@
        "derinlik": -0.5,
        "yon": 1,
        "mx": -4,
-       "my": 206.9,
+       "my": 237.9,
        "mw": 120,
        "kunye": [
         "Life in Color",
@@ -256,32 +261,32 @@
        "mic": 28.0
       },
       {
-       "gorsel": "kerim-arslan-im-production-stadyum",
-       "x": 5,
-       "y": 109.9,
-       "w": 30,
+       "gorsel": "kerim-arslan-im-production-kanye-dunya",
+       "x": -2,
+       "y": 112.9,
+       "w": 44,
        "derinlik": 0.8,
        "yon": -1,
-       "mx": 6,
-       "my": 262.9,
-       "mw": 56,
+       "mx": 2,
+       "my": 301.9,
+       "mw": 60,
        "kunye": [
         "Kanye West",
         "Atatürk Olympic Stadium, Istanbul, 2026"
        ],
        "taraf": "sol",
-       "ic": 2.1,
-       "mic": 2.8
+       "ic": 10.1,
+       "mic": 7.0
       },
       {
        "gorsel": "kerim-arslan-im-production-red-monday",
        "x": 3,
-       "y": 160.4,
+       "y": 155.2,
        "w": 60,
        "derinlik": -0.3,
        "yon": 1,
        "mx": -5,
-       "my": 366.9,
+       "my": 375.9,
        "mw": 98,
        "kunye": [
         "Red Monday",
@@ -294,23 +299,23 @@
       {
        "yazi": "when a team celebrates a milestone,",
        "x": 50,
-       "y": 201.4,
+       "y": 196.2,
        "w": 46,
        "boy": 5.4,
        "hiza": "left",
        "mx": 8,
-       "my": 448.9,
+       "my": 457.9,
        "mw": 84
       },
       {
        "gorsel": "kerim-arslan-im-production-33",
        "x": -4,
-       "y": 237.4,
+       "y": 232.2,
        "w": 84,
        "derinlik": -0.6,
        "yon": -1,
        "mx": -8,
-       "my": 504.9,
+       "my": 513.9,
        "mw": 116,
        "kunye": [
         "Bosphorus",
@@ -323,12 +328,12 @@
       {
        "gorsel": "kerim-arslan-im-production-zamna-04",
        "x": 73,
-       "y": 230.4,
+       "y": 225.2,
        "w": 25,
        "derinlik": 1,
        "yon": 1,
        "mx": 48,
-       "my": 534.9,
+       "my": 543.9,
        "mw": 50,
        "kunye": [
         "Zamna Festival",
@@ -339,32 +344,50 @@
        "mic": 6.5
       },
       {
-       "gorsel": "kerim-arslan-im-production-09",
+       "gorsel": "kerim-arslan-im-production-kanye-ay",
+       "x": -3,
+       "y": 282.9,
+       "w": 106,
+       "derinlik": -0.4,
+       "yon": 1,
+       "mx": -14,
+       "my": 654.9,
+       "mw": 128,
+       "kunye": [
+        "Kanye West",
+        "Atatürk Olympic Stadium, Istanbul, 2026"
+       ],
+       "taraf": "sag",
+       "ic": 15.4,
+       "mic": 26.4
+      },
+      {
+       "gorsel": "kerim-arslan-im-production-zamna-turuncu",
        "x": 30,
-       "y": 287.1,
+       "y": 367.5,
        "w": 76,
        "derinlik": -0.5,
        "yon": 1,
-       "mx": -4,
-       "my": 643.9,
-       "mw": 116,
+       "mx": -10,
+       "my": 774.2,
+       "mw": 124,
        "kunye": [
-        "Küçükçiftlik Park",
-        "Istanbul"
+        "Zamna Festival",
+        "Life Park Istanbul, 2026"
        ],
        "taraf": "sag",
        "ic": 16.3,
-       "mic": 23.8
+       "mic": 26.2
       },
       {
        "gorsel": "kerim-arslan-im-production-05",
        "x": -4,
-       "y": 321.1,
+       "y": 397.5,
        "w": 48,
        "derinlik": 0.5,
        "yon": -1,
        "mx": 24,
-       "my": 734.9,
+       "my": 860.2,
        "mw": 80,
        "kunye": [
         "Annihilator",
@@ -377,23 +400,59 @@
       {
        "yazi": "and when an audience connects with a shared vision.",
        "x": 47,
-       "y": 343.1,
+       "y": 418.5,
        "w": 49,
        "boy": 5.4,
        "hiza": "left",
        "mx": 8,
-       "my": 804.9,
+       "my": 930.2,
        "mw": 84
+      },
+      {
+       "gorsel": "kerim-arslan-im-production-zamna-sahne",
+       "x": 22,
+       "y": 449.4,
+       "w": 80,
+       "derinlik": -0.5,
+       "yon": 1,
+       "mx": -8,
+       "my": 996.9,
+       "mw": 122,
+       "kunye": [
+        "Zamna Festival",
+        "Life Park Istanbul, 2026"
+       ],
+       "taraf": "sag",
+       "ic": 12.6,
+       "mic": 26.1
+      },
+      {
+       "gorsel": "kerim-arslan-im-production-zamna-dj",
+       "x": -4,
+       "y": 487.4,
+       "w": 46,
+       "derinlik": 0.8,
+       "yon": -1,
+       "mx": 24,
+       "my": 1093.9,
+       "mw": 78,
+       "kunye": [
+        "Zamna Festival",
+        "Life Park Istanbul, 2026"
+       ],
+       "taraf": "sag",
+       "ic": 0,
+       "mic": 11.9
       },
       {
        "gorsel": "kerim-arslan-im-production-zamna-01",
        "x": 5,
-       "y": 374.9,
+       "y": 534.1,
        "w": 26,
        "derinlik": 0.5,
        "yon": 1,
        "mx": -4,
-       "my": 873.6,
+       "my": 1183.9,
        "mw": 60,
        "kunye": [
         "Zamna Festival",
@@ -406,23 +465,23 @@
       {
        "yazi": "Seeing is more than just looking; it is a learned discipline.",
        "x": 35,
-       "y": 383.9,
+       "y": 543.1,
        "w": 34,
        "boy": 3.6,
        "hiza": "center",
        "mx": 10,
-       "my": 1029.6,
+       "my": 1339.9,
        "mw": 80
       },
       {
        "gorsel": "kerim-arslan-im-production-zamna-02",
        "x": 72,
-       "y": 386.9,
+       "y": 546.1,
        "w": 30,
        "derinlik": 1,
        "yon": -1,
        "mx": 46,
-       "my": 929.6,
+       "my": 1239.9,
        "mw": 58,
        "kunye": [
         "Zamna Festival",
@@ -435,12 +494,12 @@
       {
        "gorsel": "kerim-arslan-im-production-zamna-03",
        "x": 35,
-       "y": 410.9,
+       "y": 570.1,
        "w": 30,
        "derinlik": 0.2,
        "yon": 1,
        "mx": 0,
-       "my": 1079.6,
+       "my": 1389.9,
        "mw": 64,
        "kunye": [
         "Zamna Festival",
@@ -453,12 +512,12 @@
       {
        "gorsel": "kerim-arslan-im-production-zamna-05",
        "x": 6,
-       "y": 424.9,
+       "y": 584.1,
        "w": 20,
        "derinlik": -0.4,
        "yon": -1,
        "mx": 58,
-       "my": 1145.6,
+       "my": 1455.9,
        "mw": 38,
        "kunye": [
         "Zamna Festival",
@@ -469,14 +528,50 @@
        "mic": 0
       },
       {
+       "gorsel": "kerim-arslan-im-production-zamna-lazer",
+       "x": -3,
+       "y": 639.1,
+       "w": 84,
+       "derinlik": -0.3,
+       "yon": 1,
+       "mx": -8,
+       "my": 1567.9,
+       "mw": 118,
+       "kunye": [
+        "Zamna Festival",
+        "Life Park Istanbul, 2026"
+       ],
+       "taraf": "sol",
+       "ic": 13.9,
+       "mic": 19.9
+      },
+      {
+       "gorsel": "kerim-arslan-im-production-10",
+       "x": 46,
+       "y": 677.1,
+       "w": 50,
+       "derinlik": 0.7,
+       "yon": -1,
+       "mx": 22,
+       "my": 1650.9,
+       "mw": 76,
+       "kunye": [
+        "David Guetta",
+        "Küçükçiftlik Park, Istanbul"
+       ],
+       "taraf": "sag",
+       "ic": 4.5,
+       "mic": 7.8
+      },
+      {
        "gorsel": "kerim-arslan-im-production-sonar",
        "x": 38,
-       "y": 479.9,
+       "y": 725.4,
        "w": 66,
        "derinlik": -0.4,
        "yon": 1,
        "mx": -4,
-       "my": 1257.6,
+       "my": 1737.6,
        "mw": 112,
        "kunye": [
         "Sónar Istanbul",
@@ -489,16 +584,16 @@
       {
        "gorsel": "kerim-arslan-im-production-sahne-arkasi",
        "x": 12,
-       "y": 494.9,
+       "y": 740.4,
        "w": 28,
        "derinlik": 0.9,
        "yon": -1,
        "mx": 2,
-       "my": 1319.6,
+       "my": 1799.6,
        "mw": 46,
        "kunye": [
-        "Listening",
-        "September 2025"
+        "Candan İşcan",
+        "Noise Media Art, Nelumbo Studios, 2025"
        ],
        "taraf": "sol",
        "ic": 0,
@@ -507,12 +602,12 @@
       {
        "gorsel": "kerim-arslan-im-production-re-acilis",
        "x": 2,
-       "y": 550.9,
+       "y": 796.4,
        "w": 54,
        "derinlik": -0.2,
        "yon": -1,
        "mx": 4,
-       "my": 1422.6,
+       "my": 1902.6,
        "mw": 100,
        "kunye": [
         "RE-",
@@ -525,12 +620,12 @@
       {
        "gorsel": "kerim-arslan-im-production-chefs-table",
        "x": 50,
-       "y": 575.9,
+       "y": 821.4,
        "w": 53,
        "derinlik": 0.4,
        "yon": 1,
        "mx": -4,
-       "my": 1508.6,
+       "my": 1988.6,
        "mw": 96,
        "kunye": [
         "Chef’s Table",
@@ -543,23 +638,23 @@
       {
        "yazi": "We see you, we feel the room, and we document the truth of that moment.",
        "x": 6,
-       "y": 597.9,
+       "y": 843.4,
        "w": 38,
        "boy": 3.6,
        "hiza": "left",
        "mx": 8,
-       "my": 1590.6,
+       "my": 2070.6,
        "mw": 84
       },
       {
        "gorsel": "kerim-arslan-im-production-02",
        "x": 24,
-       "y": 625.3,
+       "y": 870.7,
        "w": 68,
        "derinlik": -0.5,
        "yon": 1,
        "mx": -6,
-       "my": 1648.8,
+       "my": 2128.7,
        "mw": 114,
        "kunye": [
         "Dream Theater",
@@ -572,12 +667,12 @@
       {
        "gorsel": "kerim-arslan-im-production-04",
        "x": -3,
-       "y": 656.3,
+       "y": 901.7,
        "w": 44,
        "derinlik": 0.7,
        "yon": -1,
        "mx": 28,
-       "my": 1738.8,
+       "my": 2218.7,
        "mw": 78,
        "kunye": [
         "Röyksopp",
@@ -590,12 +685,12 @@
       {
        "gorsel": "kerim-arslan-im-production-32",
        "x": -3,
-       "y": 700.6,
+       "y": 946.1,
        "w": 106,
        "derinlik": -0.3,
        "yon": 1,
        "mx": -10,
-       "my": 1828.8,
+       "my": 2308.7,
        "mw": 120,
        "kunye": [
         "Küçükçiftlik Park",
@@ -608,12 +703,12 @@
       {
        "yazi": "You create the experience. We make sure it stays with you.",
        "x": 18,
-       "y": 749.6,
+       "y": 995.1,
        "w": 64,
        "boy": 5.4,
        "hiza": "center",
        "mx": 6,
-       "my": 1896.8,
+       "my": 2376.7,
        "mw": 88
       }
      ]
@@ -2746,7 +2841,7 @@
   "kerim-arslan-im-production-zamna-03": "Raised hands at Zamna Festival, Life Park Istanbul",
   "kerim-arslan-im-production-zamna-04": "Two people talking in the sun at Zamna Festival, Life Park Istanbul",
   "kerim-arslan-im-production-zamna-05": "Crowd at Zamna Festival, Life Park Istanbul",
-  "kerim-arslan-im-production-sahne-arkasi": "A woman listening on headphones among scaffolding and screens",
+  "kerim-arslan-im-production-sahne-arkasi": "A visitor listening to a work by Candan İşcan, represented by Nelumbo Studios at Noise Media Art, Istanbul, 2025",
   "kerim-arslan-im-production-stadyum": "Kanye West concert at Atatürk Olympic Stadium, Istanbul, 2026, fireworks over a globe stage",
   "kerim-arslan-im-production-02": "Dream Theater on stage at Küçükçiftlik Park, Istanbul, 2014",
   "kerim-arslan-im-production-03": "Arch Enemy live in Istanbul, 2014",
@@ -2756,6 +2851,13 @@
   "kerim-arslan-im-production-09": "Green lasers over the crowd at Küçükçiftlik Park, Istanbul",
   "kerim-arslan-im-production-10": "David Guetta at Küçükçiftlik Park, Istanbul, fireworks over the stage",
   "kerim-arslan-im-production-32": "Full concert crowd at dusk, Küçükçiftlik Park, Istanbul",
-  "kerim-arslan-im-production-33": "Party on a boat at sunset, Bosphorus, Istanbul"
+  "kerim-arslan-im-production-33": "Party on a boat at sunset, Bosphorus, Istanbul",
+  "kerim-arslan-im-production-kanye-ay": "A lone figure with open arms on top of a moonlike globe stage. Kanye West concert, Atatürk Olympic Stadium, Istanbul, 2026",
+  "kerim-arslan-im-production-kanye-dunya": "A figure in green light on top of a globe stage. Kanye West concert, Atatürk Olympic Stadium, Istanbul, 2026",
+  "kerim-arslan-im-production-kanye-kirmizi": "Red fireworks over the globe stage. Kanye West concert, Atatürk Olympic Stadium, Istanbul, 2026",
+  "kerim-arslan-im-production-zamna-dj": "Artist with raised arms in a beam of light. Zamna Festival, Life Park Istanbul, 2026",
+  "kerim-arslan-im-production-zamna-lazer": "Red lasers over the crowd in the forest. Zamna Festival, Life Park Istanbul, 2026",
+  "kerim-arslan-im-production-zamna-sahne": "Beams of light from the pyramid stage over thousands of phones. Zamna Festival, Life Park Istanbul, 2026",
+  "kerim-arslan-im-production-zamna-turuncu": "Forest stage in orange and yellow light. Zamna Festival, Life Park Istanbul, 2026"
  }
 }
