@@ -278,27 +278,6 @@
     {
      "tip": "gorsel",
      "gorseller": [
-      "kerim-arslan-im-production-17"
-     ],
-     "baglanti": ""
-    },
-    {
-     "tip": "gorsel",
-     "gorseller": [
-      "kerim-arslan-im-production-18"
-     ],
-     "baglanti": ""
-    },
-    {
-     "tip": "gorsel",
-     "gorseller": [
-      "kerim-arslan-im-production-19"
-     ],
-     "baglanti": ""
-    },
-    {
-     "tip": "gorsel",
-     "gorseller": [
       "kerim-arslan-im-production-20"
      ],
      "baglanti": ""
@@ -313,21 +292,7 @@
     {
      "tip": "gorsel",
      "gorseller": [
-      "kerim-arslan-im-production-22"
-     ],
-     "baglanti": ""
-    },
-    {
-     "tip": "gorsel",
-     "gorseller": [
       "kerim-arslan-im-production-23"
-     ],
-     "baglanti": ""
-    },
-    {
-     "tip": "gorsel",
-     "gorseller": [
-      "kerim-arslan-im-production-24"
      ],
      "baglanti": ""
     },
@@ -341,28 +306,7 @@
     {
      "tip": "gorsel",
      "gorseller": [
-      "kerim-arslan-im-production-26"
-     ],
-     "baglanti": ""
-    },
-    {
-     "tip": "gorsel",
-     "gorseller": [
       "kerim-arslan-im-production-27"
-     ],
-     "baglanti": ""
-    },
-    {
-     "tip": "gorsel",
-     "gorseller": [
-      "kerim-arslan-im-production-28"
-     ],
-     "baglanti": ""
-    },
-    {
-     "tip": "gorsel",
-     "gorseller": [
-      "kerim-arslan-im-production-29"
      ],
      "baglanti": ""
     },
@@ -504,13 +448,6 @@
      "tip": "gorsel",
      "gorseller": [
       "kerim-arslan-degerli-cag-13"
-     ],
-     "baglanti": ""
-    },
-    {
-     "tip": "gorsel",
-     "gorseller": [
-      "kerim-arslan-degerli-cag-14"
      ],
      "baglanti": ""
     },
@@ -1599,9 +1536,9 @@
   "desk": {
    "menu": "studio",
    "baslik": "Montblanc",
-   "alt_satir": "Studio",
+   "alt_satir": "Studio | Private collection",
    "yil": "2026",
-   "arama": "Studio product photographs by Kerim Arslan: Montblanc fountain pens.",
+   "arama": "Fountain pens from a private collection, photographed in the studio by Kerim Arslan: Montblanc.",
    "gorsel_metni": "Montblanc pen, studio photograph",
    "moduller": [
     {
@@ -1700,9 +1637,9 @@
   "patek-philippe": {
    "menu": "studio",
    "baslik": "Patek Philippe",
-   "alt_satir": "Studio",
+   "alt_satir": "Studio | Private collection",
    "yil": "2026",
-   "arama": "Studio watch photography by Kerim Arslan: Patek Philippe Calatrava, Perpetual Calendar Chronograph, Aquanaut.",
+   "arama": "Watches from a private collection, photographed in the studio by Kerim Arslan: Patek Philippe Calatrava, Perpetual Calendar Chronograph, Aquanaut.",
    "gorsel_metni": "Patek Philippe, studio photograph",
    "moduller": [
     {
@@ -1764,9 +1701,9 @@
   "rolex": {
    "menu": "studio",
    "baslik": "Rolex",
-   "alt_satir": "Studio",
+   "alt_satir": "Studio | Private collection",
    "yil": "2026",
-   "arama": "Studio watch photography by Kerim Arslan: Rolex.",
+   "arama": "Watches from a private collection, photographed in the studio by Kerim Arslan: Rolex.",
    "gorsel_metni": "Rolex, studio watch photograph",
    "moduller": [
     {
@@ -1941,9 +1878,9 @@
   "pelikan": {
    "menu": "studio",
    "baslik": "Pelikan",
-   "alt_satir": "Studio",
+   "alt_satir": "Studio | Private collection",
    "yil": "2026",
-   "arama": "Studio product photographs by Kerim Arslan: Pelikan fountain pens.",
+   "arama": "Fountain pens from a private collection, photographed in the studio by Kerim Arslan: Pelikan.",
    "gorsel_metni": "Pelikan pen, studio photograph",
    "moduller": [
     {
@@ -2149,6 +2086,161 @@
      "baglanti": ""
     }
    ]
+  },
+  "index": {
+   "kapaklar": [
+    {
+     "sayfa": "anit-agaclar-tabiatin-sessiz-taniklari",
+     "gorsel": "kerim-arslan-anit-agaclar-kapak",
+     "baslik": "Monumental Trees",
+     "tur": "documentary",
+     "ad": "Documentary",
+     "tanim": "150 ancient trees in 74 cities of Türkiye, photographed for the Ministry of Environment, Urbanisation and Climate Change."
+    },
+    {
+     "sayfa": "alamet-the-omen",
+     "gorsel": "kerim-arslan-alamet-the-omen-kapak",
+     "baslik": "Alamet / The Omen",
+     "tur": "art",
+     "ad": "Solo exhibition",
+     "tanim": "400 days of looking at the same city. Curated by Yasemin Green."
+    },
+    {
+     "sayfa": "samsung-teamgalaxy-withgalaxy-isbirligi",
+     "gorsel": "kerim-arslan-samsung-galaxy-kapak",
+     "baslik": "Samsung",
+     "tur": "brands",
+     "ad": "Collaboration",
+     "tanim": "Nature photographs and films made with the Galaxy S23 Ultra."
+    },
+    {
+     "sayfa": "bjk-seref-turu",
+     "gorsel": "kerim-arslan-bjk-seref-turu-kapak",
+     "baslik": "Beşiktaş JK",
+     "tur": "brands",
+     "ad": "Advertising and film",
+     "tanim": "Tour of Honour: photographs and films for the football club."
+    },
+    {
+     "sayfa": "curator-of-nelumbo-studios-kopyasi",
+     "gorsel": "kerim-arslan-nelumbo-studios-kurator-kapak",
+     "baslik": "Trying to Re-Connect",
+     "tur": "curating",
+     "ad": "Curated exhibition",
+     "tanim": "A group exhibition at Nelumbo Studios about finding the way back to one another."
+    },
+    {
+     "sayfa": "red-bull",
+     "gorsel": "kerim-arslan-red-bull-kapak",
+     "baslik": "Red Bull",
+     "tur": "brands",
+     "ad": "Event documentary",
+     "tanim": "On site at Red Bull events, from the sky to the crowd.",
+     "tam": true
+    },
+    {
+     "sayfa": "puma-advertising",
+     "gorsel": "kerim-arslan-puma-advertising-kapak",
+     "baslik": "Puma",
+     "tur": "brands",
+     "ad": "Advertising",
+     "tanim": "Basketball themed advertising photographs."
+    },
+    {
+     "sayfa": "beyaz-lotus",
+     "gorsel": "kerim-arslan-nelumbo-studios-beyaz-lotus-kapak",
+     "baslik": "White Lotus",
+     "tur": "curating",
+     "ad": "Curated exhibition",
+     "tanim": "The opening exhibition of Nelumbo Studios, on the theme of rebirth."
+    },
+    {
+     "sayfa": "selected-works-from-imphoto",
+     "gorsel": "kerim-arslan-im-production-kapak",
+     "baslik": "IM Production",
+     "tur": "brands",
+     "ad": "Concerts, festivals, launches",
+     "tanim": "The studio he founded in 2013, built on being present."
+    },
+    {
+     "sayfa": "f-a-l-l",
+     "gorsel": "kerim-arslan-f-a-l-l-kapak",
+     "baslik": "F A L L",
+     "tur": "art",
+     "ad": "Series",
+     "tanim": "Mist and mountains on the Black Sea."
+    },
+    {
+     "sayfa": "magaralar-turkiyenin-gizli-hazineleri",
+     "gorsel": "kerim-arslan-magaralar-kapak",
+     "baslik": "Caves",
+     "tur": "documentary",
+     "ad": "Documentary",
+     "tanim": "The same journey, underground: the hidden treasures of Türkiye."
+    },
+    {
+     "sayfa": "adidas-sezon-kampi-2018",
+     "gorsel": "kerim-arslan-adidas-sezon-kampi-kapak",
+     "baslik": "Adidas",
+     "tur": "brands",
+     "ad": "Event and film",
+     "tanim": "Photographs and film from the Season Camp."
+    },
+    {
+     "sayfa": "headshoulders-advertising",
+     "gorsel": "kerim-arslan-headshoulders-advertising-kapak",
+     "baslik": "Head & Shoulders",
+     "tur": "brands",
+     "ad": "Advertising",
+     "tanim": "Advertising photographs.",
+     "gizli": true
+    },
+    {
+     "sayfa": "the-organics-advertising",
+     "gorsel": "kerim-arslan-the-organics-advertising-kapak",
+     "baslik": "The Organics by Red Bull",
+     "tur": "brands",
+     "ad": "Advertising",
+     "tanim": "Photographs and films for the drinks range.",
+     "gizli": true
+    },
+    {
+     "sayfa": "metro-gross-market",
+     "gorsel": "kerim-arslan-metro-gross-market-kapak",
+     "baslik": "Metro Gross Market",
+     "tur": "brands",
+     "ad": "Advertising",
+     "tanim": "Photographs for the Metro Fast service.",
+     "gizli": true
+    },
+    {
+     "sayfa": "freestyle-libre-aboott",
+     "gorsel": "kerim-arslan-freestyle-libre-abbott-kapak",
+     "baslik": "FreeStyle Libre | Abbott",
+     "tur": "brands",
+     "ad": "Commercial",
+     "tanim": "Stop motion commercial and photographs.",
+     "gizli": true
+    },
+    {
+     "sayfa": "up-yukari",
+     "gorsel": "kerim-arslan-up-yukari-kapak",
+     "baslik": "Up",
+     "tur": "art",
+     "ad": "Series",
+     "tanim": "To the ones who are used to looking at white ceilings.",
+     "gizli": true
+    },
+    {
+     "sayfa": "degerli-cag",
+     "gorsel": "kerim-arslan-degerli-cag-kapak",
+     "baslik": "Değerli Çağ / Precious Era",
+     "tur": "art",
+     "ad": "Project and magazine",
+     "tanim": "On the threshold between childhood and adulthood.",
+     "gizli": true
+    }
+   ]
   }
  },
  "gorsel_metinleri": {
@@ -2182,6 +2274,7 @@
   "kerim-arslan-anit-agaclar-kapak": "Monumental trees among ancient ruins, aerial view",
   "kerim-arslan-magaralar-01": "Damlataş Cave, Alanya, Antalya",
   "kerim-arslan-magaralar-02": "Gilindere Cave, Aydıncık, Mersin",
-  "kerim-arslan-magaralar-kapak": "Giant stalagmites in a cave with the silhouette of a person"
+  "kerim-arslan-magaralar-kapak": "Giant stalagmites in a cave with the silhouette of a person",
+  "kerim-arslan-degerli-cag-06": "Page from the magazine Değerli Çağ, 2013: “Benim Değerli Kurtarıcım” (My Precious Saviour). Photograph: Kerim Arslan"
  }
 }

@@ -12,6 +12,37 @@
   addEventListener('scroll', kaydi, { passive: true }); kaydi();
   yukari.addEventListener('click', () => scrollTo({ top: 0 }));
 
+  document.querySelector('.isik-dugme').addEventListener('click', () => {
+    const gece = kok.dataset.isik !== 'gece';
+    if (gece) kok.dataset.isik = 'gece'; else delete kok.dataset.isik;
+    try { localStorage.isik = gece ? 'gece' : 'gunduz'; } catch {}
+  });
+
+  // Ana sayfa: gelenin saatine göre selam, ilgisine göre işler.
+  const isler = [...document.querySelectorAll('.is')];
+  if (isler.length) {
+    const s = new Date().getHours();
+    document.querySelector('[data-selam]').textContent = s < 5 || s >= 22 ? 'Good night, and welcome.' : s < 12 ? 'Good morning.' : s < 18 ? 'Good afternoon.' : 'Good evening.';
+    const dugmeler = [...document.querySelectorAll('[data-sec]')], ilkTam = isler.map(i => i.classList.contains('tam'));
+    const sec = tur => {
+      const hepsi = tur === 'all', acik = isler.filter(i => hepsi ? !('gizli' in i.dataset) : i.dataset.tur === tur);
+      isler.forEach((i, n) => {
+        i.hidden = !acik.includes(i);
+        i.classList.toggle('tam', hepsi ? ilkTam[n] : acik.length % 2 === 1 && i === acik[0]);
+      });
+      dugmeler.forEach(d => d.setAttribute('aria-pressed', d.dataset.sec === tur));
+      document.querySelectorAll('[data-not]').forEach(p => { p.hidden = p.dataset.not !== tur; });
+    };
+    const gecerli = () => { const h = location.hash.slice(1); return dugmeler.some(d => d.dataset.sec === h) ? h : 'all'; };
+    dugmeler.forEach(d => d.addEventListener('click', () => {
+      const t = d.dataset.sec;
+      history.replaceState(null, '', t === 'all' ? location.pathname : '#' + t);
+      if (document.startViewTransition && !matchMedia('(prefers-reduced-motion:reduce)').matches) document.startViewTransition(() => sec(t)); else sec(t);
+    }));
+    addEventListener('hashchange', () => sec(gecerli()));
+    if (gecerli() !== 'all') sec(gecerli());
+  }
+
   const kareler = [...document.querySelectorAll('.buyut')];
   if (kareler.length && window.HTMLDialogElement) {
     const kutu = document.createElement('dialog');

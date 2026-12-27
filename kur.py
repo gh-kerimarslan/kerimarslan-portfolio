@@ -23,15 +23,15 @@ HAKKIMDA = (KOK / "icerik/hakkimda.html").read_text()
 TURKCE = (KOK / "icerik/tr.html").read_text()
 SAYFA, METIN = VERI["sayfalar"], VERI["gorsel_metinleri"]
 
-KIMLIK = "Kerim Arslan, İstanbul’da yaşayan bir fotoğraf sanatçısı ve belgesel fotoğrafçıdır. Türkiye’nin 74 şehrinde, 150’si anıt ağaç olmak üzere 200 noktayı fotoğrafladı."
-IDENTITY = "Kerim Arslan is a photographic artist and documentary photographer based in Istanbul. He has photographed 200 sites in 74 cities across Türkiye, including 150 monumental trees."
+KIMLIK = "Kerim Arslan, İstanbul’da yaşayan fotoğraf sanatçısı ve küratör. IM Production’ın kurucusu (2013), Nelumbo Studios’un kurucu ortağı (2020), Resim ve Heykel Müzeleri Derneği’nin saymanı."
+IDENTITY = "Kerim Arslan is a photographic artist and curator based in Istanbul. He is the founder of IM Production (2013), co-founder of Nelumbo Studios (2020) and treasurer of the Painting and Sculpture Museums Association (RHMD)."
 MENU = [("studio", "Studio"), ("field", "Field"), ("art", "Art"), ("about", "About")]
 GALERI = {
-    "index": ("Kerim Arslan | Photographic artist, documentary photographer, Istanbul", "Kerim Arslan is a photographic artist and documentary photographer based in Istanbul. 150 monumental trees in 74 cities, caves, exhibitions and work for brands."),
+    "index": ("Kerim Arslan | Photographic artist and curator, Istanbul", "Kerim Arslan is a photographic artist and curator based in Istanbul, founder of IM Production and co-founder of Nelumbo Studios. Exhibitions, documentary and work for brands."),
     "field": ("Field: documentary and commissioned work | Kerim Arslan", "Documentary, advertising and event photography by Kerim Arslan: Monumental Trees, Caves, Samsung, Red Bull, Adidas, Puma."),
     "studio": ("Studio photography | Kerim Arslan", "Studio work by Kerim Arslan: watches, pens, clothing and artworks."),
     "art": ("Art: exhibitions and series | Kerim Arslan", "Art by Kerim Arslan: Alamet / The Omen, Up, F A L L and Değerli Çağ."),
-    "about": ("About Kerim Arslan, photographic artist", "Biography, solo and group exhibitions and publications of Kerim Arslan, photographic artist and documentary photographer based in Istanbul."),
+    "about": ("About Kerim Arslan, photographic artist and curator", "Kerim Arslan: photographic artist and curator, co-founder of Nelumbo Studios, founder of IM Production, board member of RHMD. Biography, statement, curated and solo exhibitions."),
 }
 # Tek başına okununca anlaşılmayan başlıkların arama motorundaki hali.
 ARAMA_BASLIGI = {
@@ -47,14 +47,26 @@ KISI = {
     "image": SITE + "/gorsel/kerim-arslan-portre-1600.webp", "birthDate": "1991",
     "birthPlace": {"@type": "City", "name": "İstanbul"},
     "homeLocation": {"@type": "City", "name": "İstanbul"},
-    "jobTitle": ["Photographic artist", "Documentary photographer", "Curator"],
+    "jobTitle": ["Photographic artist", "Curator", "Documentary photographer"],
     "description": IDENTITY,
-    "knowsAbout": ["Fine art photography", "Documentary photography", "Monumental trees of Türkiye", "Caves of Türkiye", "Nature photography"],
+    "knowsAbout": ["Fine art photography", "Curating", "Contemporary art", "Documentary photography", "Event documentary", "Advertising photography", "Monumental trees of Türkiye", "Caves of Türkiye", "Nature photography"],
     "worksFor": [{"@type": "Organization", "name": "Nelumbo Studios", "url": "https://nelumbostudios.com", "foundingDate": "2020"},
-                 {"@type": "Organization", "name": "IM Production", "foundingDate": "2013"}],
+                 {"@type": "Organization", "name": "IM Production", "url": SITE + "/selected-works-from-imphoto", "foundingDate": "2013"}],
+    "memberOf": {"@type": "OrganizationRole", "roleName": "Treasurer and board member",
+                 "memberOf": {"@type": "Organization", "name": "Resim ve Heykel Müzeleri Derneği", "alternateName": ["RHMD", "Painting and Sculpture Museums Association"], "url": "https://www.rhmd.org", "foundingDate": "1980"}},
     "sameAs": [s["adres"] for s in SOSYAL] + ["https://nelumbostudios.com/collections/kerim-arslan"],
 }
 BEN = {"@id": KISI["@id"]}
+MEKAN = {"@type": "Place", "name": "Nelumbo Studios", "address": "Caferağa, Şevki Bey Sk. 1B, Kadıköy, İstanbul"}
+KURATORLUK = [{"@type": "ExhibitionEvent", "name": ad, "startDate": bas, **({"endDate": son} if son else {}), "location": MEKAN,
+               "contributor": {"@type": "Role", "roleName": "Curator", "contributor": BEN}}
+              for ad, bas, son in (("The Exit", "2025-05-04", "2025-06-05"), ("Trying to Re-Connect", "2024", ""), ("White Lotus", "2021", ""))]
+# Ana sayfadaki "What brings you here?" seçenekleri; adres sonuna #brands gibi yazılınca doğrudan açılır.
+SECIM = [("all", "Everything", "", "", ""),
+         ("brands", "Work for brands", "Campaigns, launches and nights that happen only once.", "contact", "Tell Kerim about yours"),
+         ("documentary", "Documentary", "Long roads, patient light. If there is a place that should be seen, let us talk.", "contact", "Write to Kerim"),
+         ("art", "Art", "Exhibitions and series. Signed prints are available from Nelumbo Studios.", "https://nelumbostudios.com/collections/kerim-arslan", "See the works"),
+         ("curating", "Curating", "Exhibitions made with artists, one question at a time.", "about", "Read more")]
 WEB = {"@type": "WebSite", "@id": SITE + "/#site", "url": SITE + "/", "name": "Kerim Arslan", "inLanguage": ["en", "tr"], "publisher": BEN}
 e = html.escape
 # Dosya değişince adresi de değişir, ziyaretçi eski halini görmez.
@@ -127,6 +139,26 @@ def kapak(k, ilk=False, yarim=False, tam=False):
     return f'<a class="kapak{" tam" if tam else ""}" href="{s}">{img(k["gorsel"], s, boy, ilk)}<span>{e(buyuk(k["baslik"]))}{yil}</span></a>'
 
 
+def is_karti(k, i):
+    s = k["sayfa"]
+    tam = i == 0 or k.get("tam")
+    boy = "(max-width: 932px) 90vw, (max-width: 2170px) 92vw, 2000px" if tam else "(max-width: 932px) 90vw, (max-width: 2170px) 45vw, 980px"
+    return (f'<a class="is{" tam" if tam else ""}" href="{s}" data-tur="{k["tur"]}"{" data-gizli hidden" if k.get("gizli") else ""}>'
+            f'<figure>{img(k["gorsel"], s, boy, i == 0)}</figure><h2>{e(k["baslik"])}</h2><p class="tur">{e(k["ad"])}, {SAYFA[s]["yil"]}</p><p>{e(k["tanim"])}</p></a>')
+
+
+def ana_sayfa(kapaklar):
+    dugme = "".join(f'<button type="button" data-sec="{k}" aria-pressed="{"true" if k == "all" else "false"}">{ad}</button>' for k, ad, *_ in SECIM)
+    notlar = "".join(f'<p data-not="{k}" hidden>{e(n)} <a href="{h}">{e(b)}</a></p>' for k, _, n, h, b in SECIM if n)
+    return (f'<h1 class="gec">Kerim Arslan, photographic artist and curator</h1>'
+            f'<section class="karsilama"><p><span data-selam>Welcome.</span> What brings you here?</p><div role="group" aria-label="Choose what to see">{dugme}</div>'
+            f'<div class="not" aria-live="polite">{notlar}</div></section>'
+            f'<div class="isler">{"".join(is_karti(k, i) for i, k in enumerate(kapaklar))}</div>'
+            '<section class="kunye"><p>Kerim Arslan is a photographic artist and curator based in Istanbul. He founded <a href="selected-works-from-imphoto">IM Production</a>, '
+            'co-founded <a href="beyaz-lotus">Nelumbo Studios</a>, and serves on the board of the <a href="https://www.rhmd.org">Painting and Sculpture Museums Association</a>.</p>'
+            '<p class="yollar"><a href="about">About</a><a href="field">All field work</a><a href="contact">Contact</a></p></section>')
+
+
 def yaz(slug, baslik, arama, govde, menu="", resim="kerim-arslan-anit-agaclar-kapak", veri=(), kanonik=None, robots="index, follow, max-image-preview:large", taban="", dil="en", esler=""):
     adres = SITE + "/" + (kanonik if kanonik is not None else slug)
     nav = "".join(f'<a href="{m}"{" aria-current=page" if m == menu else ""}>{a}</a>' for m, a in MENU)
@@ -154,6 +186,7 @@ def yaz(slug, baslik, arama, govde, menu="", resim="kerim-arslan-anit-agaclar-ka
 <link rel="icon" href="icon-512.png" sizes="512x512">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preload" href="font/jost-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script>(d=>{{let i;try{{i=localStorage.isik}}catch{{}}const s=new Date().getHours();if(i?i=="gece":s>=20||s<6)d.dataset.isik="gece"}})(document.documentElement)</script>
 <link rel="stylesheet" href="site.css?v={SURUM["site.css"]}">
 <script type="application/ld+json">{ld}</script>
 </head>
@@ -161,14 +194,14 @@ def yaz(slug, baslik, arama, govde, menu="", resim="kerim-arslan-anit-agaclar-ka
 <a class="gec" href="#icerik">Skip to content</a>
 <header class="ust">
 <a class="logo" lang="en" href="./" aria-label="Kerim Arslan. Creating, curating, capturing.">Creating, curating, capturing.</a>
-<div class="panel"><nav lang="en" aria-label="Menu">{nav}</nav><div class="sosyal">{sos}</div></div>
+<div class="panel"><nav lang="en" aria-label="Menu">{nav}</nav><div class="sosyal">{sos}<button class="isik-dugme" type="button" aria-label="Day or night view" title="Day / night"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 3.8a8.2 8.2 0 0 1 0 16.4z"/></svg></button></div></div>
 <button class="menu-ac" type="button" aria-label="Menu" aria-expanded="false"><i></i><i></i><i></i></button>
 </header>
 <main id="icerik">
 {govde}
 </main>
 <footer lang="en">Copyright © Kerim Arslan – All Rights Reserved.<br>{"<a href=about>English</a>" if dil == "tr" else "<a href=tr lang=tr hreflang=tr>Türkçe</a>"}</footer>
-<button class="yukari" type="button" aria-label="Back to top"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="#282828" stroke-width="1.5" aria-hidden="true"><path d="M3 14l8-8 8 8"/></svg></button>
+<button class="yukari" type="button" aria-label="Back to top"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 14l8-8 8 8"/></svg></button>
 <script src="site.js?v={SURUM["site.js"]}" defer></script>
 </body>
 </html>
@@ -186,31 +219,30 @@ ESLER = f'\n<link rel="alternate" hreflang="en" href="{SITE}/about">\n<link rel=
 
 
 def turkce():
-    yaz("tr", "Kerim Arslan | Fotoğraf sanatçısı, belgesel fotoğrafçı", "Kerim Arslan, İstanbul’da yaşayan fotoğraf sanatçısı ve belgesel fotoğrafçı. Biyografi, sergiler, 74 şehirde 150 anıt ağaç, mağaralar ve Alamet.",
+    yaz("tr", "Kerim Arslan | Fotoğraf sanatçısı, küratör", "Kerim Arslan, İstanbul’da yaşayan fotoğraf sanatçısı ve küratör. IM Production ve Nelumbo Studios’un kurucularından. Biyografi, sanatçı beyanı, sergiler, Alamet.",
         TURKCE, "about", veri=[{"@type": "ProfilePage", "url": SITE + "/tr", "inLanguage": "tr", "description": KIMLIK, "mainEntity": BEN}], dil="tr", esler=ESLER)
     return "tr", []
 
 
 def galeriler():
     for g, (baslik, arama) in GALERI.items():
-        kapaklar = SAYFA["field" if g == "index" else g]["kapaklar"]
+        kapaklar = SAYFA[g]["kapaklar"]
         # Akış: tam genişlik, ikili, tam genişlik, sonra ikililer. Hakkımda sayfasında hepsi ikili.
         tam = set() if g == "about" else {0} if len(kapaklar) % 2 else {0, 3}
         liste = '<div class="kapaklar">' + "".join(kapak(k, i == 0 and g != "about", tam=i in tam) for i, k in enumerate(kapaklar)) + "</div>"
-        # Ana sayfa ile Field aynı galeri; arama motoruna ana sayfa gösterilir.
-        kanonik = "" if g in ("index", "field") else g
+        kanonik = "" if g == "index" else g
         if g == "about":
             govde = HAKKIMDA + liste
             veri = {"@type": "ProfilePage", "url": SITE + "/about", "mainEntity": BEN}
+        elif g == "index":
+            govde = ana_sayfa(kapaklar)
+            veri = {"@type": "CollectionPage", "url": SITE + "/", "name": baslik, "about": BEN}
         else:
-            govde = f'<h1 class="gec">Kerim Arslan{"" if g == "index" else ", " + g.title()}</h1>{liste}'
+            govde = f'<h1 class="gec">Kerim Arslan, {g.title()}</h1>{liste}'
             veri = {"@type": "CollectionPage", "url": f"{SITE}/{kanonik}", "name": baslik, "about": BEN}
-            if g == "index":
-                govde += f'<div class="kunye"><p>{IDENTITY}</p></div>'
         resim = kapaklar[0]["gorsel"] if g in ("studio", "art") else "kerim-arslan-anit-agaclar-kapak"
-        yaz(g, baslik, arama, govde, "field" if g == "index" else g, resim, [veri], kanonik, esler=ESLER if g == "about" else "")
-        if g != "field":
-            yield kanonik, []
+        yaz(g, baslik, arama, govde, "" if g == "index" else g, resim, [veri, *(KURATORLUK if g == "about" else [])], kanonik, esler=ESLER if g == "about" else "")
+        yield kanonik, []
 
 
 def projeler():
@@ -265,6 +297,7 @@ def llms():
     t = re.sub(r'<a href="([^"]+)">(.*?)</a>', r"[\2](\1)", t)
     t = re.sub(r"<h1>.*?</h1>", "## Biography\n", t)
     t = re.sub(r"<h2>(.*?)</h2>", r"\n## \1\n", t)
+    t = re.sub(r"<h3>(.*?)</h3>", r"\n### \1\n", t).replace("</footer>", "\n")
     t = re.sub(r"<dt>(.*?)</dt><dd>(.*?)</dd>", r"- \1: \2", t).replace("</p>", "\n")
     t = re.sub(r"\n{3,}", "\n\n", html.unescape(re.sub(r"<[^>]+>", "", t))).strip()
     isler = "\n".join(f"- [{ARAMA_BASLIGI.get(s, p['baslik'])}]({SITE}/{s}): {p['arama']}" for s, p in SAYFA.items() if "moduller" in p)

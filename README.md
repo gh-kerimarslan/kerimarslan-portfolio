@@ -3,10 +3,11 @@
 Kerim Arslan'ın kişisel sitesi. Sunucu, veritabanı veya dış font gerektirmez.
 
 - `icerik/site.json`: sayfalar, başlıklar, metinler, görsel sırası ve görsel açıklamaları
-- `icerik/hakkimda.html`: biyografi, sergiler, yayınlar
+- `icerik/hakkimda.html`: biyografi, sanatçı beyanı, küratörlük, sergiler. Türkçesi `icerik/tr.html`
+- Ana sayfa: `icerik/site.json` içindeki `index`. `#brands`, `#documentary`, `#art`, `#curating` adresleri o seçimi doğrudan açar
 - `docs/`: yayınlanan site. HTML dosyaları elle değiştirilmez, `kur.py` üretir. `site.css` ve `site.js` elle düzenlenir.
 
-Değişiklikten sonra: `python3 kur.py`
+Değişiklikten sonra: `SITE_EPOSTA=<iletişim adresi> python3 kur.py` (adres verilmezse iletişim formu çıkmaz)
 
 Yayın: GitHub, Settings, Pages, Branch `yeni-site`, klasör `/docs`. Alan adı bağlanırken aynı sayfada Custom domain alanına `kerimarslan.com.tr` yazılır.
 
