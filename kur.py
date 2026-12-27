@@ -70,13 +70,13 @@ SECIM = [("all", "Everything", "", "", ""),
          ("curating", "Curating", "Exhibitions made with artists, one question at a time.", "art#curating", "See them all")]
 # Selam ziyaretçinin saatine göre değişir; harfler oturumda bir kez silikten belirir. Sayfanın içinde durur ki yazı önce görünüp sonra kaybolmasın.
 SELAM = """<script>(k=>{const s=new Date().getHours(),[a,b]=k.querySelectorAll("p");
-a.textContent=(s<5||s>=22?"It\u2019s late.":s<12?"Good morning.":s<18?"Good afternoon.":"Good evening.")+" Glad you came.";
+a.textContent=(s<5||s>=22?"It\u2019s late.":s<12?"Good morning.":s<18?"Good afternoon.":"Good evening.")+" I\u2019m\u00a0glad\u00a0you\u00a0came.";
 let ilk=true;try{ilk=!sessionStorage.selam;sessionStorage.selam=1}catch{}
 if(!ilk||matchMedia("(prefers-reduced-motion:reduce)").matches)return;
-let ms=250;for(const p of[a,b]){const y=p.textContent,o=document.createElement("span"),g=document.createElement("span");
+let ms=120;for(const p of[a,b]){const y=p.textContent,o=document.createElement("span"),g=document.createElement("span");
 o.className="gec";o.textContent=y;g.setAttribute("aria-hidden","true");
-for(const h of y){const i=document.createElement("i");i.textContent=h;i.style.animationDelay=ms+"ms";g.append(i);ms+=h==="."?200:h===" "?40:28}
-p.replaceChildren(o,g);ms+=150}
+for(const h of y){const i=document.createElement("i");i.textContent=h;i.style.animationDelay=ms+"ms";g.append(i);ms+=h==="."?110:h===" "?24:18}
+p.replaceChildren(o,g);ms+=60}
 k.classList.add("yaziliyor")})(document.currentScript.parentNode)</script>"""
 WEB = {"@type": "WebSite", "@id": SITE + "/#site", "url": SITE + "/", "name": "Kerim Arslan", "inLanguage": ["en", "tr"], "publisher": BEN}
 e = html.escape
@@ -166,7 +166,7 @@ def ana_sayfa(kapaklar):
     dugme = "".join(f'<button type="button" data-sec="{k}" aria-pressed="{"true" if k == "all" else "false"}">{ad}</button>' for k, ad, *_ in SECIM)
     notlar = "".join(f'<p data-not="{k}" hidden>{e(n)} <a href="{h}">{e(b)}</a></p>' for k, _, n, h, b in SECIM if n)
     return (f'<h1 class="gec">Kerim Arslan, photographic artist and curator</h1>'
-            f'<section class="karsilama"><p class="selam">Glad you came.</p><p class="soru">Where would you like to begin?</p><div role="group" aria-label="Choose what to see">{dugme}</div>'
+            f'<section class="karsilama"><p class="selam">I’m glad you came.</p><p class="soru">Where would you like to begin?</p><div role="group" aria-label="Choose what to see">{dugme}</div>'
             f'<div class="not" aria-live="polite">{notlar}</div>{SELAM}</section>'
             f'<div class="isler">{"".join(is_karti(k, i) for i, k in enumerate(kapaklar))}</div>'
             '<section class="kunye"><p>Kerim Arslan is a photographic artist and curator based in Istanbul. He founded <a href="selected-works-from-imphoto">IM Production</a>, '
