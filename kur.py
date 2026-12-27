@@ -293,6 +293,16 @@ def galeriler():
         yield kanonik, []
 
 
+def sahne(giris):
+    """Açılış fotoğrafı iki katman: arkada tam kare, önde göğü kesilmiş üst bölüm. Büyük söz ikisinin arasında durur."""
+    def kat(ad, sinif, alt, oncelik=""):
+        y = "gorsel/" + ad
+        return f'<img class="{sinif}" src="{y}-1920.webp" srcset="{y}-1000.webp 1000w, {y}-1920.webp 1920w" sizes="(max-width:932px) 222vw, 100vw" alt="{e(alt)}"{oncelik}>'
+    ad = giris["gorsel"]
+    return (f'<section class="sahne">{kat(ad, "arka", giris["gorsel_metni"], ' fetchpriority="high"')}'
+            f'<p>{e(giris["buyuk"])}</p>{kat(ad + "-on", "on", "")}</section>\n')
+
+
 def projeler():
     for s, p in SAYFA.items():
         if "moduller" not in p:
@@ -302,7 +312,7 @@ def projeler():
         diger = "".join(kapak(k, yarim=True) for k in bolum if k["sayfa"] not in (s, "contact"))
         baslik = ARAMA_BASLIGI.get(s, p["baslik"])
         giris = p.get("giris")
-        ust = (f'<header class="acilis"><h1>{e(giris["ad"])}<small>{e(giris["ust"])}</small></h1><p class="dev">{e(giris["buyuk"])}</p><p class="lead">{e(giris["lead"])}</p>'
+        ust = (sahne(giris) + f'<header class="acilis"><h1>{e(giris["ad"])}<small>{e(giris["ust"])}</small></h1><p class="lead">{e(giris["lead"])}</p>'
                f'<div>{"".join(f"<p>{e(x)}</p>" for x in giris["sutunlar"])}</div></header>' if giris
                else f'<header class="baslik"><h1>{e(p["baslik"])}</h1><p>{e(p["alt_satir"] or "")}</p></header>')
         govde = (ust + "\n"

@@ -63,6 +63,12 @@
     if (gecerli() !== 'all') sec(gecerli());
   }
 
+  // Açılış sahnesi: aşağı kaydırdıkça söz stadyumun arkasına batar.
+  const soz = document.querySelector('.sahne p');
+  if (soz && !matchMedia('(prefers-reduced-motion:reduce)').matches) addEventListener('scroll', () => {
+    if (scrollY < innerHeight * 1.5) soz.style.setProperty('--in', (scrollY * .3).toFixed(1));
+  }, { passive: true });
+
   // Süzülen sahne (IM Production): kaydırdıkça her kare kendi derinliğinde ileri ya da geri gider, yan döner; fare bakış açısını hafifçe değiştirir.
   const uzay = document.querySelector('.uzay');
   if (uzay && !matchMedia('(prefers-reduced-motion:reduce)').matches) {
