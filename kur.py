@@ -173,7 +173,7 @@ def ana_sayfa(kapaklar):
             f'<div class="isler">{"".join(is_karti(k, i) for i, k in enumerate(kapaklar))}</div>'
             '<section class="kunye"><p>Kerim Arslan is a photographic artist and curator based in Istanbul. He founded <a href="selected-works-from-imphoto">IM Production</a>, '
             'co-founded <a href="beyaz-lotus">Nelumbo Studios</a>, and serves on the board of the <a href="https://www.rhmd.org">Painting and Sculpture Museums Association</a>.</p>'
-            '<p class="yollar"><a href="studio">All studio work</a><a href="field">All field work</a><a href="about">About</a><a href="contact">Contact</a></p></section>')
+            '<p class="yollar"><a href="studio">All studio work</a><a href="field">All field work</a><a href="about">About</a><a href="about#contact">Contact</a></p></section>')
 
 
 def pratik(kapaklar):
@@ -265,7 +265,7 @@ def galeriler():
         liste = '<div class="kapaklar">' + "".join(kapak(k, i == 0 and g != "about", tam=i in tam) for i, k in enumerate(kapaklar)) + "</div>"
         kanonik = "" if g == "index" else g
         if g == "about":
-            govde = HAKKIMDA + liste
+            govde = HAKKIMDA + ulas() + liste
             veri = {"@type": "ProfilePage", "url": SITE + "/about", "mainEntity": BEN}
         elif g == "index":
             govde = ana_sayfa(kapaklar)
@@ -312,6 +312,15 @@ def projeler():
             })
         yaz(s, f"{baslik} | Kerim Arslan", p["arama"], govde, p["menu"], kendi, veri)
         yield s, gs
+
+
+def ulas():
+    """Hakkımda sayfasındaki kısa iletişim bölümü."""
+    yol = {s["ad"]: s["adres"] for s in SOSYAL}
+    posta = f'<p class="posta"><a href="mailto:{EPOSTA}">{EPOSTA}</a></p>' if EPOSTA else ""
+    return ('<section class="ifade" id="contact"><h2>Contact</h2>'
+            f'<p>For exhibitions, documentary work, brand collaborations and press.</p>{posta}'
+            f'<p><a href="contact">Write a message</a> · <a href="{yol["Instagram"]}">Instagram</a> · <a href="{yol["LinkedIn"]}">LinkedIn</a></p></section>')
 
 
 def iletisim():
