@@ -121,6 +121,7 @@ h1,h2{font-weight:300;color:var(--baslik);margin:0}
 .sahne .arka{-webkit-mask:linear-gradient(transparent,#000 13%);mask:linear-gradient(transparent,#000 13%)}
 .sahne .on{height:calc(var(--h)*4/9);bottom:calc(var(--h)*5/9)}
 .sahne p{position:absolute;left:0;right:0;bottom:calc(var(--h)*.785);margin:0;text-align:center;font-size:13.6vw;line-height:1;letter-spacing:-.015em;font-weight:250;color:#f7f5ee;white-space:nowrap;translate:0 calc(var(--in,0)*1px);animation:dogus 1.9s .75s cubic-bezier(.16,.8,.3,1) both}
+.sahne small{position:absolute;right:4%;bottom:26px;text-align:right;font-size:clamp(16px,1.35vw,23px);line-height:1.25;color:#f2f2ee;text-shadow:0 0 12px #000,0 0 4px #000}.sahne small span{display:block;font-size:.8em;color:#c9cac4}
 @keyframes perde{from{clip-path:inset(0 50%)}to{clip-path:inset(0)}}
 @keyframes dogus{from{transform:translateY(14vw);opacity:0}30%{opacity:1}to{transform:none;opacity:1}}
 @media (prefers-reduced-motion:reduce){.sahne,.sahne p{animation:none}}

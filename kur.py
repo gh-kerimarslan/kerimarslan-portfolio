@@ -301,7 +301,7 @@ def sahne(giris):
         return f'<img class="{sinif}" src="{y}-1920.webp" srcset="{y}-1000.webp 1000w, {y}-1920.webp 1920w" sizes="(max-width:932px) 222vw, 100vw" alt="{e(alt)}"{oncelik}>'
     ad = giris["gorsel"]
     return (f'<section class="sahne">{kat(ad, "arka", giris["gorsel_metni"], ' fetchpriority="high"')}'
-            f'<p>{e(giris["buyuk"])}</p>{kat(ad + "-on", "on", "")}</section>\n')
+            f'<p>{e(giris["buyuk"])}</p>{kat(ad + "-on", "on", "")}<small>{e(giris["gorsel_kunye"][0])}<span>{e(giris["gorsel_kunye"][1])}</span></small></section>\n')
 
 
 def projeler():
