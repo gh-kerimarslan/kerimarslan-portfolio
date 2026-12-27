@@ -70,7 +70,7 @@ SECIM = [("all", "Everything", "", "", ""),
          ("curating", "Curating", "Exhibitions made with artists, one question at a time.", "art#curating", "See them all")]
 # Selam ziyaretçinin saatine göre değişir; harfler oturumda bir kez silikten belirir. Sıra: Welcome, selam ve soru, sonra sayfa parça parça kurulur (site.css, .giris); kaydıran ya da tıklayan beklemez. Sayfanın içinde durur ki yazı önce görünüp sonra kaybolmasın.
 SELAM = """<script>(k=>{const s=new Date().getHours(),[a,b]=k.querySelectorAll("p");
-a.textContent=(s<5||s>=22?"It\u2019s late.":s<12?"Good morning.":s<18?"Good afternoon.":"Good evening.")+" I\u2019m\u00a0glad\u00a0you\u00a0came.";
+a.textContent=(s<5||s>=22?"It\u2019s late.":s<12?"Good morning.":s<18?"Good afternoon.":"Good evening.")+" I\u2019m\u00a0Kerim\u00a0Arslan, and\u00a0I\u2019m\u00a0glad\u00a0you\u00a0came.";
 let ilk=true;try{ilk=!sessionStorage.selam;sessionStorage.selam=1}catch{}
 if(!ilk||matchMedia("(prefers-reduced-motion:reduce)").matches)return;
 const yaz=(y,ms,ara)=>{const g=document.createElement("span");g.setAttribute("aria-hidden","true");
@@ -168,7 +168,7 @@ def ana_sayfa(kapaklar):
     dugme = "".join(f'<button type="button" data-sec="{k}" aria-pressed="{"true" if k == "all" else "false"}">{ad}</button>' for k, ad, *_ in SECIM)
     notlar = "".join(f'<p data-not="{k}" hidden>{e(n)} <a href="{h}">{e(b)}</a></p>' for k, _, n, h, b in SECIM if n)
     return (f'<h1 class="gec">Kerim Arslan, photographer, artist and curator</h1>'
-            f'<section class="karsilama"><p class="selam">I’m glad you came.</p><p class="soru">Where would you like to begin?</p><div role="group" aria-label="Choose what to see">{dugme}</div>'
+            f'<section class="karsilama"><p class="selam">I’m Kerim Arslan, and I’m glad you came.</p><p class="soru">Where would you like to begin?</p><div role="group" aria-label="Choose what to see">{dugme}</div>'
             f'<div class="not" aria-live="polite">{notlar}</div>{SELAM}</section>'
             f'<div class="isler">{"".join(is_karti(k, i) for i, k in enumerate(kapaklar))}</div>'
             '<section class="kunye"><p>Kerim Arslan is a photographer, artist and curator based in Istanbul. He founded <a href="selected-works-from-imphoto">IM Production</a>, '
@@ -226,7 +226,7 @@ def yaz(slug, baslik, arama, govde, menu="", resim="kerim-arslan-anit-agaclar-ka
 <body>
 <a class="gec" href="#icerik">Skip to content</a>
 <header class="ust">
-<a class="logo" lang="en" href="./" aria-label="Kerim Arslan, photographer, artist and curator. Capturing, creating, curating."><span>Capturing, creating, curating.</span><small>Kerim Arslan</small></a>
+<a class="logo" lang="en" href="./" aria-label="Kerim Arslan, photographer, artist and curator. Capturing, creating, curating."><span>Capturing, creating, curating.</span><span class="isim" aria-hidden="true">Kerim Arslan</span></a>
 <div class="panel"><nav lang="en" aria-label="Menu">{nav}</nav><div class="sosyal">{sos}<button class="isik-dugme" type="button" aria-label="Day or night view" title="Day / night"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 3.8a8.2 8.2 0 0 1 0 16.4z"/></svg></button></div></div>
 <button class="menu-ac" type="button" aria-label="Menu" aria-expanded="false"><i></i><i></i><i></i></button>
 </header>
