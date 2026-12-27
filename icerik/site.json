@@ -899,6 +899,41 @@
      "sayfa": "degerli-cag",
      "gorsel": "kerim-arslan-degerli-cag-kapak",
      "baslik": "Değerli Çağ / Precious Era"
+    },
+    {
+     "sayfa": "the-exit",
+     "gorsel": "the-exit-kapak",
+     "baslik": "The Exit"
+    },
+    {
+     "sayfa": "curator-of-nelumbo-studios-kopyasi",
+     "gorsel": "kerim-arslan-nelumbo-studios-kurator-kapak",
+     "baslik": "Trying to Re-Connect"
+    },
+    {
+     "sayfa": "beyaz-lotus",
+     "gorsel": "kerim-arslan-nelumbo-studios-beyaz-lotus-kapak",
+     "baslik": "White Lotus"
+    }
+   ],
+   "yazilar": [
+    {
+     "baslik": "Why should we collect art?",
+     "tur": "Essay, 2025, in Turkish",
+     "adres": "https://nelumbostudios.com/blogs/artnews/neden-sanat-koleksiyonu-yapmaliyim",
+     "tanim": "Collecting is not piling things up, it is taking part: a choice about whose way of seeing you want to live with."
+    },
+    {
+     "baslik": "Nelumbo Studios and The Green Lotus",
+     "tur": "Conversation with Dilara Altınkepçe Arslan, Plume Mag, 2026, in Turkish",
+     "adres": "https://www.plumemag.com/nelumbo-studios-the-green-lotus-sergisiyle-bahari-karsiliyor/",
+     "tanim": "On independence as a stance, and on handing a gallery to four emerging artists each year."
+    },
+    {
+     "baslik": "On Araf and the studio as a space for discourse",
+     "tur": "Conversation with Dilara Altınkepçe Arslan, Milliyet Sanat, 2025, in Turkish",
+     "adres": "https://nelumbostudios.com/blogs/artnews/milliyet-sanat-cagri-dizdarin-araf-sergisi",
+     "tanim": "On looking at familiar events from other directions."
     }
    ]
   },
@@ -1391,9 +1426,9 @@
    ]
   },
   "curator-of-nelumbo-studios-kopyasi": {
-   "menu": "about",
-   "baslik": "Curator of Nelumbo Studios",
-   "alt_satir": "Trying to Re-Connect | Group exhibition | 2024",
+   "menu": "art",
+   "baslik": "Trying to Re-Connect",
+   "alt_satir": "Group exhibition | Nelumbo Studios, Istanbul | 2024\nCurator: Kerim Arslan",
    "yil": "2024",
    "arama": "Trying to Re-Connect, a group exhibition curated by Kerim Arslan at Nelumbo Studios, Istanbul, 2024.",
    "gorsel_metni": "Work from Trying to Re-Connect, Nelumbo Studios, 2024",
@@ -2122,12 +2157,22 @@
      "tanim": "Tour of Honour: photographs and films for the football club."
     },
     {
+     "sayfa": "the-exit",
+     "gorsel": "the-exit-kapak",
+     "baslik": "The Exit",
+     "tur": "curating",
+     "ad": "Curated exhibition",
+     "tanim": "Twelve artists walk out of Plato’s cave.",
+     "konum": "bottom"
+    },
+    {
      "sayfa": "curator-of-nelumbo-studios-kopyasi",
      "gorsel": "kerim-arslan-nelumbo-studios-kurator-kapak",
      "baslik": "Trying to Re-Connect",
      "tur": "curating",
      "ad": "Curated exhibition",
-     "tanim": "A group exhibition at Nelumbo Studios about finding the way back to one another."
+     "tanim": "A group exhibition at Nelumbo Studios about finding the way back to one another.",
+     "gizli": true
     },
     {
      "sayfa": "red-bull",
@@ -2241,6 +2286,55 @@
      "gizli": true
     }
    ]
+  },
+  "the-exit": {
+   "menu": "art",
+   "baslik": "The Exit",
+   "alt_satir": "Group exhibition | Nelumbo Studios, Istanbul | 4 May – 5 June 2025\nCurator: Kerim Arslan",
+   "yil": "2025",
+   "arama": "The Exit, a group exhibition of twelve artists curated by Kerim Arslan at Nelumbo Studios, Istanbul, 4 May to 5 June 2025.",
+   "gorsel_metni": "The Exit, Nelumbo Studios, 2025",
+   "moduller": [
+    {
+     "tip": "kolonlar",
+     "hiza": "center",
+     "kolonlar": [
+      [
+       {
+        "tip": "metin",
+        "ortala": false,
+        "html": "<p>“Are you ready to pay the price of change?”</p><p>The Exit begins in Plato’s cave, where most people settle for the shadows on the wall. It asks what it takes to stand up and walk out, and it borrows its courage from Nietzsche: the hardest thing to overcome is oneself.</p><p>For the exhibition the deepest cave is the one inside, built of habit, fear and silence. Twelve artists each bring one trace of a way out, in painting, photography, textile, calligraphy and ceramic colour.</p><p><a href=\"https://nelumbostudios.com/collections/the-exit\">Exhibition text and works at Nelumbo Studios</a></p>"
+       }
+      ],
+      [
+       {
+        "tip": "gorsel",
+        "gorseller": [
+         "the-exit-afis"
+        ],
+        "baglanti": ""
+       }
+      ]
+     ]
+    },
+    {
+     "tip": "eserler",
+     "gorseller": [
+      "the-exit-kerim-arslan",
+      "the-exit-derya-yilmaz",
+      "the-exit-cagri-dizdar",
+      "the-exit-dilara-altinkepce-arslan",
+      "the-exit-sanem-ozdemir",
+      "the-exit-fatih-helvaci",
+      "the-exit-betul-ay",
+      "the-exit-kubra-boy",
+      "the-exit-jan-nerses-samurkas",
+      "the-exit-cigdem-aydin",
+      "the-exit-fazli-kesgin",
+      "the-exit-selcuk-pol"
+     ]
+    }
+   ]
   }
  },
  "gorsel_metinleri": {
@@ -2275,6 +2369,20 @@
   "kerim-arslan-magaralar-01": "Damlataş Cave, Alanya, Antalya",
   "kerim-arslan-magaralar-02": "Gilindere Cave, Aydıncık, Mersin",
   "kerim-arslan-magaralar-kapak": "Giant stalagmites in a cave with the silhouette of a person",
-  "kerim-arslan-degerli-cag-06": "Page from the magazine Değerli Çağ, 2013: “Benim Değerli Kurtarıcım” (My Precious Saviour). Photograph: Kerim Arslan"
+  "kerim-arslan-degerli-cag-06": "Page from the magazine Değerli Çağ, 2013: “Benim Değerli Kurtarıcım” (My Precious Saviour). Photograph: Kerim Arslan",
+  "the-exit-kerim-arslan": "Kerim Arslan, Uzaktan Küçük Görünür",
+  "the-exit-derya-yilmaz": "Derya Yılmaz, Bir",
+  "the-exit-cagri-dizdar": "Çağrı Dizdar, Bilinen Dünyanın Sonu",
+  "the-exit-dilara-altinkepce-arslan": "Dilara Altınkepçe Arslan, Empathy",
+  "the-exit-sanem-ozdemir": "Sanem Özdemir, Ve Ruhum Alev Aldı",
+  "the-exit-fatih-helvaci": "Fatih Helvacı, Kurtuluş 2",
+  "the-exit-betul-ay": "Betül Ay, Kırmızı",
+  "the-exit-kubra-boy": "Kübra Boy, Nightmare 8",
+  "the-exit-jan-nerses-samurkas": "Jan Nerses Samurkaş, Olmayana Ergi",
+  "the-exit-cigdem-aydin": "Çiğdem Aydın, Magara’nın Hanımı",
+  "the-exit-fazli-kesgin": "Fazlı Kesgin, XYZ-7",
+  "the-exit-selcuk-pol": "Selçuk Pol, FGN-S",
+  "the-exit-afis": "Poster of The Exit, a mixed exhibition, Nelumbo Studios, 4 May to 5 June 2025",
+  "the-exit-kapak": "The Exit, Nelumbo Studios, 2025: Kerim Arslan’s photograph Uzaktan Küçük Görünür, a small figure in a giant cave"
  }
 }

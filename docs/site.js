@@ -12,15 +12,37 @@
   addEventListener('scroll', kaydi, { passive: true }); kaydi();
   yukari.addEventListener('click', () => scrollTo({ top: 0 }));
 
-  document.querySelector('.isik-dugme').addEventListener('click', () => {
-    const gece = kok.dataset.isik !== 'gece';
+  // Gece görünümü: önce ziyaretçinin seçimi, yoksa cihazının koyu ayarı ya da saati (kur.py, head).
+  const isik = gece => {
     if (gece) kok.dataset.isik = 'gece'; else delete kok.dataset.isik;
-    try { localStorage.isik = gece ? 'gece' : 'gunduz'; } catch {}
+    document.querySelector('[name=theme-color]').content = gece ? '#131413' : '#ffffff';
+  };
+  const secilen = gece => { isik(gece); try { localStorage.isik = gece ? 'gece' : 'gunduz'; } catch {} };
+  document.querySelector('.isik-dugme').addEventListener('click', () => {
+    secilen(kok.dataset.isik !== 'gece');
+    document.querySelector('.isik-not')?.remove();
   });
+  // Koyu açıldığını bir kez, kısaca haber verir ve kendiliğinden kaybolur.
+  let bilgi = true;
+  try { bilgi = !localStorage.isik && !localStorage.isikNot; } catch {}
+  if (bilgi && kok.dataset.isik === 'gece') setTimeout(() => {
+    if (kok.dataset.isik !== 'gece') return;
+    const tr = kok.lang === 'tr', kutu = document.createElement('div');
+    kutu.className = 'isik-not'; kutu.setAttribute('role', 'status');
+    kutu.innerHTML = tr ? '<span>Gözünüz yorulmasın diye gece görünümü.</span><button type="button">Aydınlığa geç</button>' : '<span>Night view, easy on your eyes.</span><button type="button">Switch to light</button>';
+    document.body.append(kutu);
+    try { localStorage.isikNot = 1; } catch {}
+    kutu.querySelector('button').onclick = () => { secilen(false); kutu.remove(); };
+    const git = () => {
+      if (kutu.matches(':hover,:focus-within')) return setTimeout(git, 2000);
+      kutu.classList.add('gidiyor'); setTimeout(() => kutu.remove(), 700);
+    };
+    setTimeout(git, 7000);
+  }, 1200);
 
   // Ana sayfa: gelenin saatine göre selam, ilgisine göre işler.
   const isler = [...document.querySelectorAll('.is')];
-  if (isler.length) {
+  if (document.querySelector('.karsilama')) {
     const s = new Date().getHours();
     document.querySelector('[data-selam]').textContent = s < 5 || s >= 22 ? 'Good night, and welcome.' : s < 12 ? 'Good morning.' : s < 18 ? 'Good afternoon.' : 'Good evening.';
     const dugmeler = [...document.querySelectorAll('[data-sec]')], ilkTam = isler.map(i => i.classList.contains('tam'));

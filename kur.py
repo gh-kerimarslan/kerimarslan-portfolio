@@ -25,12 +25,12 @@ SAYFA, METIN = VERI["sayfalar"], VERI["gorsel_metinleri"]
 
 KIMLIK = "Kerim Arslan, İstanbul’da yaşayan fotoğraf sanatçısı ve küratör. IM Production’ın kurucusu (2013), Nelumbo Studios’un kurucu ortağı (2020), Resim ve Heykel Müzeleri Derneği’nin saymanı."
 IDENTITY = "Kerim Arslan is a photographic artist and curator based in Istanbul. He is the founder of IM Production (2013), co-founder of Nelumbo Studios (2020) and treasurer of the Painting and Sculpture Museums Association (RHMD)."
-MENU = [("studio", "Studio"), ("field", "Field"), ("art", "Art"), ("about", "About")]
+MENU = [("studio", "Studio"), ("field", "Field"), ("art", "Practice"), ("about", "About")]
 GALERI = {
     "index": ("Kerim Arslan | Photographic artist and curator, Istanbul", "Kerim Arslan is a photographic artist and curator based in Istanbul, founder of IM Production and co-founder of Nelumbo Studios. Exhibitions, documentary and work for brands."),
     "field": ("Field: documentary and commissioned work | Kerim Arslan", "Documentary, advertising and event photography by Kerim Arslan: Monumental Trees, Caves, Samsung, Red Bull, Adidas, Puma."),
     "studio": ("Studio photography | Kerim Arslan", "Studio work by Kerim Arslan: watches, pens, clothing and artworks."),
-    "art": ("Art: exhibitions and series | Kerim Arslan", "Art by Kerim Arslan: Alamet / The Omen, Up, F A L L and Değerli Çağ."),
+    "art": ("Practice: art, curating and writing | Kerim Arslan", "The artistic practice of Kerim Arslan: Alamet / The Omen and other series, exhibitions curated at Nelumbo Studios such as The Exit, essays and conversations."),
     "about": ("About Kerim Arslan, photographic artist and curator", "Kerim Arslan: photographic artist and curator, co-founder of Nelumbo Studios, founder of IM Production, board member of RHMD. Biography, statement, curated and solo exhibitions."),
 }
 # Tek başına okununca anlaşılmayan başlıkların arama motorundaki hali.
@@ -58,15 +58,15 @@ KISI = {
 }
 BEN = {"@id": KISI["@id"]}
 MEKAN = {"@type": "Place", "name": "Nelumbo Studios", "address": "Caferağa, Şevki Bey Sk. 1B, Kadıköy, İstanbul"}
-KURATORLUK = [{"@type": "ExhibitionEvent", "name": ad, "startDate": bas, **({"endDate": son} if son else {}), "location": MEKAN,
+KURATORLUK = [{"@type": "ExhibitionEvent", "name": ad, "url": f"{SITE}/{s}", "startDate": bas, **({"endDate": son} if son else {}), "location": MEKAN,
                "contributor": {"@type": "Role", "roleName": "Curator", "contributor": BEN}}
-              for ad, bas, son in (("The Exit", "2025-05-04", "2025-06-05"), ("Trying to Re-Connect", "2024", ""), ("White Lotus", "2021", ""))]
+              for s, ad, bas, son in (("the-exit", "The Exit", "2025-05-04", "2025-06-05"), ("curator-of-nelumbo-studios-kopyasi", "Trying to Re-Connect", "2024", ""), ("beyaz-lotus", "White Lotus", "2021", ""))]
 # Ana sayfadaki "What brings you here?" seçenekleri; adres sonuna #brands gibi yazılınca doğrudan açılır.
 SECIM = [("all", "Everything", "", "", ""),
          ("brands", "Work for brands", "Campaigns, launches and nights that happen only once.", "contact", "Tell Kerim about yours"),
          ("documentary", "Documentary", "Long roads, patient light. If there is a place that should be seen, let us talk.", "contact", "Write to Kerim"),
          ("art", "Art", "Exhibitions and series. Signed prints are available from Nelumbo Studios.", "https://nelumbostudios.com/collections/kerim-arslan", "See the works"),
-         ("curating", "Curating", "Exhibitions made with artists, one question at a time.", "about", "Read more")]
+         ("curating", "Curating", "Exhibitions made with artists, one question at a time.", "art#curating", "See them all")]
 WEB = {"@type": "WebSite", "@id": SITE + "/#site", "url": SITE + "/", "name": "Kerim Arslan", "inLanguage": ["en", "tr"], "publisher": BEN}
 e = html.escape
 # Dosya değişince adresi de değişir, ziyaretçi eski halini görmez.
@@ -116,6 +116,9 @@ def modul(m, s, kolon=False):
     if t == "izgara":
         ic = "".join(buyut(a, s, "(max-width: 932px) 60vw, 480px", f' style="--o:{GORSEL[a]["w"] / GORSEL[a]["h"]:.4f}"') for a in m["gorseller"])
         return f'<div class="modul izgara">{ic}</div>'
+    if t == "eserler":
+        ic = "".join(f'<figure>{buyut(a, s, "(max-width: 540px) 44vw, (max-width: 932px) 30vw, 330px")}<figcaption>{e(METIN[a])}</figcaption></figure>' for a in m["gorseller"])
+        return f'<div class="modul eserler">{ic}</div>'
     if t == "notlar":
         ic = "".join(
             f'<article><h3>{e(n["ad"])}{f" <i>{e(n['latince'])}</i>" if n["latince"] else ""}</h3><p class="yer">{e(n["yer"])}</p><p>{e(n["yazi"])}</p></article>'
@@ -143,8 +146,9 @@ def is_karti(k, i):
     s = k["sayfa"]
     tam = i == 0 or k.get("tam")
     boy = "(max-width: 932px) 90vw, (max-width: 2170px) 92vw, 2000px" if tam else "(max-width: 932px) 90vw, (max-width: 2170px) 45vw, 980px"
+    konum = f' style="--konum:{k["konum"]}"' if k.get("konum") else ""
     return (f'<a class="is{" tam" if tam else ""}" href="{s}" data-tur="{k["tur"]}"{" data-gizli hidden" if k.get("gizli") else ""}>'
-            f'<figure>{img(k["gorsel"], s, boy, i == 0)}</figure><h2>{e(k["baslik"])}</h2><p class="tur">{e(k["ad"])}, {SAYFA[s]["yil"]}</p><p>{e(k["tanim"])}</p></a>')
+            f'<figure{konum}>{img(k["gorsel"], s, boy, i == 0)}</figure><h2>{e(k["baslik"])}</h2><p class="tur">{e(k["ad"])}, {SAYFA[s]["yil"]}</p><p>{e(k["tanim"])}</p></a>')
 
 
 def ana_sayfa(kapaklar):
@@ -157,6 +161,21 @@ def ana_sayfa(kapaklar):
             '<section class="kunye"><p>Kerim Arslan is a photographic artist and curator based in Istanbul. He founded <a href="selected-works-from-imphoto">IM Production</a>, '
             'co-founded <a href="beyaz-lotus">Nelumbo Studios</a>, and serves on the board of the <a href="https://www.rhmd.org">Painting and Sculpture Museums Association</a>.</p>'
             '<p class="yollar"><a href="about">About</a><a href="field">All field work</a><a href="contact">Contact</a></p></section>')
+
+
+def pratik(kapaklar):
+    """Practice sayfası: kendi işleri, küratörlükleri, yazıları. Kart bilgileri ana sayfadakilerle aynı."""
+    kart = {k["sayfa"]: k for k in SAYFA["index"]["kapaklar"]}
+    def bolum(tur):
+        ks = [{**kart[k["sayfa"]], "gizli": False, "tam": False} for k in kapaklar if kart[k["sayfa"]]["tur"] == tur]
+        # Tek sayıdaysa ilki tam genişlik, çiftse hepsi ikili.
+        return f'<div class="isler">{"".join(is_karti(k, i if len(ks) % 2 else i + 1) for i, k in enumerate(ks))}</div>'
+    yazi = "".join(f'<article><h3><a href="{e(y["adres"])}">{e(y["baslik"])}</a></h3><p class="yer">{e(y["tur"])}</p><p>{e(y["tanim"])}</p></article>' for y in SAYFA["art"]["yazilar"])
+    return ('<header class="baslik pratik"><h1>Practice</h1><p>Making, making room for others, and thinking aloud.</p>'
+            '<p class="yollar"><a href="art#art">Art</a><a href="art#curating">Curating</a><a href="art#writing">Writing</a></p></header>'
+            f'<section class="bolum" id="art"><h2>Art</h2>{bolum("art")}</section>'
+            f'<section class="bolum" id="curating"><h2>Curating</h2>{bolum("curating")}</section>'
+            f'<section class="ifade" id="writing"><h2>Writing and conversations</h2>{yazi}</section>')
 
 
 def yaz(slug, baslik, arama, govde, menu="", resim="kerim-arslan-anit-agaclar-kapak", veri=(), kanonik=None, robots="index, follow, max-image-preview:large", taban="", dil="en", esler=""):
@@ -186,7 +205,8 @@ def yaz(slug, baslik, arama, govde, menu="", resim="kerim-arslan-anit-agaclar-ka
 <link rel="icon" href="icon-512.png" sizes="512x512">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preload" href="font/jost-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<script>(d=>{{let i;try{{i=localStorage.isik}}catch{{}}const s=new Date().getHours();if(i?i=="gece":s>=20||s<6)d.dataset.isik="gece"}})(document.documentElement)</script>
+<meta name="theme-color" content="#ffffff">
+<script>(d=>{{let i;try{{i=localStorage.isik}}catch{{}}const s=new Date().getHours();if(i?i=="gece":s>=20||s<6||matchMedia("(prefers-color-scheme:dark)").matches){{d.dataset.isik="gece";document.querySelector("[name=theme-color]").content="#131413"}}}})(document.documentElement)</script>
 <link rel="stylesheet" href="site.css?v={SURUM["site.css"]}">
 <script type="application/ld+json">{ld}</script>
 </head>
@@ -237,11 +257,15 @@ def galeriler():
         elif g == "index":
             govde = ana_sayfa(kapaklar)
             veri = {"@type": "CollectionPage", "url": SITE + "/", "name": baslik, "about": BEN}
+        elif g == "art":
+            govde = pratik(kapaklar)
+            veri = {"@type": "CollectionPage", "url": SITE + "/art", "name": baslik, "about": BEN,
+                    "hasPart": [{"@type": "Article", "headline": y["baslik"], "url": y["adres"], "inLanguage": "tr", "author": BEN} for y in SAYFA["art"]["yazilar"] if y["tur"].startswith("Essay")]}
         else:
             govde = f'<h1 class="gec">Kerim Arslan, {g.title()}</h1>{liste}'
             veri = {"@type": "CollectionPage", "url": f"{SITE}/{kanonik}", "name": baslik, "about": BEN}
         resim = kapaklar[0]["gorsel"] if g in ("studio", "art") else "kerim-arslan-anit-agaclar-kapak"
-        yaz(g, baslik, arama, govde, "" if g == "index" else g, resim, [veri, *(KURATORLUK if g == "about" else [])], kanonik, esler=ESLER if g == "about" else "")
+        yaz(g, baslik, arama, govde, "" if g == "index" else g, resim, [veri, *(KURATORLUK if g in ("about", "art") else [])], kanonik, esler=ESLER if g == "about" else "")
         yield kanonik, []
 
 
@@ -262,6 +286,10 @@ def projeler():
             "copyrightHolder": BEN, "dateCreated": p["yil"], "inLanguage": "en",
             "image": [{"@type": "ImageObject", "contentUrl": f"{SITE}/{dosya(a)}", "name": alt(a, s), "creditText": "Kerim Arslan", "creator": BEN, "copyrightNotice": "© Kerim Arslan"} for a in gs[:10]],
         }]
+        # Küratörlüğünü yaptığı sergilerde eserler başka sanatçıların; sayfa galeri değil sergi olarak anlatılır.
+        sergi = next((k for k in KURATORLUK if k["url"] == f"{SITE}/{s}"), None)
+        if sergi and s != "beyaz-lotus":
+            veri = [{**sergi, "description": p["arama"], "image": f"{SITE}/{dosya(kendi)}", "organizer": {"@type": "Organization", "name": "Nelumbo Studios", "url": "https://nelumbostudios.com"}}]
         if s == "alamet-the-omen":
             veri.append({
                 "@type": "ExhibitionEvent", "name": "Alamet / The Omen", "url": f"{SITE}/{s}", "startDate": "2024-06-02", "description": p["arama"],
