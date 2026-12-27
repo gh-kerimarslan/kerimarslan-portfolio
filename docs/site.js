@@ -63,31 +63,40 @@
     if (gecerli() !== 'all') sec(gecerli());
   }
 
-  // Süzülen fotoğraflar (IM Production): kaydırdıkça her kare derinliğine göre yer değiştirir, büyür ya da küçülür.
+  // Süzülen sahne (IM Production): kaydırdıkça her kare kendi derinliğinde ileri ya da geri gider, yan döner; fare bakış açısını hafifçe değiştirir.
   const uzay = document.querySelector('.uzay');
   if (uzay && !matchMedia('(prefers-reduced-motion:reduce)').matches) {
-    const taslar = [...uzay.querySelectorAll('.kare')].map(el => ({ el, d: +el.dataset.d, b: +el.dataset.b }));
-    let H, dar, y = scrollY, calisiyor = false, gorunur = false;
+    const taslar = [...uzay.querySelectorAll('.kare')].map(el => ({ el, d: +el.dataset.d, yon: +el.dataset.yon, soz: el.classList.contains('soz') }));
+    let H, W, dar, y = scrollY, fx = 0, fy = 0, hx = 0, hy = 0, calisiyor = false, gorunur = false;
     const olc = () => {
-      H = innerHeight; dar = innerWidth < 933 ? .55 : 1;
+      H = innerHeight; W = innerWidth; dar = W < 933 ? .55 : 1;
       const ust = uzay.firstElementChild.getBoundingClientRect().top + scrollY;
-      taslar.forEach(t => { t.orta = ust + t.el.offsetTop + t.el.offsetHeight / 2; t.yari = t.el.offsetHeight / 2; });
+      taslar.forEach(t => {
+        t.orta = ust + t.el.offsetTop + t.el.offsetHeight / 2; t.yari = t.el.offsetHeight / 2;
+        t.yan = Math.max(-1, Math.min(1, (t.el.offsetLeft + t.el.offsetWidth / 2 - W / 2) / (W / 2)));
+      });
     };
     const ciz = () => {
-      y += (scrollY - y) * .14;
-      const dur = Math.abs(scrollY - y) < .3; if (dur) y = scrollY;
+      y += (scrollY - y) * .13; fx += (hx - fx) * .07; fy += (hy - fy) * .07;
+      const dur = Math.abs(scrollY - y) < .3 && Math.abs(hx - fx) + Math.abs(hy - fy) < .004; if (dur) y = scrollY;
       for (const t of taslar) {
-        const p = Math.max(-1.3, Math.min(1.3, (y + H / 2 - t.orta) / (H / 2 + t.yari)));
-        if (p === t.p) continue;
-        t.p = p; t.el.style.transform = `translate3d(0,${(-p * t.d * H * .2 * dar).toFixed(1)}px,0) scale(${(1 + p * t.b * (dar < 1 ? .7 : 1)).toFixed(4)})`;
+        const p = Math.max(-1.25, Math.min(1.25, (y + H / 2 - t.orta) / (H / 2 + t.yari)));
+        if (Math.abs(p) === 1.25 && p === t.p) continue;
+        t.p = p;
+        // p: -1 alttan girerken, 0 ortada, 1 üstten çıkarken. z: gözden uzaklık.
+        const z = t.soz ? p * 420 - 60 : p * t.yon * 330 + t.d * 60, g = t.soz ? 1.4 : t.d;
+        t.el.style.transform = `perspective(1100px) translate3d(${(-fx * (g + .7) * 26 * dar).toFixed(1)}px,${(-p * t.d * H * .2 * dar - fy * (g + .7) * 18 * dar).toFixed(1)}px,${(z * dar).toFixed(1)}px) rotateX(${(p * 7 * dar).toFixed(2)}deg) rotateY(${((t.soz ? 0 : -t.yan * p * 24) * dar + fx * 2.5).toFixed(2)}deg)`;
+        t.el.style.opacity = t.soz ? Math.max(0, Math.min(1, 1.9 - Math.abs(p) * 2.1)).toFixed(3) : t.d < 0 ? Math.min(1, 1.35 - Math.abs(p) * .75).toFixed(3) : 1;
       }
       if (dur || !gorunur) calisiyor = false; else requestAnimationFrame(ciz);
     };
     const basla = () => { if (!calisiyor && gorunur) { calisiyor = true; requestAnimationFrame(ciz); } };
     new IntersectionObserver(([g]) => { gorunur = g.isIntersecting; uzay.classList.toggle('canli', gorunur); y = scrollY; basla(); }, { rootMargin: '30% 0px' }).observe(uzay);
     addEventListener('scroll', basla, { passive: true });
+    if (matchMedia('(hover:hover)').matches) uzay.addEventListener('pointermove', o => { hx = o.clientX / W * 2 - 1; hy = o.clientY / H * 2 - 1; basla(); }, { passive: true });
     addEventListener('resize', () => { olc(); taslar.forEach(t => { t.p = null; }); basla(); });
     addEventListener('load', () => { olc(); basla(); });
+    document.fonts?.ready.then(() => { olc(); basla(); });
     olc();
   }
 

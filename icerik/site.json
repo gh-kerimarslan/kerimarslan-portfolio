@@ -165,254 +165,407 @@
    "moduller": [
     {
      "tip": "uzay",
-     "boy": 535.8,
-     "mboy": 1268.3,
+     "boy": 755.4,
+     "mboy": 1853.4,
      "gorseller": [
       "kerim-arslan-im-production-10",
       "kerim-arslan-im-production-03",
-      "kerim-arslan-im-production-sonar",
-      "kerim-arslan-im-production-zamna-02",
       "kerim-arslan-im-production-08",
-      "kerim-arslan-im-production-zamna-01",
       "kerim-arslan-im-production-stadyum",
-      "kerim-arslan-im-production-05",
-      "kerim-arslan-im-production-09",
-      "kerim-arslan-im-production-zamna-03",
       "kerim-arslan-im-production-red-monday",
-      "kerim-arslan-im-production-zamna-04",
       "kerim-arslan-im-production-33",
-      "kerim-arslan-im-production-re-acilis",
-      "kerim-arslan-im-production-sahne-arkasi",
-      "kerim-arslan-im-production-02",
+      "kerim-arslan-im-production-zamna-04",
+      "kerim-arslan-im-production-09",
+      "kerim-arslan-im-production-05",
+      "kerim-arslan-im-production-zamna-01",
+      "kerim-arslan-im-production-zamna-02",
+      "kerim-arslan-im-production-zamna-03",
       "kerim-arslan-im-production-zamna-05",
+      "kerim-arslan-im-production-sonar",
+      "kerim-arslan-im-production-sahne-arkasi",
+      "kerim-arslan-im-production-re-acilis",
       "kerim-arslan-im-production-chefs-table",
+      "kerim-arslan-im-production-02",
       "kerim-arslan-im-production-04",
-      "kerim-arslan-im-production-34"
+      "kerim-arslan-im-production-32"
      ],
      "yer": [
       {
        "gorsel": "kerim-arslan-im-production-10",
-       "x": 18,
-       "y": 0.0,
-       "w": 64,
+       "x": 16,
+       "y": 0,
+       "w": 70,
        "derinlik": -0.5,
-       "buyume": -0.14,
-       "mx": 0,
+       "yon": 1,
+       "mx": -6,
        "my": 0,
-       "mw": 100
+       "mw": 112,
+       "kunye": [
+        "Küçükçiftlik Park",
+        "Istanbul"
+       ],
+       "taraf": "sag",
+       "ic": 0,
+       "mic": 17.6
       },
       {
        "gorsel": "kerim-arslan-im-production-03",
-       "x": 5,
-       "y": 25.0,
-       "w": 21,
+       "x": -2,
+       "y": 25,
+       "w": 26,
        "derinlik": 0.9,
-       "buyume": 0.3,
-       "mx": 6,
-       "my": 52,
-       "mw": 46
-      },
-      {
-       "gorsel": "kerim-arslan-im-production-sonar",
-       "x": 48,
-       "y": 61.5,
-       "w": 47,
-       "derinlik": -0.2,
-       "buyume": 0.12,
-       "mx": 14,
-       "my": 135.4,
-       "mw": 86
-      },
-      {
-       "gorsel": "kerim-arslan-im-production-zamna-02",
-       "x": 33,
-       "y": 72.5,
-       "w": 18,
-       "derinlik": 0.8,
-       "buyume": -0.26,
+       "yon": 1,
        "mx": 4,
-       "my": 179.4,
-       "mw": 44
+       "my": 58,
+       "mw": 52,
+       "kunye": [
+        "Arch Enemy",
+        "Live"
+       ],
+       "taraf": "sag",
+       "ic": 0,
+       "mic": 0
       },
       {
-       "gorsel": "kerim-arslan-im-production-08",
-       "x": 0,
-       "y": 105.0,
-       "w": 72,
-       "derinlik": -0.6,
-       "buyume": 0.16,
-       "mx": 0,
-       "my": 261.4,
-       "mw": 92
-      },
-      {
-       "gorsel": "kerim-arslan-im-production-zamna-01",
-       "x": 72,
-       "y": 123.0,
-       "w": 20,
-       "derinlik": 1,
-       "buyume": 0.3,
-       "mx": 50,
-       "my": 303.4,
-       "mw": 44
-      },
-      {
-       "gorsel": "kerim-arslan-im-production-stadyum",
-       "x": 11,
-       "y": 159.0,
-       "w": 27,
-       "derinlik": 0.5,
-       "buyume": -0.22,
-       "mx": 6,
-       "my": 387.0,
-       "mw": 62
-      },
-      {
-       "gorsel": "kerim-arslan-im-production-05",
-       "x": 34,
-       "y": 172.0,
-       "w": 48,
-       "derinlik": -0.3,
-       "buyume": 0.18,
-       "mx": 22,
-       "my": 455.0,
-       "mw": 78
-      },
-      {
-       "gorsel": "kerim-arslan-im-production-09",
-       "x": 42,
-       "y": 209.5,
+       "yazi": "We are there when the crowd erupts,",
+       "x": 36,
+       "y": 54,
        "w": 58,
-       "derinlik": -0.6,
-       "buyume": -0.12,
-       "mx": 0,
-       "my": 523.0,
-       "mw": 100
-      },
-      {
-       "gorsel": "kerim-arslan-im-production-zamna-03",
-       "x": 22,
-       "y": 226.5,
-       "w": 23,
-       "derinlik": 0.9,
-       "buyume": 0.28,
-       "mx": 48,
-       "my": 571.0,
-       "mw": 46
-      },
-      {
-       "gorsel": "kerim-arslan-im-production-red-monday",
-       "x": 5,
-       "y": 261.3,
-       "w": 54,
-       "derinlik": -0.2,
-       "buyume": 0.16,
-       "mx": 0,
-       "my": 646.1,
-       "mw": 88
-      },
-      {
-       "gorsel": "kerim-arslan-im-production-zamna-04",
-       "x": 54,
-       "y": 276.3,
-       "w": 19,
-       "derinlik": 0.8,
-       "buyume": -0.24,
-       "mx": 44,
-       "my": 692.1,
-       "mw": 48
-      },
-      {
-       "gorsel": "kerim-arslan-im-production-33",
-       "x": 4,
-       "y": 311.4,
-       "w": 92,
-       "derinlik": -0.5,
-       "buyume": 0.1,
-       "mx": 0,
-       "my": 783.3,
-       "mw": 100
-      },
-      {
-       "gorsel": "kerim-arslan-im-production-re-acilis",
-       "x": 52,
-       "y": 358.2,
-       "w": 40,
-       "derinlik": 0.2,
-       "buyume": -0.16,
-       "mx": 18,
-       "my": 846.1,
-       "mw": 82
-      },
-      {
-       "gorsel": "kerim-arslan-im-production-sahne-arkasi",
-       "x": 35,
-       "y": 368.2,
-       "w": 21,
-       "derinlik": 0.9,
-       "buyume": 0.28,
-       "mx": 4,
-       "my": 888.1,
-       "mw": 48
-      },
-      {
-       "gorsel": "kerim-arslan-im-production-02",
-       "x": 3,
-       "y": 405.2,
-       "w": 50,
-       "derinlik": -0.4,
-       "buyume": 0.16,
-       "mx": 0,
-       "my": 976.1,
-       "mw": 92
-      },
-      {
-       "gorsel": "kerim-arslan-im-production-zamna-05",
-       "x": 48,
-       "y": 418.2,
-       "w": 17,
-       "derinlik": 0.7,
-       "buyume": -0.22,
-       "mx": 46,
-       "my": 1024.1,
-       "mw": 42
-      },
-      {
-       "gorsel": "kerim-arslan-im-production-chefs-table",
-       "x": 46,
-       "y": 457.7,
-       "w": 47,
-       "derinlik": -0.1,
-       "buyume": 0.14,
-       "mx": 8,
-       "my": 1124.1,
+       "boy": 6,
+       "hiza": "right",
+       "mx": 12,
+       "my": 153,
        "mw": 84
       },
       {
-       "gorsel": "kerim-arslan-im-production-04",
-       "x": 10,
-       "y": 472.7,
-       "w": 38,
-       "derinlik": 0.4,
-       "buyume": -0.18,
-       "mx": 0,
-       "my": 1170.1,
-       "mw": 70
+       "gorsel": "kerim-arslan-im-production-08",
+       "x": 26,
+       "y": 78.9,
+       "w": 80,
+       "derinlik": -0.5,
+       "yon": 1,
+       "mx": -4,
+       "my": 206.9,
+       "mw": 120
       },
       {
-       "gorsel": "kerim-arslan-im-production-34",
-       "x": 0,
-       "y": 505.1,
-       "w": 100,
-       "derinlik": 0,
-       "buyume": 0.0,
+       "gorsel": "kerim-arslan-im-production-stadyum",
+       "x": 5,
+       "y": 109.9,
+       "w": 30,
+       "derinlik": 0.8,
+       "yon": -1,
+       "mx": 6,
+       "my": 262.9,
+       "mw": 56
+      },
+      {
+       "gorsel": "kerim-arslan-im-production-red-monday",
+       "x": 3,
+       "y": 156.4,
+       "w": 60,
+       "derinlik": -0.3,
+       "yon": 1,
+       "mx": -5,
+       "my": 354.9,
+       "mw": 98,
+       "kunye": [
+        "Red Monday",
+        "Red Bull, Ankara, 2026"
+       ],
+       "taraf": "sol",
+       "ic": 6.2,
+       "mic": 15.9
+      },
+      {
+       "yazi": "when a team celebrates a milestone,",
+       "x": 50,
+       "y": 197.4,
+       "w": 46,
+       "boy": 5.4,
+       "hiza": "left",
+       "mx": 8,
+       "my": 436.9,
+       "mw": 84
+      },
+      {
+       "gorsel": "kerim-arslan-im-production-33",
+       "x": -4,
+       "y": 233.4,
+       "w": 84,
+       "derinlik": -0.6,
+       "yon": -1,
+       "mx": -8,
+       "my": 492.9,
+       "mw": 116,
+       "kunye": [
+        "Bosphorus",
+        "Istanbul"
+       ],
+       "taraf": "sol",
+       "ic": 14.9,
+       "mic": 19.8
+      },
+      {
+       "gorsel": "kerim-arslan-im-production-zamna-04",
+       "x": 73,
+       "y": 226.4,
+       "w": 25,
+       "derinlik": 1,
+       "yon": 1,
+       "mx": 48,
+       "my": 522.9,
+       "mw": 50
+      },
+      {
+       "gorsel": "kerim-arslan-im-production-09",
+       "x": 30,
+       "y": 283.1,
+       "w": 76,
+       "derinlik": -0.5,
+       "yon": 1,
+       "mx": -4,
+       "my": 619.9,
+       "mw": 116
+      },
+      {
+       "gorsel": "kerim-arslan-im-production-05",
+       "x": -4,
+       "y": 317.1,
+       "w": 48,
+       "derinlik": 0.5,
+       "yon": -1,
+       "mx": 24,
+       "my": 685.9,
+       "mw": 80,
+       "kunye": [
+        "Annihilator",
+        "Live"
+       ],
+       "taraf": "sag",
+       "ic": 0,
+       "mic": 14.0
+      },
+      {
+       "yazi": "and when an audience connects with a shared vision.",
+       "x": 47,
+       "y": 339.1,
+       "w": 49,
+       "boy": 5.4,
+       "hiza": "left",
+       "mx": 8,
+       "my": 755.9,
+       "mw": 84
+      },
+      {
+       "gorsel": "kerim-arslan-im-production-zamna-01",
+       "x": 5,
+       "y": 370.9,
+       "w": 26,
+       "derinlik": 0.5,
+       "yon": 1,
+       "mx": -4,
+       "my": 824.6,
+       "mw": 60,
+       "kunye": [
+        "Zamna Festival",
+        "Life Park Istanbul, 2026"
+       ],
+       "taraf": "sol",
+       "ic": 1.8,
+       "mic": 13.0
+      },
+      {
+       "yazi": "Seeing is more than just looking; it is a learned discipline.",
+       "x": 35,
+       "y": 379.9,
+       "w": 34,
+       "boy": 3.6,
+       "hiza": "center",
+       "mx": 10,
+       "my": 980.6,
+       "mw": 80
+      },
+      {
+       "gorsel": "kerim-arslan-im-production-zamna-02",
+       "x": 72,
+       "y": 382.9,
+       "w": 30,
+       "derinlik": 1,
+       "yon": -1,
+       "mx": 46,
+       "my": 880.6,
+       "mw": 58
+      },
+      {
+       "gorsel": "kerim-arslan-im-production-zamna-03",
+       "x": 35,
+       "y": 406.9,
+       "w": 30,
+       "derinlik": 0.2,
+       "yon": 1,
        "mx": 0,
-       "my": 1237.6,
-       "mw": 100
+       "my": 1030.6,
+       "mw": 64,
+       "kunye": [
+        "Zamna Festival",
+        "Life Park Istanbul, 2026"
+       ],
+       "taraf": "sol",
+       "ic": 0,
+       "mic": 9.2
+      },
+      {
+       "gorsel": "kerim-arslan-im-production-zamna-05",
+       "x": 6,
+       "y": 420.9,
+       "w": 20,
+       "derinlik": -0.4,
+       "yon": -1,
+       "mx": 58,
+       "my": 1096.6,
+       "mw": 38
+      },
+      {
+       "gorsel": "kerim-arslan-im-production-sonar",
+       "x": 38,
+       "y": 471.9,
+       "w": 66,
+       "derinlik": -0.4,
+       "yon": 1,
+       "mx": -4,
+       "my": 1196.6,
+       "mw": 112,
+       "kunye": [
+        "Sónar Istanbul",
+        "Red Bull, Zorlu PSM, 2026"
+       ],
+       "taraf": "sag",
+       "ic": 13.6,
+       "mic": 19.6
+      },
+      {
+       "gorsel": "kerim-arslan-im-production-sahne-arkasi",
+       "x": 12,
+       "y": 486.9,
+       "w": 28,
+       "derinlik": 0.9,
+       "yon": -1,
+       "mx": 6,
+       "my": 1258.6,
+       "mw": 54
+      },
+      {
+       "gorsel": "kerim-arslan-im-production-re-acilis",
+       "x": 2,
+       "y": 538.9,
+       "w": 54,
+       "derinlik": -0.2,
+       "yon": -1,
+       "mx": 4,
+       "my": 1361.6,
+       "mw": 100,
+       "kunye": [
+        "RE-",
+        "Dilara Altınkepçe Arslan, Nelumbo Studios"
+       ],
+       "taraf": "sol",
+       "ic": 6.8,
+       "mic": 7.0
+      },
+      {
+       "gorsel": "kerim-arslan-im-production-chefs-table",
+       "x": 50,
+       "y": 563.9,
+       "w": 53,
+       "derinlik": 0.4,
+       "yon": 1,
+       "mx": -4,
+       "my": 1447.6,
+       "mw": 96,
+       "kunye": [
+        "Chef’s Table",
+        "Girişimcilik Vakfı, Zorlu Center"
+       ],
+       "taraf": "sag",
+       "ic": 11.7,
+       "mic": 2.8
+      },
+      {
+       "yazi": "We see you, we feel the room, and we document the truth of that moment.",
+       "x": 6,
+       "y": 585.9,
+       "w": 38,
+       "boy": 3.6,
+       "hiza": "left",
+       "mx": 8,
+       "my": 1529.6,
+       "mw": 84
+      },
+      {
+       "gorsel": "kerim-arslan-im-production-02",
+       "x": 24,
+       "y": 613.3,
+       "w": 68,
+       "derinlik": -0.5,
+       "yon": 1,
+       "mx": -6,
+       "my": 1587.8,
+       "mw": 114
+      },
+      {
+       "gorsel": "kerim-arslan-im-production-04",
+       "x": -3,
+       "y": 644.3,
+       "w": 44,
+       "derinlik": 0.7,
+       "yon": -1,
+       "mx": 28,
+       "my": 1655.8,
+       "mw": 78,
+       "kunye": [
+        "Röyksopp",
+        "Live"
+       ],
+       "taraf": "sag",
+       "ic": 0,
+       "mic": 15.9
+      },
+      {
+       "gorsel": "kerim-arslan-im-production-32",
+       "x": -3,
+       "y": 688.6,
+       "w": 106,
+       "derinlik": -0.3,
+       "yon": 1,
+       "mx": -10,
+       "my": 1745.8,
+       "mw": 120
+      },
+      {
+       "yazi": "You create the experience. We make sure it stays with you.",
+       "x": 18,
+       "y": 737.6,
+       "w": 64,
+       "boy": 5.4,
+       "hiza": "center",
+       "mx": 6,
+       "my": 1807.8,
+       "mw": 88
       }
      ]
     }
-   ]
+   ],
+   "giris": {
+    "buyuk": "Being present.",
+    "ad": "IM Production",
+    "ust": "Founded by Kerim Arslan in 2011",
+    "lead": "IM Production is an Istanbul-based visual studio built on 15 years of observation, sharp precision, and clean storytelling. Our work comes down to one simple thing: being present.",
+    "sutunlar": [
+     "From massive music festivals and global brand launches to fine art exhibitions and institutional summits, our focus never changes. We simply capture the actual atmosphere of the room.",
+     "Over the years, this approach has allowed us to collaborate with a wide range of partners from cultural networks like Red Bull and %100 Müzik, to global brands like Elidor and Grundig, as well as foundations and banks. Whether documenting the heavy energy of a festival or the quiet stillness of an art show with Nelumbo Studios, we handle every space with the same steady responsibility."
+    ]
+   }
   },
   "degerli-cag": {
    "menu": "art",

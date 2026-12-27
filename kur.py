@@ -130,12 +130,16 @@ def modul(m, s, kolon=False):
         ic = "".join(buyut(a, s, "(max-width: 932px) 60vw, 480px", f' style="--o:{GORSEL[a]["w"] / GORSEL[a]["h"]:.4f}"') for a in m["gorseller"])
         return f'<div class="modul izgara">{ic}</div>'
     if t == "uzay":
-        # Süzülen fotoğraflar: yerler ekran genişliğinin yüzdesi, hareket docs/site.js içinde.
-        ic = "".join(
-            f'<div class="kare" style="--x:{k["x"]};--y:{k["y"]};--w:{k["w"]};--mx:{k["mx"]};--my:{k["my"]};--mw:{k["mw"]};--s:{n % 5};z-index:{round(k["derinlik"] * 10) + 10}" data-d="{k["derinlik"]}" data-b="{k["buyume"]}">'
-            + buyut(k["gorsel"], s, f'(max-width: 932px) {k["mw"]}vw, {round(k["w"] * 1.15)}vw', f' style="aspect-ratio:{GORSEL[k["gorsel"]]["w"]}/{GORSEL[k["gorsel"]]["h"]}"') + "</div>"
-            for n, k in enumerate(m["yer"]))
-        return f'<section class="uzay" style="--boy:{m["boy"]};--mboy:{m["mboy"]}"><div>{ic}</div></section>'
+        # Süzülen fotoğraflar ve sözler: yerler ekran genişliğinin yüzdesi, hareket docs/site.js içinde.
+        def kare(n, k):
+            yer = f'--x:{k["x"]};--y:{k["y"]};--w:{k["w"]};--mx:{k["mx"]};--my:{k["my"]};--mw:{k["mw"]}'
+            if "yazi" in k:
+                return f'<p class="kare soz{"" if k["boy"] > 4 else " kucuk"}" style="{yer};--p:{k["boy"]};text-align:{k["hiza"]}" data-d="0" data-yon="1">{e(k["yazi"])}</p>'
+            g, kn = GORSEL[k["gorsel"]], k.get("kunye")
+            yazi = f'<p class="kart {k["taraf"]}" style="--ic:{k["ic"]};--mic:{k["mic"]}">{e(kn[0])}<small>{e(kn[1])}</small></p>' if kn else ""
+            return (f'<div class="kare" style="{yer};--s:{n % 5};z-index:{round(k["derinlik"] * 10) + 10}" data-d="{k["derinlik"]}" data-yon="{k["yon"]}">'
+                    + buyut(k["gorsel"], s, f'(max-width: 932px) {k["mw"]}vw, {round(k["w"] * 1.15)}vw', f' style="aspect-ratio:{g["w"]}/{g["h"]}"') + yazi + "</div>")
+        return f'<section class="uzay" style="--boy:{m["boy"]};--mboy:{m["mboy"]}"><div>{"".join(kare(n, k) for n, k in enumerate(m["yer"]))}</div></section>'
     if t == "eserler":
         ic = "".join(f'<figure>{buyut(a, s, "(max-width: 540px) 44vw, (max-width: 932px) 30vw, 330px")}<figcaption>{e(METIN[a])}</figcaption></figure>' for a in m["gorseller"])
         return f'<div class="modul eserler">{ic}</div>'
@@ -297,7 +301,11 @@ def projeler():
         kendi = next(k["gorsel"] for k in bolum if k["sayfa"] == s)
         diger = "".join(kapak(k, yarim=True) for k in bolum if k["sayfa"] not in (s, "contact"))
         baslik = ARAMA_BASLIGI.get(s, p["baslik"])
-        govde = (f'<header class="baslik"><h1>{e(p["baslik"])}</h1><p>{e(p["alt_satir"] or "")}</p></header>\n'
+        giris = p.get("giris")
+        ust = (f'<header class="acilis"><h1>{e(giris["ad"])}<small>{e(giris["ust"])}</small></h1><p class="dev">{e(giris["buyuk"])}</p><p class="lead">{e(giris["lead"])}</p>'
+               f'<div>{"".join(f"<p>{e(x)}</p>" for x in giris["sutunlar"])}</div></header>' if giris
+               else f'<header class="baslik"><h1>{e(p["baslik"])}</h1><p>{e(p["alt_satir"] or "")}</p></header>')
+        govde = (ust + "\n"
                  + "\n".join(modul(m, s) for m in p["moduller"])
                  + f'\n<aside class="diger"><h2 lang="en">You may also like</h2><div>{diger}</div></aside>')
         gs = list(dict.fromkeys(gorseller(p["moduller"])))
