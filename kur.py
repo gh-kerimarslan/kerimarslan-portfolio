@@ -129,6 +129,13 @@ def modul(m, s, kolon=False):
     if t == "izgara":
         ic = "".join(buyut(a, s, "(max-width: 932px) 60vw, 480px", f' style="--o:{GORSEL[a]["w"] / GORSEL[a]["h"]:.4f}"') for a in m["gorseller"])
         return f'<div class="modul izgara">{ic}</div>'
+    if t == "uzay":
+        # Süzülen fotoğraflar: yerler ekran genişliğinin yüzdesi, hareket docs/site.js içinde.
+        ic = "".join(
+            f'<div class="kare" style="--x:{k["x"]};--y:{k["y"]};--w:{k["w"]};--mx:{k["mx"]};--my:{k["my"]};--mw:{k["mw"]};--s:{n % 5};z-index:{round(k["derinlik"] * 10) + 10}" data-d="{k["derinlik"]}" data-b="{k["buyume"]}">'
+            + buyut(k["gorsel"], s, f'(max-width: 932px) {k["mw"]}vw, {round(k["w"] * 1.15)}vw', f' style="aspect-ratio:{GORSEL[k["gorsel"]]["w"]}/{GORSEL[k["gorsel"]]["h"]}"') + "</div>"
+            for n, k in enumerate(m["yer"]))
+        return f'<section class="uzay" style="--boy:{m["boy"]};--mboy:{m["mboy"]}"><div>{ic}</div></section>'
     if t == "eserler":
         ic = "".join(f'<figure>{buyut(a, s, "(max-width: 540px) 44vw, (max-width: 932px) 30vw, 330px")}<figcaption>{e(METIN[a])}</figcaption></figure>' for a in m["gorseller"])
         return f'<div class="modul eserler">{ic}</div>'

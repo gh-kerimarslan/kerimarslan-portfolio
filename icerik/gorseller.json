@@ -3457,5 +3457,92 @@
 1800,
 2182
 ]
+},
+"kerim-arslan-im-production-sonar": {
+"w": 1920,
+"h": 1280,
+"ws": [
+800,
+1920
+]
+},
+"kerim-arslan-im-production-red-monday": {
+"w": 1920,
+"h": 1232,
+"ws": [
+800,
+1920
+]
+},
+"kerim-arslan-im-production-chefs-table": {
+"w": 1920,
+"h": 1280,
+"ws": [
+800,
+1920
+]
+},
+"kerim-arslan-im-production-re-acilis": {
+"w": 1920,
+"h": 1280,
+"ws": [
+800,
+1920
+]
+},
+"kerim-arslan-im-production-zamna-01": {
+"w": 1280,
+"h": 1920,
+"ws": [
+800,
+1280
+]
+},
+"kerim-arslan-im-production-zamna-02": {
+"w": 1280,
+"h": 1920,
+"ws": [
+800,
+1280
+]
+},
+"kerim-arslan-im-production-zamna-03": {
+"w": 1280,
+"h": 1600,
+"ws": [
+800,
+1280
+]
+},
+"kerim-arslan-im-production-zamna-04": {
+"w": 1280,
+"h": 1920,
+"ws": [
+800,
+1280
+]
+},
+"kerim-arslan-im-production-zamna-05": {
+"w": 960,
+"h": 1920,
+"ws": [
+800,
+960
+]
+},
+"kerim-arslan-im-production-sahne-arkasi": {
+"w": 1280,
+"h": 1920,
+"ws": [
+800,
+1280
+]
+},
+"kerim-arslan-im-production-stadyum": {
+"w": 800,
+"h": 1000,
+"ws": [
+800
+]
 }
 }

@@ -63,6 +63,34 @@
     if (gecerli() !== 'all') sec(gecerli());
   }
 
+  // Süzülen fotoğraflar (IM Production): kaydırdıkça her kare derinliğine göre yer değiştirir, büyür ya da küçülür.
+  const uzay = document.querySelector('.uzay');
+  if (uzay && !matchMedia('(prefers-reduced-motion:reduce)').matches) {
+    const taslar = [...uzay.querySelectorAll('.kare')].map(el => ({ el, d: +el.dataset.d, b: +el.dataset.b }));
+    let H, dar, y = scrollY, calisiyor = false, gorunur = false;
+    const olc = () => {
+      H = innerHeight; dar = innerWidth < 933 ? .55 : 1;
+      const ust = uzay.firstElementChild.getBoundingClientRect().top + scrollY;
+      taslar.forEach(t => { t.orta = ust + t.el.offsetTop + t.el.offsetHeight / 2; t.yari = t.el.offsetHeight / 2; });
+    };
+    const ciz = () => {
+      y += (scrollY - y) * .14;
+      const dur = Math.abs(scrollY - y) < .3; if (dur) y = scrollY;
+      for (const t of taslar) {
+        const p = Math.max(-1.3, Math.min(1.3, (y + H / 2 - t.orta) / (H / 2 + t.yari)));
+        if (p === t.p) continue;
+        t.p = p; t.el.style.transform = `translate3d(0,${(-p * t.d * H * .2 * dar).toFixed(1)}px,0) scale(${(1 + p * t.b * (dar < 1 ? .7 : 1)).toFixed(4)})`;
+      }
+      if (dur || !gorunur) calisiyor = false; else requestAnimationFrame(ciz);
+    };
+    const basla = () => { if (!calisiyor && gorunur) { calisiyor = true; requestAnimationFrame(ciz); } };
+    new IntersectionObserver(([g]) => { gorunur = g.isIntersecting; uzay.classList.toggle('canli', gorunur); y = scrollY; basla(); }, { rootMargin: '30% 0px' }).observe(uzay);
+    addEventListener('scroll', basla, { passive: true });
+    addEventListener('resize', () => { olc(); taslar.forEach(t => { t.p = null; }); basla(); });
+    addEventListener('load', () => { olc(); basla(); });
+    olc();
+  }
+
   const kareler = [...document.querySelectorAll('.buyut')];
   if (kareler.length && window.HTMLDialogElement) {
     const kutu = document.createElement('dialog');

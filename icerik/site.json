@@ -164,186 +164,253 @@
    "gorsel_metni": "IM Production, event and concert photograph",
    "moduller": [
     {
-     "tip": "gorsel",
+     "tip": "uzay",
+     "boy": 535.8,
+     "mboy": 1268.3,
      "gorseller": [
-      "kerim-arslan-im-production-01"
-     ],
-     "baglanti": ""
-    },
-    {
-     "tip": "gorsel",
-     "gorseller": [
-      "kerim-arslan-im-production-02"
-     ],
-     "baglanti": ""
-    },
-    {
-     "tip": "gorsel",
-     "gorseller": [
-      "kerim-arslan-im-production-03"
-     ],
-     "baglanti": ""
-    },
-    {
-     "tip": "gorsel",
-     "gorseller": [
-      "kerim-arslan-im-production-04"
-     ],
-     "baglanti": ""
-    },
-    {
-     "tip": "gorsel",
-     "gorseller": [
-      "kerim-arslan-im-production-05"
-     ],
-     "baglanti": ""
-    },
-    {
-     "tip": "gorsel",
-     "gorseller": [
-      "kerim-arslan-im-production-06"
-     ],
-     "baglanti": ""
-    },
-    {
-     "tip": "gorsel",
-     "gorseller": [
-      "kerim-arslan-im-production-07"
-     ],
-     "baglanti": ""
-    },
-    {
-     "tip": "gorsel",
-     "gorseller": [
-      "kerim-arslan-im-production-08"
-     ],
-     "baglanti": ""
-    },
-    {
-     "tip": "gorsel",
-     "gorseller": [
-      "kerim-arslan-im-production-09"
-     ],
-     "baglanti": ""
-    },
-    {
-     "tip": "gorsel",
-     "gorseller": [
-      "kerim-arslan-im-production-10"
-     ],
-     "baglanti": ""
-    },
-    {
-     "tip": "gorsel",
-     "gorseller": [
-      "kerim-arslan-im-production-11"
-     ],
-     "baglanti": ""
-    },
-    {
-     "tip": "gorsel",
-     "gorseller": [
-      "kerim-arslan-im-production-12"
-     ],
-     "baglanti": ""
-    },
-    {
-     "tip": "gorsel",
-     "gorseller": [
-      "kerim-arslan-im-production-13"
-     ],
-     "baglanti": ""
-    },
-    {
-     "tip": "gorsel",
-     "gorseller": [
-      "kerim-arslan-im-production-14"
-     ],
-     "baglanti": ""
-    },
-    {
-     "tip": "gorsel",
-     "gorseller": [
-      "kerim-arslan-im-production-15"
-     ],
-     "baglanti": ""
-    },
-    {
-     "tip": "gorsel",
-     "gorseller": [
-      "kerim-arslan-im-production-16"
-     ],
-     "baglanti": ""
-    },
-    {
-     "tip": "gorsel",
-     "gorseller": [
-      "kerim-arslan-im-production-20"
-     ],
-     "baglanti": ""
-    },
-    {
-     "tip": "gorsel",
-     "gorseller": [
-      "kerim-arslan-im-production-21"
-     ],
-     "baglanti": ""
-    },
-    {
-     "tip": "gorsel",
-     "gorseller": [
-      "kerim-arslan-im-production-23"
-     ],
-     "baglanti": ""
-    },
-    {
-     "tip": "gorsel",
-     "gorseller": [
-      "kerim-arslan-im-production-25"
-     ],
-     "baglanti": ""
-    },
-    {
-     "tip": "gorsel",
-     "gorseller": [
-      "kerim-arslan-im-production-27"
-     ],
-     "baglanti": ""
-    },
-    {
-     "tip": "gorsel",
-     "gorseller": [
-      "kerim-arslan-im-production-30"
-     ],
-     "baglanti": ""
-    },
-    {
-     "tip": "gorsel",
-     "gorseller": [
-      "kerim-arslan-im-production-31"
-     ],
-     "baglanti": ""
-    },
-    {
-     "tip": "gorsel",
-     "gorseller": [
-      "kerim-arslan-im-production-32"
-     ],
-     "baglanti": ""
-    },
-    {
-     "tip": "gorsel",
-     "gorseller": [
-      "kerim-arslan-im-production-33"
-     ],
-     "baglanti": ""
-    },
-    {
-     "tip": "gorsel",
-     "gorseller": [
+      "kerim-arslan-im-production-10",
+      "kerim-arslan-im-production-03",
+      "kerim-arslan-im-production-sonar",
+      "kerim-arslan-im-production-zamna-02",
+      "kerim-arslan-im-production-08",
+      "kerim-arslan-im-production-zamna-01",
+      "kerim-arslan-im-production-stadyum",
+      "kerim-arslan-im-production-05",
+      "kerim-arslan-im-production-09",
+      "kerim-arslan-im-production-zamna-03",
+      "kerim-arslan-im-production-red-monday",
+      "kerim-arslan-im-production-zamna-04",
+      "kerim-arslan-im-production-33",
+      "kerim-arslan-im-production-re-acilis",
+      "kerim-arslan-im-production-sahne-arkasi",
+      "kerim-arslan-im-production-02",
+      "kerim-arslan-im-production-zamna-05",
+      "kerim-arslan-im-production-chefs-table",
+      "kerim-arslan-im-production-04",
       "kerim-arslan-im-production-34"
      ],
-     "baglanti": ""
+     "yer": [
+      {
+       "gorsel": "kerim-arslan-im-production-10",
+       "x": 18,
+       "y": 0.0,
+       "w": 64,
+       "derinlik": -0.5,
+       "buyume": -0.14,
+       "mx": 0,
+       "my": 0,
+       "mw": 100
+      },
+      {
+       "gorsel": "kerim-arslan-im-production-03",
+       "x": 5,
+       "y": 25.0,
+       "w": 21,
+       "derinlik": 0.9,
+       "buyume": 0.3,
+       "mx": 6,
+       "my": 52,
+       "mw": 46
+      },
+      {
+       "gorsel": "kerim-arslan-im-production-sonar",
+       "x": 48,
+       "y": 61.5,
+       "w": 47,
+       "derinlik": -0.2,
+       "buyume": 0.12,
+       "mx": 14,
+       "my": 135.4,
+       "mw": 86
+      },
+      {
+       "gorsel": "kerim-arslan-im-production-zamna-02",
+       "x": 33,
+       "y": 72.5,
+       "w": 18,
+       "derinlik": 0.8,
+       "buyume": -0.26,
+       "mx": 4,
+       "my": 179.4,
+       "mw": 44
+      },
+      {
+       "gorsel": "kerim-arslan-im-production-08",
+       "x": 0,
+       "y": 105.0,
+       "w": 72,
+       "derinlik": -0.6,
+       "buyume": 0.16,
+       "mx": 0,
+       "my": 261.4,
+       "mw": 92
+      },
+      {
+       "gorsel": "kerim-arslan-im-production-zamna-01",
+       "x": 72,
+       "y": 123.0,
+       "w": 20,
+       "derinlik": 1,
+       "buyume": 0.3,
+       "mx": 50,
+       "my": 303.4,
+       "mw": 44
+      },
+      {
+       "gorsel": "kerim-arslan-im-production-stadyum",
+       "x": 11,
+       "y": 159.0,
+       "w": 27,
+       "derinlik": 0.5,
+       "buyume": -0.22,
+       "mx": 6,
+       "my": 387.0,
+       "mw": 62
+      },
+      {
+       "gorsel": "kerim-arslan-im-production-05",
+       "x": 34,
+       "y": 172.0,
+       "w": 48,
+       "derinlik": -0.3,
+       "buyume": 0.18,
+       "mx": 22,
+       "my": 455.0,
+       "mw": 78
+      },
+      {
+       "gorsel": "kerim-arslan-im-production-09",
+       "x": 42,
+       "y": 209.5,
+       "w": 58,
+       "derinlik": -0.6,
+       "buyume": -0.12,
+       "mx": 0,
+       "my": 523.0,
+       "mw": 100
+      },
+      {
+       "gorsel": "kerim-arslan-im-production-zamna-03",
+       "x": 22,
+       "y": 226.5,
+       "w": 23,
+       "derinlik": 0.9,
+       "buyume": 0.28,
+       "mx": 48,
+       "my": 571.0,
+       "mw": 46
+      },
+      {
+       "gorsel": "kerim-arslan-im-production-red-monday",
+       "x": 5,
+       "y": 261.3,
+       "w": 54,
+       "derinlik": -0.2,
+       "buyume": 0.16,
+       "mx": 0,
+       "my": 646.1,
+       "mw": 88
+      },
+      {
+       "gorsel": "kerim-arslan-im-production-zamna-04",
+       "x": 54,
+       "y": 276.3,
+       "w": 19,
+       "derinlik": 0.8,
+       "buyume": -0.24,
+       "mx": 44,
+       "my": 692.1,
+       "mw": 48
+      },
+      {
+       "gorsel": "kerim-arslan-im-production-33",
+       "x": 4,
+       "y": 311.4,
+       "w": 92,
+       "derinlik": -0.5,
+       "buyume": 0.1,
+       "mx": 0,
+       "my": 783.3,
+       "mw": 100
+      },
+      {
+       "gorsel": "kerim-arslan-im-production-re-acilis",
+       "x": 52,
+       "y": 358.2,
+       "w": 40,
+       "derinlik": 0.2,
+       "buyume": -0.16,
+       "mx": 18,
+       "my": 846.1,
+       "mw": 82
+      },
+      {
+       "gorsel": "kerim-arslan-im-production-sahne-arkasi",
+       "x": 35,
+       "y": 368.2,
+       "w": 21,
+       "derinlik": 0.9,
+       "buyume": 0.28,
+       "mx": 4,
+       "my": 888.1,
+       "mw": 48
+      },
+      {
+       "gorsel": "kerim-arslan-im-production-02",
+       "x": 3,
+       "y": 405.2,
+       "w": 50,
+       "derinlik": -0.4,
+       "buyume": 0.16,
+       "mx": 0,
+       "my": 976.1,
+       "mw": 92
+      },
+      {
+       "gorsel": "kerim-arslan-im-production-zamna-05",
+       "x": 48,
+       "y": 418.2,
+       "w": 17,
+       "derinlik": 0.7,
+       "buyume": -0.22,
+       "mx": 46,
+       "my": 1024.1,
+       "mw": 42
+      },
+      {
+       "gorsel": "kerim-arslan-im-production-chefs-table",
+       "x": 46,
+       "y": 457.7,
+       "w": 47,
+       "derinlik": -0.1,
+       "buyume": 0.14,
+       "mx": 8,
+       "my": 1124.1,
+       "mw": 84
+      },
+      {
+       "gorsel": "kerim-arslan-im-production-04",
+       "x": 10,
+       "y": 472.7,
+       "w": 38,
+       "derinlik": 0.4,
+       "buyume": -0.18,
+       "mx": 0,
+       "my": 1170.1,
+       "mw": 70
+      },
+      {
+       "gorsel": "kerim-arslan-im-production-34",
+       "x": 0,
+       "y": 505.1,
+       "w": 100,
+       "derinlik": 0,
+       "buyume": 0.0,
+       "mx": 0,
+       "my": 1237.6,
+       "mw": 100
+      }
+     ]
     }
    ]
   },
@@ -2447,6 +2514,17 @@
   "the-exit-selcuk-pol": "Selçuk Pol, FGN-S",
   "the-exit-afis": "Poster of The Exit, a mixed exhibition, Nelumbo Studios, 4 May to 5 June 2025",
   "the-exit-kapak": "The Exit, Nelumbo Studios, 2025: Kerim Arslan’s photograph Uzaktan Küçük Görünür, a small figure in a giant cave",
-  "kerim-arslan-nelumbo-studios-beyaz-lotus-yiginti-kapak": "White Lotus, Nelumbo Studios, 2021: İsmail Hakkı Bulut, Yığıntı I, wood and plaster. Photograph: Kerim Arslan"
+  "kerim-arslan-nelumbo-studios-beyaz-lotus-yiginti-kapak": "White Lotus, Nelumbo Studios, 2021: İsmail Hakkı Bulut, Yığıntı I, wood and plaster. Photograph: Kerim Arslan",
+  "kerim-arslan-im-production-sonar": "Red Bull at Sónar Istanbul 2026, crowd in front of Zorlu PSM at night",
+  "kerim-arslan-im-production-red-monday": "Red Monday Ankara, courtyard in red and violet light",
+  "kerim-arslan-im-production-chefs-table": "Girişimcilik Vakfı Chef’s Table dinner",
+  "kerim-arslan-im-production-re-acilis": "Opening night of RE-, solo exhibition by Dilara Altınkepçe Arslan at Nelumbo Studios",
+  "kerim-arslan-im-production-zamna-01": "Festivalgoer at Zamna Festival, Life Park Istanbul",
+  "kerim-arslan-im-production-zamna-02": "Laughter in the crowd at Zamna Festival, Life Park Istanbul",
+  "kerim-arslan-im-production-zamna-03": "Raised hands at Zamna Festival, Life Park Istanbul",
+  "kerim-arslan-im-production-zamna-04": "Two people talking in the sun at Zamna Festival, Life Park Istanbul",
+  "kerim-arslan-im-production-zamna-05": "Crowd at Zamna Festival, Life Park Istanbul",
+  "kerim-arslan-im-production-sahne-arkasi": "A woman among scaffolding and screens at an event",
+  "kerim-arslan-im-production-stadyum": "Stadium concert, light beams over a globe stage"
  }
 }

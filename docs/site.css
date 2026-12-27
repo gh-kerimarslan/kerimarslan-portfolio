@@ -114,6 +114,14 @@ h1,h2{font-weight:300;color:var(--baslik);margin:0}
 .metin p{margin:0 0 1em}.metin p:last-child{margin:0}
 .ortala{text-align:center}
 .gorsel img{margin:0 auto}
+/* Süzülen fotoğraflar: karanlık bir boşluğa girilir, yakındakiler hızlı uzaktakiler yavaş geçer. */
+.uzay{position:relative;isolation:isolate;overflow:clip;margin-bottom:60px;padding:calc(14vh + 6vw) 0 calc(20vh + 8vw);background:linear-gradient(var(--zemin),#0b0c0c 46vh,#0b0c0c calc(100% - 50vh),var(--zemin))}
+.uzay>div{position:relative;height:calc(var(--boy)*1vw)}
+.kare{position:absolute;left:calc(var(--x)*1%);top:calc(var(--y)*1vw);width:calc(var(--w)*1%)}
+.kare .buyut{width:100%;background:#1b1c1c;overflow:hidden}.kare img{width:100%;height:100%;object-fit:cover}
+.uzay.canli .kare{will-change:transform}
+.uzay.canli .buyut{animation:suzul calc(9s + var(--s)*1.7s) calc(var(--s)*-2.3s) ease-in-out infinite alternate}
+@keyframes suzul{from{transform:translate3d(-.35vw,.55vw,0) rotate(-.25deg)}to{transform:translate3d(.35vw,-.55vw,0) rotate(.25deg)}}
 .eserler{display:grid;grid-template-columns:repeat(4,1fr);gap:44px 20px;padding-top:50px}
 .eserler figure{margin:0}.eserler figcaption{margin-top:10px;font-size:17px;line-height:23px;color:var(--soluk)}
 .izgara{--satir:260px;display:flex;flex-wrap:wrap;gap:8px}
@@ -201,6 +209,7 @@ html.acik{overflow:hidden}
 .bio,.bio.alt{grid-template-columns:minmax(0,1fr);width:90%;padding-bottom:50px}
 .isler{padding:0 5%;grid-template-columns:1fr;gap:52px}.is.tam figure{max-height:none}.is figure{margin-bottom:14px}
 .roller,.ifade{width:90%;grid-template-columns:minmax(0,1fr)}.roller{gap:48px;padding:20px 0}.ifade{padding:50px 0 10px}.ifade>*,.ifade>h2{grid-column:1;grid-row:auto}.ifade>h2{margin-bottom:22px}
+.uzay>div{height:calc(var(--mboy)*1vw)}.kare{left:calc(var(--mx)*1%);top:calc(var(--my)*1vw);width:calc(var(--mw)*1%)}
 .izgara{--satir:180px}.eserler{grid-template-columns:repeat(3,1fr);gap:34px 16px}.bolum>h2{padding:0 5% 20px;font-size:26px}
 }
 @media (max-width:540px){
