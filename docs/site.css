@@ -51,8 +51,26 @@ h1,h2{font-weight:300;color:var(--baslik);margin:0}
 .karsilama>.selam{color:var(--soluk)}
 .karsilama>.soru{margin-bottom:26px}
 .giris .karsilama i{font-style:normal;animation:harf .8s cubic-bezier(.3,.1,.3,1) backwards}
-/* Cümle tamamlanmadan başka bir şey görünmez. */
-.giris :is(.logo,.ust nav,.sosyal,.menu-ac,.karsilama>div,.isler,.kunye,footer){animation:gel 1.1s var(--giris) backwards}
+.hosgeldin{display:none}
+.giris .hosgeldin{position:fixed;inset:0;z-index:5;display:flex;align-items:center;justify-content:center;pointer-events:none;font-size:clamp(50px,6vw,96px);letter-spacing:.035em;color:var(--baslik);animation:dagil .6s 1.15s both}
+@keyframes dagil{to{opacity:0;filter:blur(12px)}}
+/* Cümle tamamlanınca sayfa ziyaretçinin önünde kurulur: seçenekler, üst başlık, fotoğrafın çerçevesi, fotoğrafın banyodan çıkışı, yazısı. */
+.giris{--ease:cubic-bezier(.2,.7,.2,1)}
+.giris :is(.karsilama button,.ust nav a,.sosyal>*){--n:0;animation:otur .7s calc(var(--giris) + var(--n)*75ms) var(--ease) backwards}
+.giris :is(.karsilama button,.ust nav a,.sosyal>*):nth-child(2){--n:1}
+.giris :is(.karsilama button,.ust nav a,.sosyal>*):nth-child(3){--n:2}
+.giris :is(.karsilama button,.ust nav a,.sosyal>*):nth-child(4){--n:3}
+.giris :is(.karsilama button,.ust nav a,.sosyal>*):nth-child(5){--n:4}
+.giris :is(.karsilama button,.ust nav a,.sosyal>*):nth-child(6){--n:5}
+.giris :is(.karsilama button,.ust nav a,.sosyal>*):nth-child(7){--n:6}
+.giris .logo{animation:acil 1s calc(var(--giris) + 150ms) var(--ease) backwards}
+.giris .menu-ac{animation:gel .8s calc(var(--giris) + 300ms) backwards}
+.giris .is figure{animation:acil 1.1s calc(var(--giris) + 350ms) var(--ease) backwards}
+.giris .is img{animation:banyo 1.7s calc(var(--giris) + 700ms) ease-out backwards}
+.giris :is(.is h2,.is p,.kunye,footer){animation:otur .9s calc(var(--giris) + 1.3s) var(--ease) backwards}
+@keyframes otur{from{opacity:0;transform:translateY(10px)}}
+@keyframes acil{from{clip-path:inset(0 50%)}to{clip-path:inset(0)}}
+@keyframes banyo{from{opacity:0;filter:grayscale(1) contrast(.5) brightness(1.5) blur(14px)}40%{opacity:.75;filter:grayscale(1) contrast(.75) brightness(1.2) blur(5px)}}
 /* Ana sayfada üst başlık, fare gelene kadar geri planda durur. */
 @media (hover:hover) and (min-width:933px){
 :root:has(.karsilama) .ust :is(.logo,nav,.sosyal){opacity:.38;transition:opacity .5s}

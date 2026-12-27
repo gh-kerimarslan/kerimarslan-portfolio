@@ -38,7 +38,7 @@
       kutu.classList.add('gidiyor'); setTimeout(() => kutu.remove(), 700);
     };
     setTimeout(git, 7000);
-  }, 4000);
+  }, 6500);
 
   // Ana sayfa: gelenin ilgisine göre işler (selam kur.py içinde).
   const isler = [...document.querySelectorAll('.is')];

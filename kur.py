@@ -68,16 +68,17 @@ SECIM = [("all", "Everything", "", "", ""),
          ("documentary", "Documentary", "Long roads, patient light. If there is a place that should be seen, let us talk.", "contact", "Write to Kerim"),
          ("art", "Art", "Exhibitions and series. Signed prints are available from Nelumbo Studios.", "https://nelumbostudios.com/collections/kerim-arslan", "See the works"),
          ("curating", "Curating", "Exhibitions made with artists, one question at a time.", "art#curating", "See them all")]
-# Selam ziyaretçinin saatine göre değişir; harfler oturumda bir kez silikten belirir. Sayfanın kalanı cümle bitince gelir; kaydıran ya da tıklayan beklemez. Sayfanın içinde durur ki yazı önce görünüp sonra kaybolmasın.
+# Selam ziyaretçinin saatine göre değişir; harfler oturumda bir kez silikten belirir. Sıra: Welcome, selam ve soru, sonra sayfa parça parça kurulur (site.css, .giris); kaydıran ya da tıklayan beklemez. Sayfanın içinde durur ki yazı önce görünüp sonra kaybolmasın.
 SELAM = """<script>(k=>{const s=new Date().getHours(),[a,b]=k.querySelectorAll("p");
 a.textContent=(s<5||s>=22?"It\u2019s late.":s<12?"Good morning.":s<18?"Good afternoon.":"Good evening.")+" I\u2019m\u00a0glad\u00a0you\u00a0came.";
 let ilk=true;try{ilk=!sessionStorage.selam;sessionStorage.selam=1}catch{}
 if(!ilk||matchMedia("(prefers-reduced-motion:reduce)").matches)return;
-let ms=120;for(const p of[a,b]){const y=p.textContent,o=document.createElement("span"),g=document.createElement("span");
-o.className="gec";o.textContent=y;g.setAttribute("aria-hidden","true");
-for(const h of y){const i=document.createElement("i");i.textContent=h;i.style.animationDelay=ms+"ms";g.append(i);ms+=h==="."?110:h===" "?24:18}
-p.replaceChildren(o,g);ms+=60}
-const d=document.documentElement;d.style.setProperty("--giris",ms+450+"ms");d.classList.add("giris");
+const yaz=(y,ms,ara)=>{const g=document.createElement("span");g.setAttribute("aria-hidden","true");
+for(const h of y){const i=document.createElement("i");i.textContent=h;i.style.animationDelay=ms+"ms";g.append(i);ms+=h==="."?ara*6:ara}return[g,ms]};
+const w=yaz("Welcome.",150,60)[0];w.className="hosgeldin";k.append(w);
+let ms=1450;for(const p of[a,b]){const o=document.createElement("span"),[g,son]=yaz(p.textContent,ms,18);
+o.className="gec";o.textContent=p.textContent;p.replaceChildren(o,g);ms=son+60}
+const d=document.documentElement;d.style.setProperty("--giris",ms+400+"ms");d.classList.add("giris");
 const gec=()=>d.classList.remove("giris");for(const o of["wheel","touchmove","pointerdown","keydown"])addEventListener(o,gec,{once:true,passive:true})})(document.currentScript.parentNode)</script>"""
 WEB = {"@type": "WebSite", "@id": SITE + "/#site", "url": SITE + "/", "name": "Kerim Arslan", "inLanguage": ["en", "tr"], "publisher": BEN}
 e = html.escape
