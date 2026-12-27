@@ -2133,6 +2133,15 @@
      "tanim": "150 ancient trees in 74 cities of Türkiye, photographed for the Ministry of Environment, Urbanisation and Climate Change."
     },
     {
+     "sayfa": "the-exit",
+     "gorsel": "the-exit-kapak",
+     "baslik": "The Exit",
+     "tur": "curating",
+     "ad": "Curated exhibition",
+     "tanim": "Twelve artists walk out of Plato’s cave.",
+     "konum": "50% 85%"
+    },
+    {
      "sayfa": "alamet-the-omen",
      "gorsel": "kerim-arslan-alamet-the-omen-kapak",
      "baslik": "Alamet / The Omen",
@@ -2149,30 +2158,12 @@
      "tanim": "Nature photographs and films made with the Galaxy S23 Ultra."
     },
     {
-     "sayfa": "bjk-seref-turu",
-     "gorsel": "kerim-arslan-bjk-seref-turu-kapak",
-     "baslik": "Beşiktaş JK",
-     "tur": "brands",
-     "ad": "Advertising and film",
-     "tanim": "Tour of Honour: photographs and films for the football club."
-    },
-    {
-     "sayfa": "the-exit",
-     "gorsel": "the-exit-kapak",
-     "baslik": "The Exit",
-     "tur": "curating",
-     "ad": "Curated exhibition",
-     "tanim": "Twelve artists walk out of Plato’s cave.",
-     "konum": "bottom"
-    },
-    {
-     "sayfa": "curator-of-nelumbo-studios-kopyasi",
-     "gorsel": "kerim-arslan-nelumbo-studios-kurator-kapak",
-     "baslik": "Trying to Re-Connect",
-     "tur": "curating",
-     "ad": "Curated exhibition",
-     "tanim": "A group exhibition at Nelumbo Studios about finding the way back to one another.",
-     "gizli": true
+     "sayfa": "rolex",
+     "gorsel": "kerim-arslan-rolex-kapak",
+     "baslik": "Rolex",
+     "tur": "studio",
+     "ad": "Private collection",
+     "tanim": "Watches, set among the things they live with."
     },
     {
      "sayfa": "red-bull",
@@ -2184,12 +2175,12 @@
      "tam": true
     },
     {
-     "sayfa": "puma-advertising",
-     "gorsel": "kerim-arslan-puma-advertising-kapak",
-     "baslik": "Puma",
-     "tur": "brands",
-     "ad": "Advertising",
-     "tanim": "Basketball themed advertising photographs."
+     "sayfa": "macka-sanat-galerisi-gonul-nuhoglu",
+     "gorsel": "kerim-arslan-macka-sanat-galerisi-gonul-nuhoglu-kapak",
+     "baslik": "Maçka Sanat Galerisi | Gönül Nuhoğlu",
+     "tur": "studio",
+     "ad": "Artwork",
+     "tanim": "Works by Gönül Nuhoğlu, photographed in the gallery."
     },
     {
      "sayfa": "beyaz-lotus",
@@ -2198,6 +2189,22 @@
      "tur": "curating",
      "ad": "Curated exhibition",
      "tanim": "The opening exhibition of Nelumbo Studios, on the theme of rebirth."
+    },
+    {
+     "sayfa": "bjk-seref-turu",
+     "gorsel": "kerim-arslan-bjk-seref-turu-kapak",
+     "baslik": "Beşiktaş JK",
+     "tur": "brands",
+     "ad": "Advertising and film",
+     "tanim": "Tour of Honour: photographs and films for the football club."
+    },
+    {
+     "sayfa": "puma-advertising",
+     "gorsel": "kerim-arslan-puma-advertising-kapak",
+     "baslik": "Puma",
+     "tur": "brands",
+     "ad": "Advertising",
+     "tanim": "Basketball themed advertising photographs."
     },
     {
      "sayfa": "selected-works-from-imphoto",
@@ -2216,12 +2223,22 @@
      "tanim": "Mist and mountains on the Black Sea."
     },
     {
+     "sayfa": "curator-of-nelumbo-studios-kopyasi",
+     "gorsel": "kerim-arslan-nelumbo-studios-kurator-kapak",
+     "baslik": "Trying to Re-Connect",
+     "tur": "curating",
+     "ad": "Curated exhibition",
+     "tanim": "A group exhibition at Nelumbo Studios about finding the way back to one another.",
+     "gizli": true
+    },
+    {
      "sayfa": "magaralar-turkiyenin-gizli-hazineleri",
      "gorsel": "kerim-arslan-magaralar-kapak",
      "baslik": "Caves",
      "tur": "documentary",
      "ad": "Documentary",
-     "tanim": "The same journey, underground: the hidden treasures of Türkiye."
+     "tanim": "The same journey, underground: the hidden treasures of Türkiye.",
+     "gizli": true
     },
     {
      "sayfa": "adidas-sezon-kampi-2018",
@@ -2229,7 +2246,8 @@
      "baslik": "Adidas",
      "tur": "brands",
      "ad": "Event and film",
-     "tanim": "Photographs and film from the Season Camp."
+     "tanim": "Photographs and film from the Season Camp.",
+     "gizli": true
     },
     {
      "sayfa": "headshoulders-advertising",
@@ -2283,6 +2301,51 @@
      "tur": "art",
      "ad": "Project and magazine",
      "tanim": "On the threshold between childhood and adulthood.",
+     "gizli": true
+    },
+    {
+     "sayfa": "patek-philippe",
+     "gorsel": "kerim-arslan-patek-philippe-kapak",
+     "baslik": "Patek Philippe",
+     "tur": "studio",
+     "ad": "Private collection",
+     "tanim": "Calatrava, Perpetual Calendar Chronograph and Aquanaut, seen up close.",
+     "gizli": true
+    },
+    {
+     "sayfa": "milimetric",
+     "gorsel": "kerim-arslan-milimetric-kapak",
+     "baslik": "Milimetric",
+     "tur": "studio",
+     "ad": "Product",
+     "tanim": "Tuxedos, down to the stitch.",
+     "gizli": true
+    },
+    {
+     "sayfa": "desk",
+     "gorsel": "kerim-arslan-montblanc-kapak",
+     "baslik": "Montblanc",
+     "tur": "studio",
+     "ad": "Private collection",
+     "tanim": "Fountain pens, at the size of a nib.",
+     "gizli": true
+    },
+    {
+     "sayfa": "pelikan",
+     "gorsel": "kerim-arslan-pelikan-kapak",
+     "baslik": "Pelikan",
+     "tur": "studio",
+     "ad": "Private collection",
+     "tanim": "Fountain pens, at the size of a nib.",
+     "gizli": true
+    },
+    {
+     "sayfa": "nelumbo-studios",
+     "gorsel": "kerim-arslan-nelumbo-studios-kapak",
+     "baslik": "Nelumbo Studios | Arif Çekderi",
+     "tur": "studio",
+     "ad": "Artwork",
+     "tanim": "Chordata Nihil, the sculpture exhibition by Arif Çekderi.",
      "gizli": true
     }
    ]

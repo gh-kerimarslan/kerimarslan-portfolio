@@ -64,6 +64,7 @@ KURATORLUK = [{"@type": "ExhibitionEvent", "name": ad, "url": f"{SITE}/{s}", "st
 # Ana sayfadaki "Where would you like to begin?" seçenekleri; adres sonuna #brands gibi yazılınca doğrudan açılır.
 SECIM = [("all", "Everything", "", "", ""),
          ("brands", "Work for brands", "Campaigns, launches and nights that happen only once.", "contact", "Tell Kerim about yours"),
+         ("studio", "Studio", "Watches, pens, clothing and artworks, photographed slowly and up close.", "studio", "See all studio work"),
          ("documentary", "Documentary", "Long roads, patient light. If there is a place that should be seen, let us talk.", "contact", "Write to Kerim"),
          ("art", "Art", "Exhibitions and series. Signed prints are available from Nelumbo Studios.", "https://nelumbostudios.com/collections/kerim-arslan", "See the works"),
          ("curating", "Curating", "Exhibitions made with artists, one question at a time.", "art#curating", "See them all")]
@@ -170,7 +171,7 @@ def ana_sayfa(kapaklar):
             f'<div class="isler">{"".join(is_karti(k, i) for i, k in enumerate(kapaklar))}</div>'
             '<section class="kunye"><p>Kerim Arslan is a photographic artist and curator based in Istanbul. He founded <a href="selected-works-from-imphoto">IM Production</a>, '
             'co-founded <a href="beyaz-lotus">Nelumbo Studios</a>, and serves on the board of the <a href="https://www.rhmd.org">Painting and Sculpture Museums Association</a>.</p>'
-            '<p class="yollar"><a href="about">About</a><a href="field">All field work</a><a href="contact">Contact</a></p></section>')
+            '<p class="yollar"><a href="studio">All studio work</a><a href="field">All field work</a><a href="about">About</a><a href="contact">Contact</a></p></section>')
 
 
 def pratik(kapaklar):

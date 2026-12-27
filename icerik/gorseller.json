@@ -3009,10 +3009,11 @@
 ]
 },
 "kerim-arslan-f-a-l-l-kapak": {
-"w": 404,
-"h": 227,
+"w": 1800,
+"h": 1012,
 "ws": [
-404
+800,
+1800
 ]
 },
 "kerim-arslan-degerli-cag-kapak": {
@@ -3155,12 +3156,11 @@
 ]
 },
 "kerim-arslan-nelumbo-studios-beyaz-lotus-kapak": {
-"w": 2335,
-"h": 1316,
+"w": 1800,
+"h": 1012,
 "ws": [
 800,
-1800,
-2335
+1800
 ]
 },
 "kerim-arslan-im-production-kapak": {
@@ -3440,11 +3440,12 @@
 ]
 },
 "the-exit-kapak": {
-"w": 1436,
-"h": 808,
+"w": 2448,
+"h": 1632,
 "ws": [
 800,
-1436
+1800,
+2448
 ]
 }
 }
