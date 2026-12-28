@@ -1379,6 +1379,8 @@
       "nelumbo-studios-chordata-nihil-ici",
       "nelumbo-studios-archenode-acilis",
       "nelumbo-studios-archenode-ici",
+      "nelumbo-studios-noise-media-art-acilis",
+      "nelumbo-studios-noise-media-art-ici",
       "nelumbo-studios-araf-acilis",
       "nelumbo-studios-araf-ici",
       "nelumbo-studios-guliz-kayahan-acilis",
@@ -1594,6 +1596,18 @@
        "kareler": [
         "nelumbo-studios-archenode-acilis",
         "nelumbo-studios-archenode-ici"
+       ],
+       "sayfa": ""
+      },
+      {
+       "yil": 2025,
+       "ad": "Noise Media Art",
+       "kim": "Art fair, beyond our own door: Candaş Şişman, Dilara Altınkepçe Arslan",
+       "tarih": "17 – 21 September 2025, Yapı Kredi bomontiada",
+       "kurator": "",
+       "kareler": [
+        "nelumbo-studios-noise-media-art-acilis",
+        "nelumbo-studios-noise-media-art-ici"
        ],
        "sayfa": ""
       },
@@ -3269,6 +3283,8 @@
   "nelumbo-studios-metr-cube-all-stars-acilis": "The opening of metr.cube All Stars seen from across the street, 20 May 2026. Photograph: Kerim Arslan",
   "nelumbo-studios-metr-cube-all-stars-ici": "Visitors at the opening of metr.cube All Stars. Photograph: Kerim Arslan",
   "nelumbo-studios-env-no-26-004-511-acilis": "A crowded street at the opening of ENV.NO.26.004.511, 22 October 2026. Photograph: Kerim Arslan",
-  "nelumbo-studios-env-no-26-004-511-ici": "Dilara Altınkepçe Arslan speaking beside a sculpture at the opening. Photograph: Kerim Arslan"
+  "nelumbo-studios-env-no-26-004-511-ici": "Dilara Altınkepçe Arslan speaking beside a sculpture at the opening. Photograph: Kerim Arslan",
+  "nelumbo-studios-noise-media-art-acilis": "Visitors under the Nelumbo Studios sign at Noise Media Art, Yapı Kredi bomontiada, September 2025. Photograph: Kerim Arslan",
+  "nelumbo-studios-noise-media-art-ici": "SYN-Phon v2 by Candaş Şişman on red screens at Noise Media Art, September 2025. Photograph: Kerim Arslan"
  }
 }
