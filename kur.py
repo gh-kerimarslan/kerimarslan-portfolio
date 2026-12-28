@@ -60,7 +60,7 @@ BEN = {"@id": KISI["@id"]}
 MEKAN = {"@type": "Place", "name": "Nelumbo Studios", "address": "Caferağa, Şevki Bey Sk. 1B, Kadıköy, İstanbul"}
 KURATORLUK = [{"@type": "ExhibitionEvent", "name": ad, "url": f"{SITE}/{s}", "startDate": bas, **({"endDate": son} if son else {}), "location": MEKAN,
                "contributor": {"@type": "Role", "roleName": "Curator", "contributor": BEN}}
-              for s, ad, bas, son in (("the-exit", "The Exit", "2025-05-04", "2025-06-05"), ("curator-of-nelumbo-studios-kopyasi", "Trying to Re-Connect", "2024-03-29", "2024-05-20"), ("beyaz-lotus", "White Lotus", "2021-07-09", "2021-09-09"))]
+              for s, ad, bas, son in (("the-exit", "The Exit", "2025-05-04", "2025-06-05"), ("curator-of-nelumbo-studios-kopyasi", "Trying to Re-Connect", "2024-03-29", "2024-05-20"), ("nelumbo", "White Lotus", "2021-07-09", "2021-09-09"))]
 # Ana sayfadaki "Where would you like to begin?" seçenekleri; adres sonuna #brands gibi yazılınca doğrudan açılır.
 SECIM = [("all", "All", "", "", ""),
          ("brands", "For brands", "Campaigns, films and collaborations, made with the people behind the brand.", "contact", "Tell Kerim about yours"),
@@ -200,7 +200,7 @@ def ana_sayfa(kapaklar):
             f'<div class="not" aria-live="polite">{notlar}</div>{SELAM}</section>'
             f'<div class="isler">{"".join(is_karti(k, i) for i, k in enumerate(kapaklar))}</div>'
             '<section class="kunye"><p>Kerim Arslan is a photographer, artist and curator based in Istanbul. He founded <a href="selected-works-from-imphoto">IM Production</a>, '
-            'co-founded <a href="beyaz-lotus">Nelumbo Studios</a>, and serves on the board of the <a href="https://www.rhmd.org">Painting and Sculpture Museums Association</a>.</p>'
+            'co-founded <a href="nelumbo">Nelumbo Studios</a>, and serves on the board of the <a href="https://www.rhmd.org">Painting and Sculpture Museums Association</a>.</p>'
             '<p class="yollar"><a href="studio">All studio work</a><a href="field">All field work</a><a href="about">About</a><a href="about#contact">Contact</a></p></section>')
 
 
@@ -343,7 +343,7 @@ def projeler():
         }]
         # Küratörlüğünü yaptığı sergilerde eserler başka sanatçıların; sayfa galeri değil sergi olarak anlatılır.
         sergi = next((k for k in KURATORLUK if k["url"] == f"{SITE}/{s}"), None)
-        if sergi and s != "beyaz-lotus":
+        if sergi and s != "nelumbo":
             veri = [{**sergi, "description": p["arama"], "image": f"{SITE}/{dosya(kendi)}", "organizer": {"@type": "Organization", "name": "Nelumbo Studios", "url": "https://nelumbostudios.com"}}]
         if s == "alamet-the-omen":
             veri.append({
@@ -403,6 +403,11 @@ def kur():
     yaz("404", "Page not found | Kerim Arslan", "This page could not be found.",
         '<header class="baslik"><h1>Page not found</h1><p><a href="./">Back to the home page</a></p></header>',
         robots="noindex", taban='\n<base href="/">')
+    # Eski adresler yeni sayfaya gider, daha önce paylaşılmış bağlantılar kırılmasın.
+    for eski, yeni in {"beyaz-lotus": "nelumbo"}.items():
+        (DOCS / f"{eski}.html").write_text(
+            f'<!DOCTYPE html>\n<html lang="en"><meta charset="utf-8"><title>Kerim Arslan</title><link rel="canonical" href="{SITE}/{yeni}">'
+            f'<meta http-equiv="refresh" content="0;url={yeni}"><script>location.replace("{yeni}"+location.hash)</script><a href="{yeni}">Kerim Arslan</a></html>\n')
     bugun = date.today().isoformat()
     satir = "".join(
         f"<url><loc>{SITE}/{s}</loc><lastmod>{bugun}</lastmod>"
