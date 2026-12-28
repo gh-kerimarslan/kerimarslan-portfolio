@@ -3761,14 +3761,6 @@
 1800
 ]
 },
-"nelumbo-studios-re-ici": {
-"w": 2000,
-"h": 1333,
-"ws": [
-800,
-1800
-]
-},
 "nelumbo-studios-represented-acilis": {
 "w": 2400,
 "h": 1600,
@@ -4020,6 +4012,62 @@
 "nelumbo-studios-noise-media-art-ici": {
 "w": 2048,
 "h": 1365,
+"ws": [
+800,
+1800
+]
+},
+"nelumbo-studios-re-gece": {
+"w": 2400,
+"h": 1600,
+"ws": [
+800,
+1800
+]
+},
+"nelumbo-studios-re-golgeler": {
+"w": 1536,
+"h": 1920,
+"ws": [
+800,
+1536
+]
+},
+"nelumbo-studios-re-salon": {
+"w": 2400,
+"h": 1600,
+"ws": [
+800,
+1800
+]
+},
+"nelumbo-studios-araf-atari": {
+"w": 1632,
+"h": 2448,
+"ws": [
+800,
+1632
+]
+},
+"nelumbo-studios-araf-gece": {
+"w": 1632,
+"h": 2448,
+"ws": [
+800,
+1632
+]
+},
+"nelumbo-studios-env-no-26-004-511-spiral": {
+"w": 2400,
+"h": 1600,
+"ws": [
+800,
+1800
+]
+},
+"nelumbo-studios-env-no-26-004-511-cocukluk": {
+"w": 2400,
+"h": 1600,
 "ws": [
 800,
 1800

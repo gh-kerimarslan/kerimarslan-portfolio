@@ -1362,7 +1362,9 @@
       "nelumbo-studios-in-the-presence-of-being-acilis",
       "nelumbo-studios-in-the-presence-of-being-ici",
       "nelumbo-studios-re-acilis",
-      "nelumbo-studios-re-ici",
+      "nelumbo-studios-re-gece",
+      "nelumbo-studios-re-golgeler",
+      "nelumbo-studios-re-salon",
       "nelumbo-studios-represented-acilis",
       "nelumbo-studios-represented-ici",
       "nelumbo-studios-bilge-abur-acilis",
@@ -1383,6 +1385,8 @@
       "nelumbo-studios-noise-media-art-ici",
       "nelumbo-studios-araf-acilis",
       "nelumbo-studios-araf-ici",
+      "nelumbo-studios-araf-atari",
+      "nelumbo-studios-araf-gece",
       "nelumbo-studios-guliz-kayahan-acilis",
       "nelumbo-studios-guliz-kayahan-ici",
       "nelumbo-studios-eren-kenar-acilis",
@@ -1394,7 +1398,9 @@
       "nelumbo-studios-metr-cube-all-stars-acilis",
       "nelumbo-studios-metr-cube-all-stars-ici",
       "nelumbo-studios-env-no-26-004-511-acilis",
-      "nelumbo-studios-env-no-26-004-511-ici"
+      "nelumbo-studios-env-no-26-004-511-ici",
+      "nelumbo-studios-env-no-26-004-511-spiral",
+      "nelumbo-studios-env-no-26-004-511-cocukluk"
      ],
      "sergiler": [
       {
@@ -1499,7 +1505,9 @@
        "kurator": "Nil Nuhoğlu",
        "kareler": [
         "nelumbo-studios-re-acilis",
-        "nelumbo-studios-re-ici"
+        "nelumbo-studios-re-gece",
+        "nelumbo-studios-re-golgeler",
+        "nelumbo-studios-re-salon"
        ],
        "sayfa": ""
       },
@@ -1619,7 +1627,9 @@
        "kurator": "Yasemin Green",
        "kareler": [
         "nelumbo-studios-araf-acilis",
-        "nelumbo-studios-araf-ici"
+        "nelumbo-studios-araf-ici",
+        "nelumbo-studios-araf-atari",
+        "nelumbo-studios-araf-gece"
        ],
        "sayfa": ""
       },
@@ -1691,7 +1701,9 @@
        "kurator": "",
        "kareler": [
         "nelumbo-studios-env-no-26-004-511-acilis",
-        "nelumbo-studios-env-no-26-004-511-ici"
+        "nelumbo-studios-env-no-26-004-511-ici",
+        "nelumbo-studios-env-no-26-004-511-spiral",
+        "nelumbo-studios-env-no-26-004-511-cocukluk"
        ],
        "sayfa": ""
       }
@@ -3253,7 +3265,6 @@
   "nelumbo-studios-in-the-presence-of-being-acilis": "The opening of In the Presence of Being seen from across the street, 6 October 2024. Photograph: Kerim Arslan",
   "nelumbo-studios-in-the-presence-of-being-ici": "Visitors among the works of the Ali Özbatur collection. Photograph: Kerim Arslan",
   "nelumbo-studios-re-acilis": "The opening of RE- seen from across the street, November 2024. Photograph: Kerim Arslan",
-  "nelumbo-studios-re-ici": "Dilara Altınkepçe Arslan’s drawings and visitors at the opening of RE-. Photograph: Kerim Arslan",
   "nelumbo-studios-represented-acilis": "Night at the door of Nelumbo Studios, opening of RePresented, 28 December 2024. Photograph: Kerim Arslan",
   "nelumbo-studios-represented-ici": "Two visitors in front of works at the opening of RePresented. Photograph: Kerim Arslan",
   "nelumbo-studios-bilge-abur-acilis": "The opening of Bilge Abur’s exhibition seen from across the street, 13 February 2025. Photograph: Kerim Arslan",
@@ -3285,6 +3296,13 @@
   "nelumbo-studios-env-no-26-004-511-acilis": "A crowded street at the opening of ENV.NO.26.004.511, 22 October 2026. Photograph: Kerim Arslan",
   "nelumbo-studios-env-no-26-004-511-ici": "Dilara Altınkepçe Arslan speaking beside a sculpture at the opening. Photograph: Kerim Arslan",
   "nelumbo-studios-noise-media-art-acilis": "Visitors under the Nelumbo Studios sign at Noise Media Art, Yapı Kredi bomontiada, September 2025. Photograph: Kerim Arslan",
-  "nelumbo-studios-noise-media-art-ici": "SYN-Phon v2 by Candaş Şişman on red screens at Noise Media Art, September 2025. Photograph: Kerim Arslan"
+  "nelumbo-studios-noise-media-art-ici": "SYN-Phon v2 by Candaş Şişman on red screens at Noise Media Art, September 2025. Photograph: Kerim Arslan",
+  "nelumbo-studios-re-gece": "The green sign of Nelumbo Studios above the crowd on the evening of RE-, November 2024. Photograph: Kerim Arslan",
+  "nelumbo-studios-re-golgeler": "Figures by Dilara Altınkepçe Arslan and their shadows on the wall, RE-, 2024. Photograph: Kerim Arslan",
+  "nelumbo-studios-re-salon": "A visitor in thought beside a hanging work at RE-, November 2024. Photograph: Kerim Arslan",
+  "nelumbo-studios-araf-atari": "The Araf arcade machine by Çağrı Dizdar, December 2025. Photograph: Kerim Arslan",
+  "nelumbo-studios-araf-gece": "Conversations under the sign of Nelumbo Studios on the evening of Araf, 11 December 2025. Photograph: Kerim Arslan",
+  "nelumbo-studios-env-no-26-004-511-spiral": "A visitor in front of a spiral drawing by Dilara Altınkepçe Arslan, October 2026. Photograph: Kerim Arslan",
+  "nelumbo-studios-env-no-26-004-511-cocukluk": "The childhood drawings in ENV.NO.26.004.511, October 2026. Photograph: Kerim Arslan"
  }
 }

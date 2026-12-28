@@ -144,10 +144,10 @@ def modul(m, s, kolon=False):
     if t == "duvar":
         # Sergi duvarı: bilgisayarda aşağı kaydırdıkça sağa yürünür (docs/site.js), telefonda alt alta. İlk kare hep kapı, ikincisi içerisi.
         def sergi(n, x):
-            kareler = "".join(buyut(a, s, f'(max-width: 932px) {("100vw", "62vw")[i]}, {("80vh", "46vh")[i]}', f' style="--o:{GORSEL[a]["w"] / GORSEL[a]["h"]:.4f}"') for i, a in enumerate(x["kareler"]))
+            kareler = "".join(buyut(a, s, f'(max-width: 932px) {("100vw", "62vw")[i > 0]}, {("80vh", "46vh")[i > 0]}', f' style="--o:{GORSEL[a]["w"] / GORSEL[a]["h"]:.4f}"') for i, a in enumerate(x["kareler"]))
             ad = f'<a href="{x["sayfa"]}">{e(x["ad"])}</a>' if x["sayfa"] else e(x["ad"])
             kur = f'<p>Curated by {e(x["kurator"])}</p>' if x["kurator"] else ""
-            return f'<article class="sergi{" alt" if n % 2 else ""}">{kareler}<div class="etiket"><h3>{ad}</h3><p>{e(x["kim"])}</p><p>{e(x["tarih"])}</p>{kur}</div></article>'
+            return f'<article class="sergi{" alt" if n % 2 else ""}{" cok" if len(x["kareler"]) > 2 else ""}">{kareler}<div class="etiket"><h3>{ad}</h3><p>{e(x["kim"])}</p><p>{e(x["tarih"])}</p>{kur}</div></article>'
         ic, yil = "", None
         for n, x in enumerate(m["sergiler"]):
             if x["yil"] != yil:
