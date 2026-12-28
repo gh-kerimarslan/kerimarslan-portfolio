@@ -264,7 +264,7 @@ ESLER = f'\n<link rel="alternate" hreflang="en" href="{SITE}/about">\n<link rel=
 
 
 def turkce():
-    yaz("tr", "Kerim Arslan | Fotoğrafçı, sanatçı, küratör", "Kerim Arslan, İstanbul’da yaşayan fotoğrafçı, sanatçı ve küratör. IM Production ve Nelumbo Studios’un kurucularından. Biyografi, sanatçı beyanı, sergiler, Alamet.",
+    yaz("tr", "Kerim Arslan | Fotoğrafçı, sanatçı, küratör", "Kerim Arslan, İstanbul’da yaşayan fotoğrafçı, sanatçı ve küratör. IM Production’ın kurucusu, Nelumbo Studios’un kurucu ortağı. Biyografi, sanatçı beyanı, sergiler, Alamet.",
         TURKCE, "about", veri=[{"@type": "ProfilePage", "url": SITE + "/tr", "inLanguage": "tr", "description": KIMLIK, "mainEntity": BEN}], dil="tr", esler=ESLER)
     return "tr", []
 
