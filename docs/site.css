@@ -142,6 +142,22 @@ h1,h2{font-weight:300;color:var(--baslik);margin:0}
 .uzay.canli .kare{will-change:transform}
 .uzay.canli .buyut{animation:suzul calc(9s + var(--s)*1.7s) calc(var(--s)*-2.3s) ease-in-out infinite alternate}
 @keyframes suzul{from{transform:translate3d(-.35vw,.55vw,0) rotate(-.25deg)}to{transform:translate3d(.35vw,-.55vw,0) rotate(.25deg)}}
+/* sergi duvarı (Nelumbo): kapı hep aynı yükseklikte asılı */
+.duvar{--b:calc(100vh - 160px);position:relative;margin-bottom:60px}
+.oda{position:sticky;top:160px;height:var(--b);min-height:480px;overflow:hidden;display:flex;flex-direction:column}
+.serit{flex:1;display:flex;width:max-content;min-height:0;padding:0 8vw 0 max(4vw,50vw - 1000px)}
+.duvar:not(.yatay) .oda{overflow-x:auto}
+.serit>header{width:min(34vw,560px);margin-right:7vw;padding-top:calc(var(--b)*.05)}
+.serit>header h2{font-size:clamp(34px,3.6vw,64px);line-height:1.1;font-weight:250;text-wrap:balance}
+.serit>header p{margin:28px 0 0;max-width:34ch;text-wrap:pretty}
+.yil{align-self:flex-start;margin:calc(var(--b)*.05) 5vw 0 0;font-size:calc(var(--b)*.2);line-height:.8;font-weight:200;color:var(--soluk);letter-spacing:-.02em}
+.sergi{display:grid;grid-template-columns:auto auto;grid-template-rows:calc(var(--b)*.56) auto;gap:22px 26px;margin-right:8.5vw;padding-top:calc(var(--b)*.05);align-items:start;align-content:start}
+.sergi .buyut{margin:0;height:100%;aspect-ratio:var(--o);max-width:none}.sergi .buyut+.buyut{height:58%;align-self:end}.sergi.alt .buyut+.buyut{align-self:start}
+.sergi img{width:100%;height:100%;object-fit:cover}
+.etiket{grid-row:2;grid-column:1/-1;width:0;min-width:100%;font-size:16px;line-height:22px;color:var(--soluk)}
+.etiket h3{margin:0 0 4px;font-weight:400;font-size:21px;line-height:27px;color:var(--baslik)}.etiket h3 a{color:inherit}.etiket p{margin:0;max-width:64ch}
+.yillar{flex:none;display:flex;gap:30px;padding:0 max(4vw,50vw - 1000px) 26px;font-size:16px;line-height:24px}
+.yillar a{color:var(--soluk);text-decoration:none;padding:4px 0;border-bottom:1px solid transparent;transition:color .3s,border-color .3s}.yillar a:hover,.yillar .su-an{color:var(--baslik)}.yillar .su-an{border-color:currentColor}
 .eserler{display:grid;grid-template-columns:repeat(4,1fr);gap:44px 20px;padding-top:50px}
 .eserler figure{margin:0}.eserler figcaption{margin-top:10px;font-size:17px;line-height:23px;color:var(--soluk)}
 .izgara{--satir:260px;display:flex;flex-wrap:wrap;gap:8px}
@@ -231,6 +247,7 @@ html.acik{overflow:hidden}
 .isler{padding:0 5%;grid-template-columns:1fr;gap:52px}.is.tam figure{max-height:none}.is figure{margin-bottom:14px}
 .roller,.ifade{width:90%;grid-template-columns:minmax(0,1fr)}.roller{gap:48px;padding:20px 0}.ifade{padding:50px 0 10px}.ifade>*,.ifade>h2{grid-column:1;grid-row:auto}.ifade>h2{margin-bottom:22px}
 .sahne{--h:125vw;height:calc(var(--h) - 2vw)}.sahne p{font-size:14.6vw;bottom:calc(var(--h)*.838)}
+.duvar,.duvar:not(.yatay) .oda{overflow:visible}.oda{position:static;height:auto;min-height:0;display:block}.serit{display:block;width:auto;padding:0}.serit>header{width:auto;margin:0 0 56px;padding:0 5%}.yil{margin:0 0 26px;padding:0 5%;font-size:76px}.sergi{display:block;margin:0 0 76px;padding:0}.sergi .buyut{width:100%;height:auto}.sergi .buyut+.buyut{width:62%;height:auto;margin:8px 0 0 auto}.sergi.alt .buyut+.buyut{margin-left:0}.etiket{width:auto;min-width:0;padding:14px 5% 0}.yillar{display:none}
 .acilis{width:90%}.acilis div{grid-template-columns:1fr}.uzay>div{height:calc(var(--mboy)*1vw)}.soz{font-size:10.5vw}.soz.kucuk{font-size:8vw}.kart{margin-top:9px}.kart{padding:0 calc(var(--mic)*1vw)}.kare{left:calc(var(--mx)*1%);top:calc(var(--my)*1vw);width:calc(var(--mw)*1%)}
 .izgara{--satir:180px}.eserler{grid-template-columns:repeat(3,1fr);gap:34px 16px}.bolum>h2{padding:0 5% 20px;font-size:26px}
 }

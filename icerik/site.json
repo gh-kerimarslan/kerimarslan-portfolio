@@ -1343,11 +1343,352 @@
   "beyaz-lotus": {
    "menu": "about",
    "baslik": "Co-founder of Nelumbo Studios",
-   "alt_satir": "Nelumbo Studios\n\nFounded in 2020 by Dilara Altınkepçe Arslan and Kerim Arslan, Nelumbo Studios is an artist-led production and exhibition space located in Kadıköy, Istanbul. Nelumbo provides a versatile venue for all kinds of alternative artistic pursuits, especially for emerging artists. The studio offers an interdisciplinary approach through both traditional and new media, including painting, sculpture, photography, music, and installation art.\nEncounters and interactions shape this space, while the artist's perspective and creative process remain at its core. This approach strengthens communication between traditional and contemporary forms of expression, offering viewers a layered narrative. Named after the white lotus flower that blooms in the marsh, Nelumbo embraces conscious practices that do not harm any living being or phenomenon, in accordance with its ethos of respect for life.\nNelumbo Studios continues to operate as an open and flexible space for artistic production, prioritising conceptual thinking. The studio supports and promotes the artists it represents on an international stage while preserving their uniqueness.",
-   "yil": "2021",
-   "arama": "Nelumbo Studios was founded in 2020 by Dilara Altınkepçe Arslan and Kerim Arslan. Its opening exhibition was White Lotus, 2021.",
+   "alt_satir": "Founded in 2020 with Dilara Altınkepçe Arslan.\nAn artist-led exhibition space in Kadıköy, Istanbul.",
+   "yil": "2020",
+   "arama": "Nelumbo Studios, the artist-led exhibition space in Kadıköy, Istanbul, co-founded in 2020 by Dilara Altınkepçe Arslan and Kerim Arslan: twenty-five exhibitions and their opening days.",
    "gorsel_metni": "Opening of White Lotus, Nelumbo Studios, 2021",
    "moduller": [
+    {
+     "tip": "duvar",
+     "baslik": "The same door, twenty‑five exhibitions.",
+     "giris": "At every opening Kerim Arslan crossed the street and photographed the door. The walls changed, the artists changed, the red frame turned green. The people kept coming.",
+     "gorseller": [
+      "nelumbo-studios-the-white-lotus-acilis",
+      "nelumbo-studios-the-white-lotus-ici",
+      "nelumbo-studios-trying-to-re-connect-acilis",
+      "nelumbo-studios-trying-to-re-connect-ici",
+      "kerim-arslan-alamet-sergi-kuslar",
+      "kerim-arslan-alamet-sergi-kurulum",
+      "nelumbo-studios-in-the-presence-of-being-acilis",
+      "nelumbo-studios-in-the-presence-of-being-ici",
+      "nelumbo-studios-re-acilis",
+      "nelumbo-studios-re-ici",
+      "nelumbo-studios-represented-acilis",
+      "nelumbo-studios-represented-ici",
+      "nelumbo-studios-bilge-abur-acilis",
+      "nelumbo-studios-bilge-abur-ici",
+      "nelumbo-studios-buket-gul-acilis",
+      "nelumbo-studios-buket-gul-ici",
+      "nelumbo-studios-aydin-berk-kizilay-acilis",
+      "nelumbo-studios-aydin-berk-kizilay-ici",
+      "nelumbo-studios-fazli-kesgin-acilis",
+      "nelumbo-studios-fazli-kesgin-ici",
+      "nelumbo-studios-the-exit-acilis",
+      "nelumbo-studios-the-exit-ici",
+      "nelumbo-studios-chordata-nihil-acilis",
+      "nelumbo-studios-chordata-nihil-ici",
+      "nelumbo-studios-archenode-acilis",
+      "nelumbo-studios-archenode-ici",
+      "nelumbo-studios-araf-acilis",
+      "nelumbo-studios-araf-ici",
+      "nelumbo-studios-guliz-kayahan-acilis",
+      "nelumbo-studios-guliz-kayahan-ici",
+      "nelumbo-studios-eren-kenar-acilis",
+      "nelumbo-studios-eren-kenar-ici",
+      "nelumbo-studios-kaan-unal-acilis",
+      "nelumbo-studios-kaan-unal-ici",
+      "nelumbo-studios-melek-baydar-acilis",
+      "nelumbo-studios-melek-baydar-ici",
+      "nelumbo-studios-metr-cube-all-stars-acilis",
+      "nelumbo-studios-metr-cube-all-stars-ici",
+      "nelumbo-studios-env-no-26-004-511-acilis",
+      "nelumbo-studios-env-no-26-004-511-ici"
+     ],
+     "sergiler": [
+      {
+       "yil": 2021,
+       "ad": "The White Lotus",
+       "kim": "Uğur Acil, Gülfidan Açıkgöz, Dilara Altınkepçe Arslan, Tamer Aydın, İsmail Hakkı Bulut, Hayal Can Deniz, Süleyman Engin, Selin Ersoy, Tuğçe Güney, Beril İrman, Gizem Malkoç, Uğur Savaş, Mustafa Uysal, Aslıhan Yetiş",
+       "tarih": "9 July – 9 September 2021",
+       "kurator": "Kerim Arslan",
+       "kareler": [
+        "nelumbo-studios-the-white-lotus-acilis",
+        "nelumbo-studios-the-white-lotus-ici"
+       ],
+       "sayfa": ""
+      },
+      {
+       "yil": 2021,
+       "ad": "Embrace Your Shadow(s)",
+       "kim": "Twenty artists, with Kadıköy Mag",
+       "tarih": "19 September – 22 October 2021",
+       "kurator": "Tuna Mitrani",
+       "kareler": [
+        "nelumbo-studios-embrace-your-shadow-s-acilis",
+        "nelumbo-studios-embrace-your-shadow-s-ici"
+       ],
+       "sayfa": ""
+      },
+      {
+       "yil": 2021,
+       "ad": "Filiz Çağın",
+       "kim": "Solo exhibition",
+       "tarih": "November 2021",
+       "kurator": "",
+       "kareler": [
+        "nelumbo-studios-filiz-cagin-acilis"
+       ],
+       "sayfa": ""
+      },
+      {
+       "yil": 2023,
+       "ad": "8+1",
+       "kim": "Buket Gül, Dilara Altınkepçe Arslan, Ece Sera Kaşlıoğlu, Gülbahar Gümüşten Çelik, İdil Heval Güngör, Lale Yılmaz, Melek Baydar, Şule Güzeller",
+       "tarih": "13 – 27 July 2023",
+       "kurator": "",
+       "kareler": [
+        "nelumbo-studios-8-1-acilis",
+        "nelumbo-studios-8-1-ici"
+       ],
+       "sayfa": ""
+      },
+      {
+       "yil": 2024,
+       "ad": "Exsilium",
+       "kim": "Berfin Sude Çevik, Zeynep Naz Çaykara, Hande Erçel, Dilşad Ergün",
+       "tarih": "2 – 8 March 2024",
+       "kurator": "Dilşad Ergün",
+       "kareler": [
+        "nelumbo-studios-exsilium-acilis"
+       ],
+       "sayfa": ""
+      },
+      {
+       "yil": 2024,
+       "ad": "Trying to Re-Connect",
+       "kim": "Onur Alakay, Dilara Altınkepçe Arslan, Kerim Arslan, Arif Çekderi, Hayal Can Deniz, Osman Gültepe, Yasemin Green, Gizem Malkoç, Selçuk Pol, Uğur Savaş",
+       "tarih": "29 March – 20 May 2024",
+       "kurator": "Kerim Arslan",
+       "kareler": [
+        "nelumbo-studios-trying-to-re-connect-acilis",
+        "nelumbo-studios-trying-to-re-connect-ici"
+       ],
+       "sayfa": "curator-of-nelumbo-studios-kopyasi"
+      },
+      {
+       "yil": 2024,
+       "ad": "Alamet / The Omen",
+       "kim": "Kerim Arslan, solo exhibition",
+       "tarih": "2 June – 27 July 2024",
+       "kurator": "Yasemin Green",
+       "kareler": [
+        "kerim-arslan-alamet-sergi-kuslar",
+        "kerim-arslan-alamet-sergi-kurulum"
+       ],
+       "sayfa": "alamet-the-omen"
+      },
+      {
+       "yil": 2024,
+       "ad": "In the Presence of Being",
+       "kim": "Works from the Ali Özbatur collection",
+       "tarih": "6 – 27 October 2024",
+       "kurator": "Nil Nuhoğlu",
+       "kareler": [
+        "nelumbo-studios-in-the-presence-of-being-acilis",
+        "nelumbo-studios-in-the-presence-of-being-ici"
+       ],
+       "sayfa": ""
+      },
+      {
+       "yil": 2024,
+       "ad": "RE-",
+       "kim": "Dilara Altınkepçe Arslan, solo exhibition",
+       "tarih": "14 November – 15 December 2024",
+       "kurator": "Nil Nuhoğlu",
+       "kareler": [
+        "nelumbo-studios-re-acilis",
+        "nelumbo-studios-re-ici"
+       ],
+       "sayfa": ""
+      },
+      {
+       "yil": 2024,
+       "ad": "RePresented",
+       "kim": "Arif Çekderi, Betül Ay, Çağrı Dizdar, Dilara Altınkepçe Arslan, Gizem Malkoç, Hayal Can Deniz, Kerim Arslan, Selçuk Pol, Yasemin Green",
+       "tarih": "28 December 2024 – 28 January 2025",
+       "kurator": "",
+       "kareler": [
+        "nelumbo-studios-represented-acilis",
+        "nelumbo-studios-represented-ici"
+       ],
+       "sayfa": ""
+      },
+      {
+       "yil": 2025,
+       "ad": "The Green Lotus: Bilge Abur",
+       "kim": "Solo exhibition",
+       "tarih": "Opened 13 February 2025",
+       "kurator": "Nil Nuhoğlu",
+       "kareler": [
+        "nelumbo-studios-bilge-abur-acilis",
+        "nelumbo-studios-bilge-abur-ici"
+       ],
+       "sayfa": ""
+      },
+      {
+       "yil": 2025,
+       "ad": "The Green Lotus: Buket Gül",
+       "kim": "Solo exhibition",
+       "tarih": "Opened 27 February 2025",
+       "kurator": "Nil Nuhoğlu",
+       "kareler": [
+        "nelumbo-studios-buket-gul-acilis",
+        "nelumbo-studios-buket-gul-ici"
+       ],
+       "sayfa": ""
+      },
+      {
+       "yil": 2025,
+       "ad": "The Green Lotus: Aydın Berk Kızılay",
+       "kim": "Solo exhibition",
+       "tarih": "Opened 13 March 2025",
+       "kurator": "Nil Nuhoğlu",
+       "kareler": [
+        "nelumbo-studios-aydin-berk-kizilay-acilis",
+        "nelumbo-studios-aydin-berk-kizilay-ici"
+       ],
+       "sayfa": ""
+      },
+      {
+       "yil": 2025,
+       "ad": "The Green Lotus: Fazlı Kesgin",
+       "kim": "Solo exhibition",
+       "tarih": "Opened 10 April 2025",
+       "kurator": "Nil Nuhoğlu",
+       "kareler": [
+        "nelumbo-studios-fazli-kesgin-acilis",
+        "nelumbo-studios-fazli-kesgin-ici"
+       ],
+       "sayfa": ""
+      },
+      {
+       "yil": 2025,
+       "ad": "The Exit",
+       "kim": "Çiğdem Aydın, Betül Ay, Kübra Boy, Çağrı Dizdar, Fatih Helvacı, Fazlı Kesgin, Dilara Altınkepçe Arslan, Kerim Arslan, Sanem Özdemir, Selçuk Pol, Jan Nerses Samurkaş, Derya Yılmaz",
+       "tarih": "4 May – 5 June 2025",
+       "kurator": "Kerim Arslan",
+       "kareler": [
+        "nelumbo-studios-the-exit-acilis",
+        "nelumbo-studios-the-exit-ici"
+       ],
+       "sayfa": "the-exit"
+      },
+      {
+       "yil": 2025,
+       "ad": "Chordata Nihil",
+       "kim": "Arif Çekderi, solo sculpture exhibition",
+       "tarih": "12 June – 27 July 2025",
+       "kurator": "Mahmut Nüvit Doksatlı",
+       "kareler": [
+        "nelumbo-studios-chordata-nihil-acilis",
+        "nelumbo-studios-chordata-nihil-ici"
+       ],
+       "sayfa": ""
+      },
+      {
+       "yil": 2025,
+       "ad": "Archēnode",
+       "kim": "Elvan Asarkaya, solo AR/AI exhibition",
+       "tarih": "11 September – 5 October 2025",
+       "kurator": "Aykut İstanbullu",
+       "kareler": [
+        "nelumbo-studios-archenode-acilis",
+        "nelumbo-studios-archenode-ici"
+       ],
+       "sayfa": ""
+      },
+      {
+       "yil": 2025,
+       "ad": "Araf",
+       "kim": "Çağrı Dizdar, solo exhibition",
+       "tarih": "Opened 11 December 2025",
+       "kurator": "Yasemin Green",
+       "kareler": [
+        "nelumbo-studios-araf-acilis",
+        "nelumbo-studios-araf-ici"
+       ],
+       "sayfa": ""
+      },
+      {
+       "yil": 2026,
+       "ad": "The Green Lotus: Güliz Kayahan",
+       "kim": "Solo exhibition",
+       "tarih": "26 February – 8 March 2026",
+       "kurator": "Nil Nuhoğlu",
+       "kareler": [
+        "nelumbo-studios-guliz-kayahan-acilis",
+        "nelumbo-studios-guliz-kayahan-ici"
+       ],
+       "sayfa": ""
+      },
+      {
+       "yil": 2026,
+       "ad": "The Green Lotus: Eren Kenar",
+       "kim": "Solo exhibition",
+       "tarih": "12 – 29 March 2026",
+       "kurator": "Nil Nuhoğlu",
+       "kareler": [
+        "nelumbo-studios-eren-kenar-acilis",
+        "nelumbo-studios-eren-kenar-ici"
+       ],
+       "sayfa": ""
+      },
+      {
+       "yil": 2026,
+       "ad": "The Green Lotus: Kaan Ünal",
+       "kim": "Solo exhibition",
+       "tarih": "2 – 12 April 2026",
+       "kurator": "Nil Nuhoğlu",
+       "kareler": [
+        "nelumbo-studios-kaan-unal-acilis",
+        "nelumbo-studios-kaan-unal-ici"
+       ],
+       "sayfa": ""
+      },
+      {
+       "yil": 2026,
+       "ad": "The Green Lotus: Melek Baydar",
+       "kim": "Solo exhibition",
+       "tarih": "16 – 26 April 2026",
+       "kurator": "Nil Nuhoğlu",
+       "kareler": [
+        "nelumbo-studios-melek-baydar-acilis",
+        "nelumbo-studios-melek-baydar-ici"
+       ],
+       "sayfa": ""
+      },
+      {
+       "yil": 2026,
+       "ad": "metr.cube All Stars",
+       "kim": "An artist initiative by Ayşegül Yapar and Begüm Çelik",
+       "tarih": "Opened 20 May 2026",
+       "kurator": "",
+       "kareler": [
+        "nelumbo-studios-metr-cube-all-stars-acilis",
+        "nelumbo-studios-metr-cube-all-stars-ici"
+       ],
+       "sayfa": ""
+      },
+      {
+       "yil": 2026,
+       "ad": "ENV.NO.26.004.511",
+       "kim": "Dilara Altınkepçe Arslan, solo exhibition",
+       "tarih": "Opened 22 October 2026",
+       "kurator": "",
+       "kareler": [
+        "nelumbo-studios-env-no-26-004-511-acilis",
+        "nelumbo-studios-env-no-26-004-511-ici"
+       ],
+       "sayfa": ""
+      }
+     ]
+    },
+    {
+     "tip": "metin",
+     "ortala": false,
+     "nelumbo": 1,
+     "html": "<h2>About the space</h2><p>Nelumbo Studios is open to all kinds of alternative artistic pursuits, and to emerging artists above all. It works across traditional and new media: painting, sculpture, photography, music and installation.</p><p>Encounters shape this space, while the artist’s perspective and creative process remain at its core. It takes its name from the white lotus that blooms in the marsh, and embraces conscious practices that do not harm any living being. <a href=\"https://nelumbostudios.com\">nelumbostudios.com</a></p><h2>Where it began: The White Lotus, 2021</h2>"
+    },
     {
      "tip": "kolonlar",
      "hiza": "top",
@@ -2884,6 +3225,50 @@
   "kerim-arslan-im-production-mayan-mavi": "Blue laser beams fanning out over the crowd, Mayan Warrior, Life Park Istanbul, 2024",
   "kerim-arslan-im-production-mayan-dj": "DJ seen from behind, facing the crowd at night, Mayan Warrior, Life Park Istanbul, 2024",
   "kerim-arslan-im-production-elektronica-dj": "DJ at the decks in red light under a neon arch, Electronica Festival, Istanbul, 2024",
-  "kerim-arslan-im-production-elektronica-gunbatimi": "Silhouettes of guests under palm trees at sunset, Electronica Festival, Istanbul, 2024"
+  "kerim-arslan-im-production-elektronica-gunbatimi": "Silhouettes of guests under palm trees at sunset, Electronica Festival, Istanbul, 2024",
+  "nelumbo-studios-the-white-lotus-acilis": "The artists of The White Lotus in front of the red door of Nelumbo Studios, 9 July 2021. Photograph: Kerim Arslan",
+  "nelumbo-studios-the-white-lotus-ici": "Two visitors laughing at the opening of The White Lotus. Photograph: Kerim Arslan",
+  "nelumbo-studios-embrace-your-shadow-s-acilis": "The street outside Nelumbo Studios at the opening of Embrace Your Shadow(s), 2021",
+  "nelumbo-studios-embrace-your-shadow-s-ici": "A blue painted bust in the window during Embrace Your Shadow(s)",
+  "nelumbo-studios-filiz-cagin-acilis": "Portraits in shoe polish by Filiz Çağın on the wall of Nelumbo Studios, 2021",
+  "nelumbo-studios-8-1-acilis": "Visitors filling the street at the opening of 8+1, July 2023",
+  "nelumbo-studios-8-1-ici": "Two visitors in conversation at the opening of 8+1",
+  "nelumbo-studios-exsilium-acilis": "The four artists of the weaving exhibition Exsilium, March 2024",
+  "nelumbo-studios-trying-to-re-connect-acilis": "The windows of Nelumbo Studios during Trying to Re-Connect, spring 2024. Photograph: Kerim Arslan",
+  "nelumbo-studios-trying-to-re-connect-ici": "Words, a sculpture by Osman Gültepe, in the window of Nelumbo Studios. Photograph: Kerim Arslan",
+  "nelumbo-studios-in-the-presence-of-being-acilis": "The opening of In the Presence of Being seen from across the street, 6 October 2024. Photograph: Kerim Arslan",
+  "nelumbo-studios-in-the-presence-of-being-ici": "Visitors among the works of the Ali Özbatur collection. Photograph: Kerim Arslan",
+  "nelumbo-studios-re-acilis": "The opening of RE- seen from across the street, November 2024. Photograph: Kerim Arslan",
+  "nelumbo-studios-re-ici": "Dilara Altınkepçe Arslan’s drawings and visitors at the opening of RE-. Photograph: Kerim Arslan",
+  "nelumbo-studios-represented-acilis": "Night at the door of Nelumbo Studios, opening of RePresented, 28 December 2024. Photograph: Kerim Arslan",
+  "nelumbo-studios-represented-ici": "Two visitors in front of works at the opening of RePresented. Photograph: Kerim Arslan",
+  "nelumbo-studios-bilge-abur-acilis": "The opening of Bilge Abur’s exhibition seen from across the street, 13 February 2025. Photograph: Kerim Arslan",
+  "nelumbo-studios-bilge-abur-ici": "Everyone together at Bilge Abur’s opening. Photograph: Kerim Arslan",
+  "nelumbo-studios-buket-gul-acilis": "The opening of Buket Gül’s exhibition seen from across the street, 27 February 2025. Photograph: Kerim Arslan",
+  "nelumbo-studios-buket-gul-ici": "Visitors in front of Buket Gül’s paintings. Photograph: Kerim Arslan",
+  "nelumbo-studios-aydin-berk-kizilay-acilis": "The opening of Aydın Berk Kızılay’s exhibition seen from across the street, 13 March 2025. Photograph: Kerim Arslan",
+  "nelumbo-studios-aydin-berk-kizilay-ici": "Visitors looking at a painting by Aydın Berk Kızılay. Photograph: Kerim Arslan",
+  "nelumbo-studios-fazli-kesgin-acilis": "The opening of Fazlı Kesgin’s exhibition seen from across the street, 10 April 2025. Photograph: Kerim Arslan",
+  "nelumbo-studios-fazli-kesgin-ici": "Fazlı Kesgin speaking to the visitors at the opening. Photograph: Kerim Arslan",
+  "nelumbo-studios-the-exit-acilis": "The Exit written on the wall of Nelumbo Studios, opening day, May 2025. Photograph: Kerim Arslan",
+  "nelumbo-studios-the-exit-ici": "Two visitors in front of a cave photograph by Kerim Arslan at The Exit. Photograph: Kerim Arslan",
+  "nelumbo-studios-chordata-nihil-acilis": "The opening of Chordata Nihil seen from across the street, June 2025. Photograph: Kerim Arslan",
+  "nelumbo-studios-chordata-nihil-ici": "Arif Çekderi beside the steel sculpture of a chair. Photograph: Kerim Arslan",
+  "nelumbo-studios-archenode-acilis": "The door of Nelumbo Studios at the opening of Archēnode, 11 September 2025. Photograph: Kerim Arslan",
+  "nelumbo-studios-archenode-ici": "Visitors looking at a work by Elvan Asarkaya through a tablet. Photograph: Kerim Arslan",
+  "nelumbo-studios-araf-acilis": "The red room of Araf seen from the street, 11 December 2025. Photograph: Kerim Arslan",
+  "nelumbo-studios-araf-ici": "Two silhouettes in front of a work by Çağrı Dizdar at Araf. Photograph: Kerim Arslan",
+  "nelumbo-studios-guliz-kayahan-acilis": "The opening of Güliz Kayahan’s exhibition, 26 February 2026. Photograph: Kerim Arslan",
+  "nelumbo-studios-guliz-kayahan-ici": "Visitors under the butterflies of Güliz Kayahan’s installation. Photograph: Kerim Arslan",
+  "nelumbo-studios-eren-kenar-acilis": "The opening of Eren Kenar’s exhibition seen from across the street, 12 March 2026. Photograph: Kerim Arslan",
+  "nelumbo-studios-eren-kenar-ici": "Visitors in front of Eren Kenar’s paintings. Photograph: Kerim Arslan",
+  "nelumbo-studios-kaan-unal-acilis": "The opening of Kaan Ünal’s exhibition seen from across the street, 2 April 2026. Photograph: Kerim Arslan",
+  "nelumbo-studios-kaan-unal-ici": "A visitor at the microphone of a sound work by Kaan Ünal. Photograph: Kerim Arslan",
+  "nelumbo-studios-melek-baydar-acilis": "The opening of Melek Baydar’s exhibition seen from across the street, 16 April 2026. Photograph: Kerim Arslan",
+  "nelumbo-studios-melek-baydar-ici": "Two visitors in front of a painting by Melek Baydar. Photograph: Kerim Arslan",
+  "nelumbo-studios-metr-cube-all-stars-acilis": "The opening of metr.cube All Stars seen from across the street, 20 May 2026. Photograph: Kerim Arslan",
+  "nelumbo-studios-metr-cube-all-stars-ici": "Visitors at the opening of metr.cube All Stars. Photograph: Kerim Arslan",
+  "nelumbo-studios-env-no-26-004-511-acilis": "A crowded street at the opening of ENV.NO.26.004.511, 22 October 2026. Photograph: Kerim Arslan",
+  "nelumbo-studios-env-no-26-004-511-ici": "Dilara Altınkepçe Arslan speaking beside a sculpture at the opening. Photograph: Kerim Arslan"
  }
 }

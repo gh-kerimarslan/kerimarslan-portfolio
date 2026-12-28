@@ -106,6 +106,41 @@
     olc();
   }
 
+  // Sergi duvarı (Nelumbo): bilgisayarda sayfa aşağı kaydıkça duvar sağa yürür, yıllar kısa yoldur.
+  const duvar = document.querySelector('.duvar');
+  if (duvar) {
+    const genis = matchMedia('(min-width:933px) and (min-height:600px) and (prefers-reduced-motion:no-preference)');
+    const oda = duvar.firstElementChild, serit = oda.firstElementChild, HIZ = 1.6;
+    const yillar = [...oda.querySelectorAll('.yillar a')].map(a => ({ a, el: document.getElementById(a.hash.slice(1)) }));
+    let yol = 0, x = 0, calisiyor = false;
+    const ust = () => duvar.getBoundingClientRect().top + scrollY - parseFloat(getComputedStyle(oda).top);
+    const yakin = () => serit.querySelectorAll('img[loading=lazy]').forEach(r => {
+      const k = r.getBoundingClientRect(); if (k.left < innerWidth * 2.5 && k.right > -innerWidth && Math.abs(k.top) < innerHeight * 2) r.loading = 'eager';
+    });
+    const ciz = () => {
+      const h = Math.max(0, Math.min(yol, (scrollY - ust()) * HIZ));
+      x += (h - x) * .14; const dur = Math.abs(h - x) < .4; if (dur) x = h;
+      serit.style.transform = `translate3d(${-x.toFixed(1)}px,0,0)`;
+      let son = null; yillar.forEach(y => { if (y.el.offsetLeft - x < innerWidth * .6) son = y; });
+      yillar.forEach(y => y.a.classList.toggle('su-an', y === son && x > 0));
+      yakin();
+      if (dur || !genis.matches) calisiyor = false; else requestAnimationFrame(ciz);
+    };
+    const basla = () => { if (!calisiyor && genis.matches) { calisiyor = true; requestAnimationFrame(ciz); } };
+    const git = sol => scrollTo({ top: ust() + Math.min(yol, Math.max(0, sol)) / HIZ, behavior: 'smooth' });
+    const olc = () => {
+      duvar.classList.toggle('yatay', genis.matches);
+      if (!genis.matches) { duvar.style.height = serit.style.transform = ''; return; }
+      yol = serit.offsetWidth - innerWidth; duvar.style.height = oda.offsetHeight + yol / HIZ + 'px'; basla();
+    };
+    yillar.forEach(y => y.a.addEventListener('click', o => { if (genis.matches) { o.preventDefault(); git(y.el.offsetLeft - innerWidth * .06); } }));
+    duvar.addEventListener('wheel', o => { if (genis.matches && Math.abs(o.deltaX) > Math.abs(o.deltaY)) { o.preventDefault(); scrollBy({ top: o.deltaX / HIZ, behavior: 'instant' }); } }, { passive: false });
+    // Klavyeyle gezerken odağın olduğu sergi görünür kalsın.
+    serit.addEventListener('focusin', o => { oda.scrollLeft = 0; if (genis.matches && o.target.matches(':focus-visible')) git(o.target.closest('.sergi').offsetLeft - innerWidth * .1); });
+    addEventListener('scroll', basla, { passive: true }); addEventListener('resize', olc); addEventListener('load', olc);
+    document.fonts?.ready.then(olc); olc();
+  }
+
   const kareler = [...document.querySelectorAll('.buyut')];
   if (kareler.length && window.HTMLDialogElement) {
     const kutu = document.createElement('dialog');

@@ -60,7 +60,7 @@ BEN = {"@id": KISI["@id"]}
 MEKAN = {"@type": "Place", "name": "Nelumbo Studios", "address": "Caferağa, Şevki Bey Sk. 1B, Kadıköy, İstanbul"}
 KURATORLUK = [{"@type": "ExhibitionEvent", "name": ad, "url": f"{SITE}/{s}", "startDate": bas, **({"endDate": son} if son else {}), "location": MEKAN,
                "contributor": {"@type": "Role", "roleName": "Curator", "contributor": BEN}}
-              for s, ad, bas, son in (("the-exit", "The Exit", "2025-05-04", "2025-06-05"), ("curator-of-nelumbo-studios-kopyasi", "Trying to Re-Connect", "2024", ""), ("beyaz-lotus", "White Lotus", "2021", ""))]
+              for s, ad, bas, son in (("the-exit", "The Exit", "2025-05-04", "2025-06-05"), ("curator-of-nelumbo-studios-kopyasi", "Trying to Re-Connect", "2024-03-29", "2024-05-20"), ("beyaz-lotus", "White Lotus", "2021-07-09", "2021-09-09"))]
 # Ana sayfadaki "Where would you like to begin?" seçenekleri; adres sonuna #brands gibi yazılınca doğrudan açılır.
 SECIM = [("all", "All", "", "", ""),
          ("brands", "For brands", "Campaigns, films and collaborations, made with the people behind the brand.", "contact", "Tell Kerim about yours"),
@@ -141,6 +141,22 @@ def modul(m, s, kolon=False):
             return (f'<div class="kare" style="{yer};--s:{n % 5};z-index:{round(k["derinlik"] * 10) + 10}" data-d="{k["derinlik"]}" data-yon="{k["yon"]}">'
                     + buyut(k["gorsel"], s, f'(max-width: 932px) {k["mw"]}vw, {round(k["w"] * 1.15)}vw', f' style="aspect-ratio:{g["w"]}/{g["h"]}"') + yazi + "</div>")
         return f'<section class="uzay" style="--boy:{m["boy"]};--mboy:{m["mboy"]}"><div>{"".join(kare(n, k) for n, k in enumerate(m["yer"]))}</div></section>'
+    if t == "duvar":
+        # Sergi duvarı: bilgisayarda aşağı kaydırdıkça sağa yürünür (docs/site.js), telefonda alt alta. İlk kare hep kapı, ikincisi içerisi.
+        def sergi(n, x):
+            kareler = "".join(buyut(a, s, f'(max-width: 932px) {("100vw", "62vw")[i]}, {("80vh", "46vh")[i]}', f' style="--o:{GORSEL[a]["w"] / GORSEL[a]["h"]:.4f}"') for i, a in enumerate(x["kareler"]))
+            ad = f'<a href="{x["sayfa"]}">{e(x["ad"])}</a>' if x["sayfa"] else e(x["ad"])
+            kur = f'<p>Curated by {e(x["kurator"])}</p>' if x["kurator"] else ""
+            return f'<article class="sergi{" alt" if n % 2 else ""}">{kareler}<div class="etiket"><h3>{ad}</h3><p>{e(x["kim"])}</p><p>{e(x["tarih"])}</p>{kur}</div></article>'
+        ic, yil = "", None
+        for n, x in enumerate(m["sergiler"]):
+            if x["yil"] != yil:
+                yil = x["yil"]
+                ic += f'<h2 class="yil" id="y{yil}">{yil}</h2>'
+            ic += sergi(n, x)
+        yillar = "".join(f'<a href="#y{y}">{y}</a>' for y in dict.fromkeys(x["yil"] for x in m["sergiler"]))
+        return (f'<section class="duvar"><div class="oda"><div class="serit"><header><h2>{e(m["baslik"])}</h2><p>{e(m["giris"])}</p></header>{ic}</div>'
+                f'<nav class="yillar" aria-label="Years">{yillar}</nav></div></section>')
     if t == "eserler":
         ic = "".join(f'<figure>{buyut(a, s, "(max-width: 540px) 44vw, (max-width: 932px) 30vw, 330px")}<figcaption>{e(METIN[a])}</figcaption></figure>' for a in m["gorseller"])
         return f'<div class="modul eserler">{ic}</div>'
