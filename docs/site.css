@@ -185,6 +185,7 @@ h1,h2{font-weight:300;color:var(--baslik);margin:0}
 .ifade>p:first-of-type{margin-top:0}
 .ifade .posta{font-size:clamp(24px,2.4vw,34px);line-height:1.3}#contact{scroll-margin-top:110px}
 .ifade h3{font-weight:300;font-size:24px;line-height:30px;color:var(--baslik);margin:0}.ifade article+article{margin-top:40px}
+.dinle{display:flex;flex-wrap:wrap;gap:10px}.ifade .dinle,.metin .dinle{margin-top:18px;max-width:none}.dinle a{display:inline-flex;align-items:center;gap:10px;padding:9px 20px 9px 17px;border:1px solid var(--cizgi);border-radius:99px;font-size:17px;line-height:24px;color:var(--koyu);text-decoration:none;transition:border-color .25s}.dinle a:hover{border-color:currentColor}.dinle svg{width:9px;height:11px;fill:none;stroke:currentColor;stroke-linejoin:round}
 .ifade blockquote{margin:0 0 44px}.ifade blockquote:last-child{margin:0}.ifade blockquote p{margin:0;font-size:clamp(21px,1.8vw,27px);line-height:1.38;color:var(--baslik)}
 .ifade footer{padding:10px 0 0;text-align:left;font-size:17px;line-height:24px}
 .iletisim{max-width:620px;margin:0 auto;padding:0 4%}
