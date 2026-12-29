@@ -192,12 +192,29 @@ def is_karti(k, i):
             f'<figure{konum}>{img(k["gorsel"], s, boy, i == 0)}</figure><h2>{e(k["baslik"])}</h2><p class="tur">{e(k["ad"])}, {SAYFA[s]["yil"]}</p><p>{e(k["tanim"])}</p></a>')
 
 
+def akis():
+    """Ana sayfanın filmi: tam ekran kareler, doğrudan geçiş (docs/site.js). Telefonda dik kadraj. İlk kare dışındakiler sırası gelince yüklenir."""
+    def kume(ad):
+        return ", ".join(f"gorsel/{ad}-{w}.webp {w}w" for w in GORSEL[ad]["ws"])
+    def kare(i, k):
+        bolum, ad, sayfa, baslik, alt_yazi, metin = k
+        ad = "kerim-arslan-akis-" + ad
+        son = not bolum
+        yazi = f'<span class="{"soz" if son else "ad"}">{e(baslik)}{"" if son else f"<small>{e(alt_yazi)}</small>"}</span>'
+        return (f'<a href="{sayfa}" data-bolum="{bolum}"{"" if i == 0 else " hidden"}><picture><source media="(max-aspect-ratio:1/1)" srcset="{kume(ad + "-dik")}" sizes="100vw">'
+                f'<img src="gorsel/{ad}-1100.webp" srcset="{kume(ad)}" sizes="100vw" width="1920" height="1080" alt="{e(metin)}" {"fetchpriority=high" if i == 0 else "loading=lazy"} decoding="async"></picture>{yazi}</a>')
+    fiil = "".join(f'<button type="button" data-git="{b}">{b.capitalize()}</button>' for b in ("capturing", "creating", "curating"))
+    return (f'<section class="akis" aria-label="Selected work">{"".join(kare(i, k) for i, k in enumerate(SAYFA["index"]["akis"]))}'
+            f'<div class="fiil">{fiil}<button type="button" class="dur" aria-label="Pause">'
+            '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path class="d" d="M8 5v14M16 5v14" fill="none" stroke="currentColor" stroke-width="1.6"/><path class="o" d="M8 5l11 7-11 7z" fill="currentColor"/></svg></button></div></section>')
+
+
 def ana_sayfa(kapaklar):
     dugme = "".join(f'<button type="button" data-sec="{k}" aria-pressed="{"true" if k == "all" else "false"}">{ad}</button>' for k, ad, *_ in SECIM)
     notlar = "".join(f'<p data-not="{k}" hidden>{e(n)} <a href="{h}">{e(b)}</a></p>' for k, _, n, h, b in SECIM if n)
     return (f'<h1 class="gec">Kerim Arslan, photographer, artist and curator</h1>'
             f'<section class="karsilama"><p class="selam">I’m Kerim Arslan, and I’m glad you came.</p><p class="soru">Where would you like to begin?</p><div role="group" aria-label="Choose what to see">{dugme}</div>'
-            f'<div class="not" aria-live="polite">{notlar}</div>{SELAM}</section>'
+            f'<div class="not" aria-live="polite">{notlar}</div>{SELAM}</section>{akis()}'
             f'<div class="isler">{"".join(is_karti(k, i) for i, k in enumerate(kapaklar))}</div>'
             '<section class="kunye"><p>Kerim Arslan is a photographer, artist and curator based in Istanbul. He founded <a href="selected-works-from-imphoto">IM Production</a>, '
             'co-founded <a href="nelumbo">Nelumbo Studios</a>, and serves on the board of the <a href="https://www.rhmd.org">Painting and Sculpture Museums Association</a>.</p>'

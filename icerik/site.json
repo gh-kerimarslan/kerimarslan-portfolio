@@ -165,12 +165,12 @@
    "moduller": [
     {
      "tip": "uzay",
-     "boy": 1160.6,
-     "mboy": 2676.4,
+     "boy": 1377.4,
+     "mboy": 3133.4,
      "gorseller": [
       "kerim-arslan-im-production-kanye-kirmizi",
       "kerim-arslan-im-production-03",
-      "kerim-arslan-im-production-08",
+      "kerim-arslan-im-production-boris-brejcha-mavi",
       "kerim-arslan-im-production-kanye-dunya",
       "kerim-arslan-im-production-red-monday",
       "kerim-arslan-im-production-33",
@@ -179,21 +179,26 @@
       "kerim-arslan-im-production-zamna-turuncu",
       "kerim-arslan-im-production-05",
       "kerim-arslan-im-production-zamna-sahne",
-      "kerim-arslan-im-production-zamna-dj",
+      "kerim-arslan-im-production-zamna-turkuaz",
       "kerim-arslan-im-production-mayan-kirmizi",
       "kerim-arslan-im-production-mayan-dansci",
       "kerim-arslan-im-production-zamna-02",
       "kerim-arslan-im-production-mayan-dj",
       "kerim-arslan-im-production-mayan-mavi",
-      "kerim-arslan-im-production-10",
-      "kerim-arslan-im-production-elektronica-dj",
+      "kerim-arslan-im-production-boris-brejcha-havai",
+      "kerim-arslan-im-production-electronica-tunel",
+      "kerim-arslan-im-production-electronica-gunes",
+      "kerim-arslan-im-production-istanbul-festival-sahne",
+      "kerim-arslan-im-production-istanbul-festival-dostlar",
+      "kerim-arslan-im-production-bedouin-piramit",
+      "kerim-arslan-im-production-electronica-kemer",
       "kerim-arslan-im-production-sonar",
       "kerim-arslan-im-production-sahne-arkasi",
       "kerim-arslan-im-production-re-acilis",
       "kerim-arslan-im-production-chefs-table",
       "kerim-arslan-im-production-02",
       "kerim-arslan-im-production-04",
-      "kerim-arslan-im-production-32"
+      "kerim-arslan-im-production-bedouin-gunbatimi"
      ],
      "yer": [
       {
@@ -244,21 +249,21 @@
        "mw": 84
       },
       {
-       "gorsel": "kerim-arslan-im-production-08",
-       "x": 26,
+       "gorsel": "kerim-arslan-im-production-boris-brejcha-mavi",
+       "x": 24,
        "y": 78.9,
-       "w": 80,
+       "w": 82,
        "derinlik": -0.5,
        "yon": 1,
        "mx": -4,
        "my": 237.9,
        "mw": 120,
        "kunye": [
-        "Life in Color",
-        "Küçükçiftlik Park, Istanbul"
+        "Boris Brejcha",
+        "Küçükçiftlik Park, Istanbul, 2023"
        ],
        "taraf": "sag",
-       "ic": 16.6,
+       "ic": 16.7,
        "mic": 28.0
       },
       {
@@ -428,7 +433,7 @@
        "mic": 26.1
       },
       {
-       "gorsel": "kerim-arslan-im-production-zamna-dj",
+       "gorsel": "kerim-arslan-im-production-zamna-turkuaz",
        "x": -4,
        "y": 487.4,
        "w": 46,
@@ -536,7 +541,7 @@
        "derinlik": -0.3,
        "yon": 1,
        "mx": -8,
-       "my": 1703.2,
+       "my": 1703.3,
        "mw": 118,
        "kunye": [
         "Mayan Warrior",
@@ -547,50 +552,140 @@
        "mic": 19.9
       },
       {
-       "gorsel": "kerim-arslan-im-production-10",
-       "x": 46,
-       "y": 762.7,
-       "w": 50,
-       "derinlik": 0.7,
+       "gorsel": "kerim-arslan-im-production-boris-brejcha-havai",
+       "x": 58,
+       "y": 758.7,
+       "w": 34,
+       "derinlik": 0.8,
        "yon": -1,
-       "mx": 22,
-       "my": 1796.2,
-       "mw": 76,
+       "mx": 34,
+       "my": 1763.3,
+       "mw": 62,
        "kunye": [
-        "David Guetta",
-        "Küçükçiftlik Park, Istanbul"
+        "Boris Brejcha",
+        "Küçükçiftlik Park, Istanbul, 2023"
        ],
        "taraf": "sag",
-       "ic": 4.5,
-       "mic": 7.8
+       "ic": 0,
+       "mic": 5.1
       },
       {
-       "gorsel": "kerim-arslan-im-production-elektronica-dj",
-       "x": 24,
-       "y": 810.1,
-       "w": 72,
+       "gorsel": "kerim-arslan-im-production-electronica-tunel",
+       "x": 22,
+       "y": 823.7,
+       "w": 76,
        "derinlik": -0.4,
        "yon": 1,
        "mx": -4,
-       "my": 1880.9,
-       "mw": 112,
+       "my": 1890.3,
+       "mw": 116,
        "kunye": [
         "Electronica Festival",
         "Istanbul, 2024"
        ],
        "taraf": "sag",
-       "ic": 6.0,
-       "mic": 19.6
+       "ic": 8.3,
+       "mic": 23.8
+      },
+      {
+       "gorsel": "kerim-arslan-im-production-electronica-gunes",
+       "x": -3,
+       "y": 865.7,
+       "w": 42,
+       "derinlik": 0.8,
+       "yon": -1,
+       "mx": 22,
+       "my": 1978.3,
+       "mw": 76,
+       "kunye": [
+        "Electronica Festival",
+        "Istanbul, 2024"
+       ],
+       "taraf": "sag",
+       "ic": 0,
+       "mic": 7.8
+      },
+      {
+       "gorsel": "kerim-arslan-im-production-istanbul-festival-sahne",
+       "x": -3,
+       "y": 907.7,
+       "w": 88,
+       "derinlik": -0.4,
+       "yon": 1,
+       "mx": -10,
+       "my": 2064.9,
+       "mw": 124,
+       "kunye": [
+        "Istanbul Festival",
+        "2026"
+       ],
+       "taraf": "sol",
+       "ic": 14.2,
+       "mic": 22.2
+      },
+      {
+       "gorsel": "kerim-arslan-im-production-istanbul-festival-dostlar",
+       "x": 70,
+       "y": 947.7,
+       "w": 25,
+       "derinlik": 1,
+       "yon": -1,
+       "mx": 46,
+       "my": 2130.9,
+       "mw": 50,
+       "kunye": [
+        "Istanbul Festival",
+        "2026"
+       ],
+       "taraf": "sag",
+       "ic": 1.8,
+       "mic": 4.5
+      },
+      {
+       "gorsel": "kerim-arslan-im-production-bedouin-piramit",
+       "x": 6,
+       "y": 999.2,
+       "w": 36,
+       "derinlik": 0.6,
+       "yon": 1,
+       "mx": -4,
+       "my": 2241.9,
+       "mw": 72,
+       "kunye": [
+        "Bedouin",
+        "Istanbul, 2024"
+       ],
+       "taraf": "sol",
+       "ic": 1.5,
+       "mic": 13.6
+      },
+      {
+       "gorsel": "kerim-arslan-im-production-electronica-kemer",
+       "x": 46,
+       "y": 1025.2,
+       "w": 52,
+       "derinlik": -0.3,
+       "yon": -1,
+       "mx": 14,
+       "my": 2337.9,
+       "mw": 88,
+       "kunye": [
+        "Electronica Festival",
+        "Istanbul, 2024"
+       ],
+       "taraf": "sag",
+       "ic": 6.6,
+       "mic": 12.4
       },
       {
        "gorsel": "kerim-arslan-im-production-sonar",
        "x": 38,
-       "y": 873.1,
+       "y": 1074.9,
        "w": 66,
        "derinlik": -0.4,
        "yon": 1,
        "mx": -4,
-       "my": 1991.6,
+       "my": 2432.6,
        "mw": 112,
        "kunye": [
         "Sónar Istanbul",
@@ -603,12 +698,12 @@
       {
        "gorsel": "kerim-arslan-im-production-sahne-arkasi",
        "x": 12,
-       "y": 888.1,
+       "y": 1089.9,
        "w": 28,
        "derinlik": 0.9,
        "yon": -1,
        "mx": 2,
-       "my": 2053.6,
+       "my": 2494.6,
        "mw": 46,
        "kunye": [
         "Candan İşcan",
@@ -621,12 +716,12 @@
       {
        "gorsel": "kerim-arslan-im-production-re-acilis",
        "x": 2,
-       "y": 944.1,
+       "y": 1145.9,
        "w": 54,
        "derinlik": -0.2,
        "yon": -1,
        "mx": 4,
-       "my": 2156.6,
+       "my": 2597.6,
        "mw": 100,
        "kunye": [
         "RE-",
@@ -639,12 +734,12 @@
       {
        "gorsel": "kerim-arslan-im-production-chefs-table",
        "x": 50,
-       "y": 969.1,
+       "y": 1170.9,
        "w": 53,
        "derinlik": 0.4,
        "yon": 1,
        "mx": -4,
-       "my": 2242.6,
+       "my": 2683.6,
        "mw": 96,
        "kunye": [
         "Chef’s Table",
@@ -657,23 +752,23 @@
       {
        "yazi": "We see you, we feel the room, and we document the truth of that moment.",
        "x": 6,
-       "y": 991.1,
+       "y": 1192.9,
        "w": 38,
        "boy": 3.6,
        "hiza": "left",
        "mx": 8,
-       "my": 2324.6,
+       "my": 2765.6,
        "mw": 84
       },
       {
        "gorsel": "kerim-arslan-im-production-02",
        "x": 24,
-       "y": 1018.4,
+       "y": 1220.2,
        "w": 68,
        "derinlik": -0.5,
        "yon": 1,
        "mx": -6,
-       "my": 2382.8,
+       "my": 2823.7,
        "mw": 114,
        "kunye": [
         "Dream Theater",
@@ -686,12 +781,12 @@
       {
        "gorsel": "kerim-arslan-im-production-04",
        "x": -3,
-       "y": 1049.4,
+       "y": 1251.2,
        "w": 44,
        "derinlik": 0.7,
        "yon": -1,
        "mx": 28,
-       "my": 2472.8,
+       "my": 2913.7,
        "mw": 78,
        "kunye": [
         "Röyksopp",
@@ -702,32 +797,32 @@
        "mic": 15.9
       },
       {
-       "gorsel": "kerim-arslan-im-production-32",
+       "gorsel": "kerim-arslan-im-production-bedouin-gunbatimi",
        "x": -3,
-       "y": 1093.8,
+       "y": 1295.6,
        "w": 106,
        "derinlik": -0.3,
        "yon": 1,
-       "mx": -10,
-       "my": 2562.8,
-       "mw": 120,
+       "mx": -14,
+       "my": 3003.7,
+       "mw": 130,
        "kunye": [
-        "Küçükçiftlik Park",
-        "Istanbul"
+        "Bedouin",
+        "Istanbul, 2024"
        ],
        "taraf": "sag",
        "ic": 15.4,
-       "mic": 22.0
+       "mic": 28.5
       },
       {
        "yazi": "You create the experience. We make sure it stays with you.",
        "x": 18,
-       "y": 1142.8,
+       "y": 1359.6,
        "w": 64,
        "boy": 5.4,
        "hiza": "center",
        "mx": 6,
-       "my": 2630.8,
+       "my": 3087.7,
        "mw": 88
       }
      ]
@@ -1531,7 +1626,8 @@
        "kurator": "Nil Nuhoğlu",
        "kareler": [
         "nelumbo-studios-bilge-abur-acilis",
-        "nelumbo-studios-bilge-abur-ici"
+        "nelumbo-studios-bilge-abur-ici",
+        "nelumbo-studios-bilge-abur-nese"
        ],
        "sayfa": ""
       },
@@ -1543,7 +1639,8 @@
        "kurator": "Nil Nuhoğlu",
        "kareler": [
         "nelumbo-studios-buket-gul-acilis",
-        "nelumbo-studios-buket-gul-ici"
+        "nelumbo-studios-buket-gul-ici",
+        "nelumbo-studios-buket-gul-nese"
        ],
        "sayfa": ""
       },
@@ -1567,7 +1664,8 @@
        "kurator": "Nil Nuhoğlu",
        "kareler": [
         "nelumbo-studios-fazli-kesgin-acilis",
-        "nelumbo-studios-fazli-kesgin-ici"
+        "nelumbo-studios-fazli-kesgin-ici",
+        "nelumbo-studios-fazli-kesgin-nese"
        ],
        "sayfa": ""
       },
@@ -1641,7 +1739,8 @@
        "kurator": "Nil Nuhoğlu",
        "kareler": [
         "nelumbo-studios-guliz-kayahan-acilis",
-        "nelumbo-studios-guliz-kayahan-ici"
+        "nelumbo-studios-guliz-kayahan-ici",
+        "nelumbo-studios-guliz-kayahan-nese"
        ],
        "sayfa": ""
       },
@@ -1653,7 +1752,8 @@
        "kurator": "Nil Nuhoğlu",
        "kareler": [
         "nelumbo-studios-eren-kenar-acilis",
-        "nelumbo-studios-eren-kenar-ici"
+        "nelumbo-studios-eren-kenar-ici",
+        "nelumbo-studios-eren-kenar-nese"
        ],
        "sayfa": ""
       },
@@ -1665,7 +1765,8 @@
        "kurator": "Nil Nuhoğlu",
        "kareler": [
         "nelumbo-studios-kaan-unal-acilis",
-        "nelumbo-studios-kaan-unal-ici"
+        "nelumbo-studios-kaan-unal-ici",
+        "nelumbo-studios-kaan-unal-nese"
        ],
        "sayfa": ""
       },
@@ -1677,7 +1778,8 @@
        "kurator": "Nil Nuhoğlu",
        "kareler": [
         "nelumbo-studios-melek-baydar-acilis",
-        "nelumbo-studios-melek-baydar-ici"
+        "nelumbo-studios-melek-baydar-ici",
+        "nelumbo-studios-melek-baydar-nese"
        ],
        "sayfa": ""
       },
@@ -2131,7 +2233,7 @@
     },
     {
      "sayfa": "selected-works-from-imphoto",
-     "gorsel": "kerim-arslan-im-production-kapak",
+     "gorsel": "kerim-arslan-im-production-istanbul-festival-sahne",
      "baslik": "Founder of IM Production"
     },
     {
@@ -2978,7 +3080,7 @@
     },
     {
      "sayfa": "selected-works-from-imphoto",
-     "gorsel": "kerim-arslan-im-production-kapak",
+     "gorsel": "kerim-arslan-im-production-istanbul-festival-sahne",
      "baslik": "IM Production",
      "tur": "field",
      "ad": "Concerts, festivals, launches",
@@ -3118,6 +3220,96 @@
      "tanim": "Chordata Nihil, the sculpture exhibition by Arif Çekderi.",
      "gizli": true
     }
+   ],
+   "akis": [
+    [
+     "capturing",
+     "kanye",
+     "selected-works-from-imphoto",
+     "Kanye West",
+     "Istanbul, 2026",
+     "Kanye West concert in red light at the Atatürk Olympic Stadium, Istanbul"
+    ],
+    [
+     "capturing",
+     "brejcha",
+     "selected-works-from-imphoto",
+     "Boris Brejcha",
+     "Istanbul, 2023",
+     "Boris Brejcha on stage at Küçükçiftlik Park, Istanbul"
+    ],
+    [
+     "capturing",
+     "bedouin",
+     "selected-works-from-imphoto",
+     "Bedouin",
+     "Istanbul, 2024",
+     "The crowd at the Bedouin concert, Istanbul"
+    ],
+    [
+     "capturing",
+     "idil",
+     "anit-agaclar-tabiatin-sessiz-taniklari",
+     "Monumental Trees",
+     "74 cities, 150 trees",
+     "Sun through a monumental tree in İdil, Şırnak"
+    ],
+    [
+     "creating",
+     "rolex",
+     "rolex",
+     "Rolex",
+     "Private collection",
+     "Rolex watch on a yellow desk"
+    ],
+    [
+     "creating",
+     "patek",
+     "patek-philippe",
+     "Patek Philippe",
+     "Private collection",
+     "Patek Philippe watch"
+    ],
+    [
+     "creating",
+     "organics",
+     "the-organics-advertising",
+     "The Organics",
+     "by Red Bull",
+     "Friends around a camp fire with a guitar, The Organics by Red Bull"
+    ],
+    [
+     "curating",
+     "lotus",
+     "nelumbo",
+     "The White Lotus",
+     "2021",
+     "White sculpture on a dark red wall, The White Lotus exhibition"
+    ],
+    [
+     "curating",
+     "exit",
+     "the-exit",
+     "The Exit",
+     "2025",
+     "A figure standing in a cave, The Exit exhibition"
+    ],
+    [
+     "curating",
+     "yesil-lotus",
+     "nelumbo",
+     "Nelumbo Studios",
+     "Co-founder, since 2020",
+     "Visitors at an opening of The Green Lotus, Nelumbo Studios"
+    ],
+    [
+     "",
+     "ardic",
+     "about",
+     "Being present.",
+     "",
+     "Ancient juniper under a grey sky"
+    ]
    ]
   },
   "the-exit": {
@@ -3233,15 +3425,11 @@
   "kerim-arslan-im-production-03": "Arch Enemy live in Istanbul, 2014",
   "kerim-arslan-im-production-04": "Röyksopp at Urban Festival, Istanbul, 2012",
   "kerim-arslan-im-production-05": "Annihilator concert at Maslak Arena, Istanbul, 2013",
-  "kerim-arslan-im-production-08": "Life in Color, Küçükçiftlik Park, Istanbul, the crowd under paint and coloured light",
   "kerim-arslan-im-production-09": "Green lasers over the crowd at Küçükçiftlik Park, Istanbul",
-  "kerim-arslan-im-production-10": "David Guetta at Küçükçiftlik Park, Istanbul, fireworks over the stage",
-  "kerim-arslan-im-production-32": "Full concert crowd at dusk, Küçükçiftlik Park, Istanbul",
   "kerim-arslan-im-production-33": "Guests on a boat at sunset on the Bosphorus, Ricoh International meets Ricoh Turkey, Istanbul, 2014",
   "kerim-arslan-im-production-kanye-ay": "A lone figure with open arms on top of a moonlike globe stage. Kanye West concert, Atatürk Olympic Stadium, Istanbul, 2026",
   "kerim-arslan-im-production-kanye-dunya": "A figure in green light on top of a globe stage. Kanye West concert, Atatürk Olympic Stadium, Istanbul, 2026",
   "kerim-arslan-im-production-kanye-kirmizi": "Red fireworks over the globe stage. Kanye West concert, Atatürk Olympic Stadium, Istanbul, 2026",
-  "kerim-arslan-im-production-zamna-dj": "Artist with raised arms in a beam of light. Zamna Festival, Life Park Istanbul, 2026",
   "kerim-arslan-im-production-zamna-lazer": "Red lasers over the crowd in the forest. Zamna Festival, Life Park Istanbul, 2026",
   "kerim-arslan-im-production-zamna-sahne": "Beams of light from the pyramid stage over thousands of phones. Zamna Festival, Life Park Istanbul, 2026",
   "kerim-arslan-im-production-zamna-turuncu": "Forest stage in orange and yellow light. Zamna Festival, Life Park Istanbul, 2026",
@@ -3250,7 +3438,6 @@
   "kerim-arslan-im-production-mayan-dansci": "Performer in a feathered headdress and red dress raising an arm in red light, Mayan Warrior, Life Park Istanbul, 2024",
   "kerim-arslan-im-production-mayan-mavi": "Blue laser beams fanning out over the crowd, Mayan Warrior, Life Park Istanbul, 2024",
   "kerim-arslan-im-production-mayan-dj": "DJ seen from behind, facing the crowd at night, Mayan Warrior, Life Park Istanbul, 2024",
-  "kerim-arslan-im-production-elektronica-dj": "DJ at the decks in red light under a neon arch, Electronica Festival, Istanbul, 2024",
   "kerim-arslan-im-production-elektronica-gunbatimi": "Silhouettes of guests under palm trees at sunset, Electronica Festival, Istanbul, 2024",
   "nelumbo-studios-the-white-lotus-acilis": "The artists of The White Lotus in front of the red door of Nelumbo Studios, 9 July 2021. Photograph: Kerim Arslan",
   "nelumbo-studios-the-white-lotus-ici": "Two visitors laughing at the opening of The White Lotus. Photograph: Kerim Arslan",
@@ -3303,6 +3490,23 @@
   "nelumbo-studios-araf-atari": "The Araf arcade machine by Çağrı Dizdar, December 2025. Photograph: Kerim Arslan",
   "nelumbo-studios-araf-gece": "Conversations under the sign of Nelumbo Studios on the evening of Araf, 11 December 2025. Photograph: Kerim Arslan",
   "nelumbo-studios-env-no-26-004-511-spiral": "A visitor in front of a spiral drawing by Dilara Altınkepçe Arslan, October 2026. Photograph: Kerim Arslan",
-  "nelumbo-studios-env-no-26-004-511-cocukluk": "The childhood drawings in ENV.NO.26.004.511, October 2026. Photograph: Kerim Arslan"
+  "nelumbo-studios-env-no-26-004-511-cocukluk": "The childhood drawings in ENV.NO.26.004.511, October 2026. Photograph: Kerim Arslan",
+  "kerim-arslan-im-production-boris-brejcha-mavi": "Blue light beams over the crowd, Boris Brejcha at Küçükçiftlik Park, Istanbul, 2023",
+  "kerim-arslan-im-production-boris-brejcha-havai": "Fireworks above the stage, Boris Brejcha at Küçükçiftlik Park, Istanbul, 2023",
+  "kerim-arslan-im-production-bedouin-piramit": "A pyramid of light over the crowd, Bedouin in Istanbul, 2024",
+  "kerim-arslan-im-production-bedouin-gunbatimi": "The crowd by the sea at sunset, Bedouin in Istanbul, 2024",
+  "kerim-arslan-im-production-istanbul-festival-sahne": "The main stage lit at dusk, Istanbul Festival, 2026",
+  "kerim-arslan-im-production-istanbul-festival-dostlar": "Two friends dancing above the crowd at golden hour, Istanbul Festival, 2026",
+  "kerim-arslan-im-production-electronica-tunel": "Neon arches and raised hands, Electronica Festival, Istanbul, 2024",
+  "kerim-arslan-im-production-electronica-kemer": "The crowd under the Electronica arch, Electronica Festival, Istanbul, 2024",
+  "kerim-arslan-im-production-electronica-gunes": "Two friends talking in the afternoon sun, Electronica Festival, Istanbul, 2024",
+  "kerim-arslan-im-production-zamna-turkuaz": "Turquoise light over the crowd, Zamna Festival, Life Park Istanbul, 2026",
+  "nelumbo-studios-bilge-abur-nese": "Visitors laughing at the opening of Bilge Abur, The Green Lotus, Nelumbo Studios",
+  "nelumbo-studios-buket-gul-nese": "Two friends with flowers at the opening of Buket Gül, The Green Lotus, Nelumbo Studios",
+  "nelumbo-studios-fazli-kesgin-nese": "Two visitors laughing at the opening of Fazlı Kesgin, The Green Lotus, Nelumbo Studios",
+  "nelumbo-studios-guliz-kayahan-nese": "Two friends talking under paper butterflies at the opening of Güliz Kayahan, The Green Lotus, Nelumbo Studios",
+  "nelumbo-studios-eren-kenar-nese": "A visitor waving through the window at the opening of Eren Kenar, The Green Lotus, Nelumbo Studios",
+  "nelumbo-studios-kaan-unal-nese": "A singer and a friend taking a picture at the opening of Kaan Ünal, The Green Lotus, Nelumbo Studios",
+  "nelumbo-studios-melek-baydar-nese": "Two friends embracing in front of the painting at the opening of Melek Baydar, The Green Lotus, Nelumbo Studios"
  }
 }

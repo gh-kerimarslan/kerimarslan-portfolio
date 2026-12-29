@@ -50,6 +50,7 @@
         i.hidden = !acik.includes(i);
         i.classList.toggle('tam', hepsi ? ilkTam[n] : acik.length % 2 === 1 && i === acik[0]);
       });
+      document.querySelector('.akis').hidden = !hepsi;
       dugmeler.forEach(d => d.setAttribute('aria-pressed', d.dataset.sec === tur));
       document.querySelectorAll('[data-not]').forEach(p => { p.hidden = p.dataset.not !== tur; });
     };
@@ -61,6 +62,38 @@
     }));
     addEventListener('hashchange', () => sec(gecerli()));
     if (gecerli() !== 'all') sec(gecerli());
+  }
+
+  // Ana sayfanın filmi: kareler iki saniyede bir doğrudan geçer; sekme arkadayken, ekranda değilken ya da durdurulunca bekler.
+  const akis = document.querySelector('.akis');
+  if (akis) {
+    const kare = [...akis.querySelectorAll('a')], git = [...akis.querySelectorAll('[data-git]')], dur = akis.querySelector('.dur');
+    let n = 0, saat = 0, gorunur = false, durdu = matchMedia('(prefers-reduced-motion:reduce)').matches;
+    const resim = i => kare[i].querySelector('img');
+    const hazirla = i => { kare[i].hidden = false; resim(i).loading = 'eager'; };
+    const goster = i => {
+      hazirla(i); n = i;
+      kare.forEach((k, j) => { k.classList.toggle('su-an', j === i); k.tabIndex = j === i ? 0 : -1; k.setAttribute('aria-hidden', j !== i); });
+      git.forEach(g => g.setAttribute('aria-pressed', g.dataset.git === kare[i].dataset.bolum));
+      akis.classList.toggle('son', !kare[i].dataset.bolum);
+      if (!durdu) hazirla((i + 1) % kare.length);
+    };
+    const kur = () => {
+      clearTimeout(saat);
+      akis.classList.toggle('bekler', durdu); dur.setAttribute('aria-label', durdu ? 'Play' : 'Pause');
+      if (durdu || !gorunur || document.hidden) return;
+      saat = setTimeout(async () => {
+        const s = (n + 1) % kare.length; hazirla(s);
+        try { await resim(s).decode(); } catch {}
+        if (!durdu && gorunur && !document.hidden) goster(s);
+        kur();
+      }, kare[n].dataset.bolum ? 2000 : 4000);
+    };
+    git.forEach(g => g.addEventListener('click', () => { goster(kare.findIndex(k => k.dataset.bolum === g.dataset.git)); kur(); }));
+    dur.addEventListener('click', () => { durdu = !durdu; if (!durdu) hazirla((n + 1) % kare.length); kur(); });
+    document.addEventListener('visibilitychange', kur);
+    goster(0);
+    new IntersectionObserver(([g]) => { gorunur = g.isIntersecting; kur(); }, { threshold: .2 }).observe(akis);
   }
 
   // Açılış sahnesi: aşağı kaydırdıkça söz stadyumun arkasına batar.

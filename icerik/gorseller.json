@@ -4072,5 +4072,317 @@
 800,
 1800
 ]
+},
+"kerim-arslan-im-production-boris-brejcha-mavi": {
+"w": 1800,
+"h": 1200,
+"ws": [
+800,
+1800
+]
+},
+"kerim-arslan-im-production-boris-brejcha-havai": {
+"w": 1800,
+"h": 2700,
+"ws": [
+800,
+1800
+]
+},
+"kerim-arslan-im-production-bedouin-piramit": {
+"w": 1533,
+"h": 2300,
+"ws": [
+800,
+1533
+]
+},
+"kerim-arslan-im-production-bedouin-gunbatimi": {
+"w": 1800,
+"h": 1012,
+"ws": [
+800,
+1800
+]
+},
+"kerim-arslan-im-production-istanbul-festival-sahne": {
+"w": 1800,
+"h": 1200,
+"ws": [
+800,
+1800
+]
+},
+"kerim-arslan-im-production-istanbul-festival-dostlar": {
+"w": 1700,
+"h": 2550,
+"ws": [
+800,
+1700
+]
+},
+"kerim-arslan-im-production-electronica-tunel": {
+"w": 1800,
+"h": 1200,
+"ws": [
+800,
+1800
+]
+},
+"kerim-arslan-im-production-electronica-kemer": {
+"w": 1800,
+"h": 1200,
+"ws": [
+800,
+1800
+]
+},
+"kerim-arslan-im-production-electronica-gunes": {
+"w": 1800,
+"h": 1200,
+"ws": [
+800,
+1800
+]
+},
+"kerim-arslan-im-production-zamna-turkuaz": {
+"w": 1800,
+"h": 1200,
+"ws": [
+800,
+1800
+]
+},
+"nelumbo-studios-bilge-abur-nese": {
+"w": 1800,
+"h": 1200,
+"ws": [
+800,
+1800
+]
+},
+"nelumbo-studios-buket-gul-nese": {
+"w": 1433,
+"h": 2150,
+"ws": [
+800,
+1433
+]
+},
+"nelumbo-studios-fazli-kesgin-nese": {
+"w": 1800,
+"h": 1200,
+"ws": [
+800,
+1800
+]
+},
+"nelumbo-studios-guliz-kayahan-nese": {
+"w": 1433,
+"h": 2150,
+"ws": [
+800,
+1433
+]
+},
+"nelumbo-studios-eren-kenar-nese": {
+"w": 1433,
+"h": 2150,
+"ws": [
+800,
+1433
+]
+},
+"nelumbo-studios-kaan-unal-nese": {
+"w": 1800,
+"h": 1200,
+"ws": [
+800,
+1800
+]
+},
+"nelumbo-studios-melek-baydar-nese": {
+"w": 1433,
+"h": 2150,
+"ws": [
+800,
+1433
+]
+},
+"kerim-arslan-akis-kanye": {
+"w": 1920,
+"h": 1080,
+"ws": [
+1100,
+1920
+]
+},
+"kerim-arslan-akis-kanye-dik": {
+"w": 1080,
+"h": 1620,
+"ws": [
+640,
+1080
+]
+},
+"kerim-arslan-akis-brejcha": {
+"w": 1920,
+"h": 1080,
+"ws": [
+1100,
+1920
+]
+},
+"kerim-arslan-akis-brejcha-dik": {
+"w": 1080,
+"h": 1620,
+"ws": [
+640,
+1080
+]
+},
+"kerim-arslan-akis-bedouin": {
+"w": 1920,
+"h": 1080,
+"ws": [
+1100,
+1920
+]
+},
+"kerim-arslan-akis-bedouin-dik": {
+"w": 1080,
+"h": 1620,
+"ws": [
+640,
+1080
+]
+},
+"kerim-arslan-akis-idil": {
+"w": 1920,
+"h": 1080,
+"ws": [
+1100,
+1920
+]
+},
+"kerim-arslan-akis-idil-dik": {
+"w": 1080,
+"h": 1620,
+"ws": [
+640,
+1080
+]
+},
+"kerim-arslan-akis-rolex": {
+"w": 1920,
+"h": 1080,
+"ws": [
+1100,
+1920
+]
+},
+"kerim-arslan-akis-rolex-dik": {
+"w": 962,
+"h": 1443,
+"ws": [
+640,
+962
+]
+},
+"kerim-arslan-akis-patek": {
+"w": 1800,
+"h": 1012,
+"ws": [
+1100,
+1800
+]
+},
+"kerim-arslan-akis-patek-dik": {
+"w": 1080,
+"h": 1620,
+"ws": [
+640,
+1080
+]
+},
+"kerim-arslan-akis-organics": {
+"w": 1920,
+"h": 1080,
+"ws": [
+1100,
+1920
+]
+},
+"kerim-arslan-akis-organics-dik": {
+"w": 1080,
+"h": 1620,
+"ws": [
+640,
+1080
+]
+},
+"kerim-arslan-akis-lotus": {
+"w": 1920,
+"h": 1080,
+"ws": [
+1100,
+1920
+]
+},
+"kerim-arslan-akis-lotus-dik": {
+"w": 1080,
+"h": 1620,
+"ws": [
+640,
+1080
+]
+},
+"kerim-arslan-akis-exit": {
+"w": 1920,
+"h": 1080,
+"ws": [
+1100,
+1920
+]
+},
+"kerim-arslan-akis-exit-dik": {
+"w": 1080,
+"h": 1620,
+"ws": [
+640,
+1080
+]
+},
+"kerim-arslan-akis-yesil-lotus": {
+"w": 1920,
+"h": 1080,
+"ws": [
+1100,
+1920
+]
+},
+"kerim-arslan-akis-yesil-lotus-dik": {
+"w": 1080,
+"h": 1620,
+"ws": [
+640,
+1080
+]
+},
+"kerim-arslan-akis-ardic": {
+"w": 1800,
+"h": 1012,
+"ws": [
+1100,
+1800
+]
+},
+"kerim-arslan-akis-ardic-dik": {
+"w": 1080,
+"h": 1620,
+"ws": [
+640,
+1080
+]
 }
 }
