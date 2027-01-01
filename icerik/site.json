@@ -2172,9 +2172,9 @@
   "puma-advertising": {
    "menu": "field",
    "baslik": "Puma",
-   "alt_satir": "Advertising",
+   "alt_satir": "Advertising | 2022\nAgency: Dükkan Prod",
    "yil": "2022",
-   "arama": "Basketball themed advertising photographs by Kerim Arslan for Puma.",
+   "arama": "Basketball themed advertising photographs by Kerim Arslan for Puma, with the agency Dükkan Prod.",
    "gorsel_metni": "Advertising photograph for Puma",
    "moduller": [
     {
@@ -2195,9 +2195,9 @@
   "headshoulders-advertising": {
    "menu": "field",
    "baslik": "Head & Shoulders",
-   "alt_satir": "Advertising",
+   "alt_satir": "Advertising | 2022\nAgency: Dükkan Prod",
    "yil": "2022",
-   "arama": "Advertising photographs by Kerim Arslan for Head & Shoulders.",
+   "arama": "Advertising photographs by Kerim Arslan for Head & Shoulders, with the agency Dükkan Prod.",
    "gorsel_metni": "Advertising photograph for Head & Shoulders",
    "moduller": [
     {
