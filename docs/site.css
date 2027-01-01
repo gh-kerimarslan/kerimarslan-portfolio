@@ -30,6 +30,8 @@ h1,h2{font-weight:300;color:var(--baslik);margin:0}
 .isik-not{position:fixed;left:50%;bottom:28px;z-index:6;transform:translateX(-50%);display:flex;flex-wrap:wrap;justify-content:center;gap:0 14px;width:max-content;max-width:calc(100% - 40px);padding:9px 22px;font-size:16px;line-height:26px;color:var(--metin);background:var(--zemin);box-shadow:0 0 0 1px var(--cizgi);transition:opacity .6s;animation:gel .6s}
 .isik-not button{font:inherit;color:var(--koyu);background:none;border:0;padding:0;cursor:pointer;text-decoration:underline 1px;text-underline-offset:.25em}
 .isik-not.gidiyor{opacity:0}
+.olcum-not{max-width:min(calc(100% - 40px),880px);gap:4px 26px;padding:12px 24px}.olcum-not a{color:inherit}.olcum-not .secim{display:flex;gap:22px;white-space:nowrap}
+.gizlilik{max-width:760px}.gizlilik button{font:inherit;color:var(--koyu);background:none;border:0;padding:0;cursor:pointer;text-decoration:underline 1px;text-underline-offset:.25em}
 @keyframes gel{from{opacity:0}}
 
 /* kapaklar */

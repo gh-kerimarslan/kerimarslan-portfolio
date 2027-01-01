@@ -40,6 +40,38 @@
     setTimeout(git, 7000);
   }, 6500);
 
+  // Ziyaretçi ölçümü: önce sorar, yalnız izin verene yükler. Vazgeçen için çerezleri siler.
+  const olcum = kok.dataset.olcum;
+  if (olcum) {
+    const tr = kok.lang === 'tr'; let karar = null;
+    try { karar = localStorage.olcum; } catch {}
+    const yukle = () => {
+      if (window.clarity) return;
+      window.clarity = function () { (window.clarity.q = window.clarity.q || []).push(arguments); };
+      window.clarity('consentv2', { ad_Storage: 'denied', analytics_Storage: 'granted' });
+      const b = document.createElement('script'); b.async = true; b.src = 'https://www.clarity.ms/tag/' + olcum; document.head.append(b);
+    };
+    const sor = () => {
+      document.querySelector('.olcum-not')?.remove();
+      const kutu = document.createElement('div');
+      kutu.className = 'isik-not olcum-not'; kutu.setAttribute('role', 'region'); kutu.setAttribute('aria-label', tr ? 'Çerez izni' : 'Cookie choice');
+      kutu.innerHTML = tr ? '<span>Nereye baktığınızdan öğrenmek isterim. Çerez kullanır, kim olduğunuzu söylemez. <a href="privacy">Ayrıntı</a></span><span class="secim"><button type="button">Olur</button><button type="button">Hayır, teşekkürler</button></span>'
+        : '<span>May I learn from what you look at? It uses cookies and never tells me who you are. <a href="privacy">Details</a></span><span class="secim"><button type="button">Yes, of course</button><button type="button">No, thank you</button></span>';
+      document.body.append(kutu);
+      const [evet, hayir] = kutu.querySelectorAll('button');
+      const bitir = k => { try { localStorage.olcum = k; } catch {} kutu.classList.add('gidiyor'); setTimeout(() => kutu.remove(), 600); };
+      evet.onclick = () => { bitir('evet'); yukle(); };
+      hayir.onclick = () => {
+        bitir('hayir');
+        if (window.clarity) { window.clarity('consentv2', { ad_Storage: 'denied', analytics_Storage: 'denied' }); window.clarity('consent', false); }
+        for (const c of ['_clck', '_clsk']) for (const d of ['', ';domain=.' + location.hostname]) document.cookie = c + '=;path=/;max-age=0' + d;
+      };
+    };
+    if (karar === 'evet') yukle();
+    else if (!karar) { const bekle = () => document.querySelector('.isik-not') ? setTimeout(bekle, 1500) : sor(); setTimeout(bekle, document.querySelector('.karsilama') ? 9000 : 2500); }
+    document.querySelector('.olcum-sor')?.addEventListener('click', sor);
+  }
+
   // Ana sayfa: gelenin ilgisine göre işler (selam kur.py içinde).
   const isler = [...document.querySelectorAll('.is')];
   if (document.querySelector('.karsilama')) {

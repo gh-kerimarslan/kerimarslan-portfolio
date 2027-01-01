@@ -81,6 +81,8 @@ let ms=3400;for(const p of[a,b]){const o=document.createElement("span"),[g,son]=
 o.className="gec";o.textContent=p.textContent;p.replaceChildren(o,g);ms=son+60}
 const d=document.documentElement;d.style.setProperty("--giris",ms+400+"ms");d.classList.add("giris");
 const gec=()=>d.classList.remove("giris");for(const o of["wheel","touchmove","pointerdown","keydown"])addEventListener(o,gec,{once:true,passive:true})})(document.currentScript.parentNode)</script>"""
+# Ziyaretçi ölçümü (Microsoft Clarity): proje kimliği boşken sitede hiçbir izi yoktur. Yalnız izin verene yüklenir (docs/site.js).
+CLARITY = os.environ.get("SITE_CLARITY", "")
 WEB = {"@type": "WebSite", "@id": SITE + "/#site", "url": SITE + "/", "name": "Kerim Arslan", "inLanguage": ["en", "tr"], "publisher": BEN}
 e = html.escape
 # Dosya değişince adresi de değişir, ziyaretçi eski halini görmez.
@@ -242,7 +244,7 @@ def yaz(slug, baslik, arama, govde, menu="", resim="kerim-arslan-anit-agaclar-ka
     sos = "".join(f'<a href="{s["adres"]}" rel="me noopener" target="_blank" aria-label="{s["ad"]}">{s["svg"]}</a>' for s in SOSYAL)
     ld = json.dumps({"@context": "https://schema.org", "@graph": [KISI, WEB, *veri]}, ensure_ascii=False).replace("</", "<\\/")
     (DOCS / f"{slug}.html").write_text(f'''<!DOCTYPE html>
-<html lang="{dil}">
+<html lang="{dil}"{f' data-olcum="{CLARITY}"' if CLARITY else ""}>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">{taban}
@@ -278,7 +280,7 @@ def yaz(slug, baslik, arama, govde, menu="", resim="kerim-arslan-anit-agaclar-ka
 <main id="icerik">
 {govde}
 </main>
-<footer lang="en">Copyright © Kerim Arslan – All Rights Reserved.<br>{"<a href=about>English</a>" if dil == "tr" else "<a href=tr lang=tr hreflang=tr>Türkçe</a>"}</footer>
+<footer lang="en">Copyright © Kerim Arslan – All Rights Reserved.<br>{"<a href=about>English</a>" if dil == "tr" else "<a href=tr lang=tr hreflang=tr>Türkçe</a>"}{" · <a href=privacy>Privacy</a>" if CLARITY else ""}</footer>
 <button class="yukari" type="button" aria-label="Back to top"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 14l8-8 8 8"/></svg></button>
 <script src="site.js?v={SURUM["site.js"]}" defer></script>
 </body>
@@ -385,7 +387,7 @@ def ulas():
 def iletisim():
     if EPOSTA:
         ust = f'\n<a href="mailto:{EPOSTA}">{EPOSTA}</a>'
-        alt_bolum = f'''<form class="iletisim" data-adres="{EPOSTA}">
+        alt_bolum = f'''<form class="iletisim" data-clarity-mask="true" data-adres="{EPOSTA}">
 <label>Your name<input name="ad" autocomplete="name" required></label>
 <label>Your message<textarea name="mesaj" rows="7" required></textarea></label>
 <button type="submit">Open in e-mail</button>
@@ -398,6 +400,24 @@ def iletisim():
         f'<header class="baslik"><h1>Contact</h1><p>For exhibitions, documentary work, brand collaborations and press{ust}</p></header>{alt_bolum}',
         "about", veri=[{"@type": "ContactPage", "url": SITE + "/contact", "about": BEN}])
     return "contact", []
+
+
+def gizlilik():
+    """Ölçüm açıksa gizlilik sayfası: ne toplanır, kim görür, nasıl vazgeçilir."""
+    if not CLARITY:
+        return
+    yaz("privacy", "Privacy | Kerim Arslan", "How kerimarslan.com.tr learns from its visitors, and how to say no.",
+        f'''<header class="baslik"><h1>Privacy</h1><p>What this site learns, and how to say no.</p></header>
+<div class="modul metin gizlilik">
+<p>If you say yes, this site uses Microsoft Clarity to see how its pages are read: which pages are opened, where people scroll, pause and click, the kind of device, the country, and the page they came from. It does not tell me who you are, and what you type is hidden.</p>
+<p>Clarity sets cookies and the data is processed by Microsoft, also outside Türkiye, under the <a href="https://privacy.microsoft.com/privacystatement">Microsoft Privacy Statement</a>. Recordings are kept for 30 days, a small sample and the heatmaps for up to 9 months. If you say no, nothing is loaded.</p>
+<p>The person responsible is Kerim Arslan. To ask about your data or have it deleted, write to <a href="mailto:{EPOSTA}">{EPOSTA}</a>.</p>
+<p><button type="button" class="olcum-sor">Change your choice</button></p>
+<h2 lang="tr">Türkçe</h2>
+<div lang="tr"><p>İzin verirseniz bu site, sayfalarının nasıl okunduğunu görmek için Microsoft Clarity kullanır: hangi sayfaların açıldığı, nerede durulduğu, nereye tıklandığı, cihaz türü, ülke ve hangi sayfadan gelindiği. Kim olduğunuzu söylemez, yazdıklarınız gizlenir.</p>
+<p>Clarity çerez yerleştirir, veriler Microsoft tarafından yurt dışında da işlenir. Kayıtlar 30 gün, küçük bir örneklem ve ısı haritaları en çok 9 ay saklanır. Dayanağı açık rızanızdır. Hayır derseniz hiçbir şey yüklenmez.</p>
+<p>Veri sorumlusu Kerim Arslan’dır. KVKK’nın 11. maddesindeki haklarınız için <a href="mailto:{EPOSTA}">{EPOSTA}</a> adresine yazabilirsiniz.</p></div>
+</div>''', robots="noindex")
 
 
 def llms():
@@ -416,6 +436,7 @@ def llms():
 
 def kur():
     harita = [*galeriler(), *projeler(), turkce(), iletisim()]
+    gizlilik()
     # 404 her adreste açılabildiği için yolları site köküne bağlanır.
     yaz("404", "Page not found | Kerim Arslan", "This page could not be found.",
         '<header class="baslik"><h1>Page not found</h1><p><a href="./">Back to the home page</a></p></header>',
