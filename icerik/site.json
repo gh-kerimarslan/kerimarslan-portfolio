@@ -1060,9 +1060,9 @@
   "freestyle-libre-aboott": {
    "menu": "field",
    "baslik": "FreeStyle Libre | Abbott",
-   "alt_satir": "TVC",
+   "alt_satir": "TVC\nAgency: KIMM Agency",
    "yil": "2017",
-   "arama": "Stop motion commercial and photographs for Abbott FreeStyle Libre. Kerim Arslan.",
+   "arama": "Stop motion commercial and photographs by Kerim Arslan for Abbott FreeStyle Libre, with KIMM Agency.",
    "gorsel_metni": "Advertising work for Abbott FreeStyle Libre",
    "moduller": [
     {
@@ -1098,7 +1098,10 @@
      ],
      "baglanti": ""
     }
-   ]
+   ],
+   "baglantilar": {
+    "KIMM Agency": "https://kimm.agency/"
+   }
   },
   "metro-gross-market": {
    "menu": "field",
@@ -1139,9 +1142,9 @@
   "adidas-sezon-kampi-2018": {
    "menu": "field",
    "baslik": "Adidas",
-   "alt_satir": "Season Camp | Event",
+   "alt_satir": "Season Camp | Event\nAgency: Face To Face",
    "yil": "2018",
-   "arama": "Event photography and film by Kerim Arslan for the Adidas Season Camp.",
+   "arama": "Event photography and film by Kerim Arslan for the Adidas Season Camp, with the agency Face To Face.",
    "gorsel_metni": "Adidas Season Camp event photograph",
    "moduller": [
     {
@@ -1156,14 +1159,17 @@
      "en": 640,
      "oran": 56.25
     }
-   ]
+   ],
+   "baglantilar": {
+    "Face To Face": "https://f2f.com.tr/"
+   }
   },
   "anit-agaclar-tabiatin-sessiz-taniklari": {
    "menu": "field",
    "baslik": "Monumental Trees",
-   "alt_satir": "150 ancient trees of Türkiye\nMinistry of Environment, Urbanisation and Climate Change | Documentary",
+   "alt_satir": "150 ancient trees of Türkiye\nMinistry of Environment, Urbanisation and Climate Change | Documentary\nAgency: Brand.co",
    "yil": "2019",
-   "arama": "Kerim Arslan’s photographic record of the monumental trees of Türkiye. 74 cities, 200 sites, 150 trees, for the Ministry of Environment, Urbanisation and Climate Change.",
+   "arama": "Kerim Arslan’s photographic record of the monumental trees of Türkiye. 74 cities, 200 sites, 150 trees, for the Ministry of Environment, Urbanisation and Climate Change, with the agency Brand.co.",
    "gorsel_metni": "One of the monumental trees of Türkiye",
    "moduller": [
     {
@@ -1292,9 +1298,9 @@
   "magaralar-turkiyenin-gizli-hazineleri": {
    "menu": "field",
    "baslik": "Caves",
-   "alt_satir": "The hidden treasures of Türkiye\nMinistry of Environment, Urbanisation and Climate Change | Documentary",
+   "alt_satir": "The hidden treasures of Türkiye\nMinistry of Environment, Urbanisation and Climate Change | Documentary\nAgency: Brand.co",
    "yil": "2020",
-   "arama": "Kerim Arslan’s photographic record of the caves of Türkiye, for the Ministry of Environment, Urbanisation and Climate Change.",
+   "arama": "Kerim Arslan’s photographic record of the caves of Türkiye, for the Ministry of Environment, Urbanisation and Climate Change, with the agency Brand.co.",
    "gorsel_metni": "Documentary photograph from the caves of Türkiye",
    "moduller": [
     {
@@ -2252,9 +2258,9 @@
   "bjk-seref-turu": {
    "menu": "field",
    "baslik": "Beşiktaş JK | Tour of Honour",
-   "alt_satir": "Advertising | TVC",
+   "alt_satir": "Advertising | TVC\nAgency: Face To Face",
    "yil": "2018",
-   "arama": "Photographs and films by Kerim Arslan for the Şeref Turu (Tour of Honour) project of the football club Beşiktaş JK.",
+   "arama": "Photographs and films by Kerim Arslan for the Şeref Turu (Tour of Honour) project of the football club Beşiktaş JK, with the agency Face To Face.",
    "gorsel_metni": "Photograph from the Beşiktaş JK Tour of Honour",
    "moduller": [
     {
@@ -2301,7 +2307,10 @@
       "kerim-arslan-bjk-seref-turu-12"
      ]
     }
-   ]
+   ],
+   "baglantilar": {
+    "Face To Face": "https://f2f.com.tr/"
+   }
   },
   "curator-of-nelumbo-studios-kopyasi": {
    "menu": "art",
