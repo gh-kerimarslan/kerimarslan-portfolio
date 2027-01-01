@@ -2190,7 +2190,10 @@
      ],
      "baglanti": ""
     }
-   ]
+   ],
+   "baglantilar": {
+    "Dükkan Prod": "https://www.dukkanprod.com/"
+   }
   },
   "headshoulders-advertising": {
    "menu": "field",
@@ -2217,7 +2220,10 @@
       "kerim-arslan-headshoulders-advertising-06"
      ]
     }
-   ]
+   ],
+   "baglantilar": {
+    "Dükkan Prod": "https://www.dukkanprod.com/"
+   }
   },
   "about": {
    "kapaklar": [

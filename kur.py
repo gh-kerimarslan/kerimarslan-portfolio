@@ -349,9 +349,12 @@ def projeler():
         diger = "".join(kapak(k, yarim=True) for k in bolum if k["sayfa"] not in (s, "contact"))
         baslik = ARAMA_BASLIGI.get(s, p["baslik"])
         giris = p.get("giris")
+        alt_satir = e(p["alt_satir"] or "")
+        for ad, adres in p.get("baglantilar", {}).items():  # künyedeki adı kendi sitesine bağlar
+            alt_satir = alt_satir.replace(e(ad), f'<a href="{e(adres)}" target="_blank" rel="noopener">{e(ad)}</a>')
         ust = (sahne(giris) + f'<header class="acilis"><h1>{e(giris["ad"])}<small>{e(giris["ust"])}</small></h1><p class="lead">{e(giris["lead"])}</p>'
                f'<div>{"".join(f"<p>{e(x)}</p>" for x in giris["sutunlar"])}</div></header>' if giris
-               else f'<header class="baslik"><h1>{e(p["baslik"])}</h1><p>{e(p["alt_satir"] or "")}</p></header>')
+               else f'<header class="baslik"><h1>{e(p["baslik"])}</h1><p>{alt_satir}</p></header>')
         govde = (ust + "\n"
                  + "\n".join(modul(m, s) for m in p["moduller"])
                  + f'\n<aside class="diger"><h2 lang="en">You may also like</h2><div>{diger}</div></aside>')
