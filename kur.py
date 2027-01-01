@@ -83,6 +83,8 @@ const d=document.documentElement;d.style.setProperty("--giris",ms+400+"ms");d.cl
 const gec=()=>d.classList.remove("giris");for(const o of["wheel","touchmove","pointerdown","keydown"])addEventListener(o,gec,{once:true,passive:true})})(document.currentScript.parentNode)</script>"""
 # Ziyaretçi ölçümü (Microsoft Clarity): proje kimliği boşken sitede hiçbir izi yoktur. Yalnız izin verene yüklenir (docs/site.js).
 CLARITY = os.environ.get("SITE_CLARITY", "1027pw2miec")
+# Çerezsiz toplam ziyaret sayacı (GoatCounter): izin sormadan her sayfada çalışır, kişiyi tanımaz. Boşsa kapalıdır. Yazım hesap adındaki gibidir.
+SAYAC = os.environ.get("SITE_SAYAC", "kerimarlsan")
 WEB = {"@type": "WebSite", "@id": SITE + "/#site", "url": SITE + "/", "name": "Kerim Arslan", "inLanguage": ["en", "tr"], "publisher": BEN}
 e = html.escape
 # Dosya değişince adresi de değişir, ziyaretçi eski halini görmez.
@@ -284,6 +286,7 @@ def yaz(slug, baslik, arama, govde, menu="", resim="kerim-arslan-anit-agaclar-ka
 <footer lang="en">Copyright © Kerim Arslan – All Rights Reserved.<br>{"<a href=about>English</a>" if dil == "tr" else "<a href=tr lang=tr hreflang=tr>Türkçe</a>"}{" · <a href=privacy>Privacy</a>" if CLARITY else ""}</footer>
 <button class="yukari" type="button" aria-label="Back to top"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 14l8-8 8 8"/></svg></button>
 <script src="site.js?v={SURUM["site.js"]}" defer></script>
+{f'<script data-goatcounter="https://{SAYAC}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>' if SAYAC else ""}
 </body>
 </html>
 ''')
@@ -413,13 +416,15 @@ def gizlilik():
     yaz("privacy", "Privacy | Kerim Arslan", "How kerimarslan.com.tr learns from its visitors, and how to say no.",
         f'''<header class="baslik"><h1>Privacy</h1><p>What this site learns, and how to say no.</p></header>
 <div class="modul metin gizlilik">
+<p>Every visit is counted without cookies, with a small service called <a href="https://www.goatcounter.com/help/privacy">GoatCounter</a>: the page, the page before it, the country, the language, the browser and the screen size. It only gives me totals and does not tell me who you are.</p>
 <p>If you say yes, this site uses Microsoft Clarity to see how its pages are read: which pages are opened, where people scroll, pause and click, the kind of device, the country, and the page they came from. It does not tell me who you are, and what you type is hidden.</p>
-<p>Clarity sets cookies and the data is processed by Microsoft, also outside Türkiye, under the <a href="https://privacy.microsoft.com/privacystatement">Microsoft Privacy Statement</a>. Recordings are kept for 30 days, a small sample and the heatmaps for up to 9 months. If you say no, nothing is loaded.</p>
+<p>Clarity sets cookies and the data is processed by Microsoft, also outside Türkiye, under the <a href="https://privacy.microsoft.com/privacystatement">Microsoft Privacy Statement</a>. Recordings are kept for 30 days, a small sample and the heatmaps for up to 9 months. If you say no, Clarity is not loaded.</p>
 <p>The person responsible is Kerim Arslan. To ask about your data or have it deleted, write to <a href="mailto:{EPOSTA}">{EPOSTA}</a>.</p>
 <p><button type="button" class="olcum-sor">Change your choice</button></p>
 <h2 lang="tr">Türkçe</h2>
-<div lang="tr"><p>İzin verirseniz bu site, sayfalarının nasıl okunduğunu görmek için Microsoft Clarity kullanır: hangi sayfaların açıldığı, nerede durulduğu, nereye tıklandığı, cihaz türü, ülke ve hangi sayfadan gelindiği. Kim olduğunuzu söylemez, yazdıklarınız gizlenir.</p>
-<p>Clarity çerez yerleştirir, veriler Microsoft tarafından yurt dışında da işlenir. Kayıtlar 30 gün, küçük bir örneklem ve ısı haritaları en çok 9 ay saklanır. Dayanağı açık rızanızdır. Hayır derseniz hiçbir şey yüklenmez.</p>
+<div lang="tr"><p>Her ziyaret, <a href="https://www.goatcounter.com/help/privacy">GoatCounter</a> adlı küçük bir hizmetle çerezsiz sayılır: açılan sayfa, bir önceki sayfa, ülke, dil, tarayıcı ve ekran boyutu. Bana yalnız toplamları gösterir, kim olduğunuzu söylemez.</p>
+<p>İzin verirseniz bu site, sayfalarının nasıl okunduğunu görmek için Microsoft Clarity kullanır: hangi sayfaların açıldığı, nerede durulduğu, nereye tıklandığı, cihaz türü, ülke ve hangi sayfadan gelindiği. Kim olduğunuzu söylemez, yazdıklarınız gizlenir.</p>
+<p>Clarity çerez yerleştirir, veriler Microsoft tarafından yurt dışında da işlenir. Kayıtlar 30 gün, küçük bir örneklem ve ısı haritaları en çok 9 ay saklanır. Dayanağı açık rızanızdır. Hayır derseniz Clarity yüklenmez.</p>
 <p>Veri sorumlusu Kerim Arslan’dır. KVKK’nın 11. maddesindeki haklarınız için <a href="mailto:{EPOSTA}">{EPOSTA}</a> adresine yazabilirsiniz.</p></div>
 </div>''', robots="noindex")
 
