@@ -261,9 +261,10 @@ def yaz(slug, baslik, arama, govde, menu="", resim="kerim-arslan-anit-agaclar-ka
 <meta property="og:image" content="{SITE}/{dosya(resim)}">
 <meta property="og:locale" content="{"tr_TR" if dil == "tr" else "en_US"}">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="favicon-32.png" sizes="32x32">
-<link rel="icon" href="icon-512.png" sizes="512x512">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" href="ikon-32.png" sizes="32x32">
+<link rel="icon" href="ikon-512.png" sizes="512x512">
+<link rel="icon" href="ikon.svg" type="image/svg+xml" sizes="any">
+<link rel="apple-touch-icon" href="ikon-telefon.png">
 <link rel="preload" href="font/jost-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <meta name="theme-color" content="#ffffff">
 <script>(d=>{{let i;try{{i=localStorage.isik}}catch{{}}const s=new Date().getHours();if(i?i=="gece":s>=20||s<6||matchMedia("(prefers-color-scheme:dark)").matches){{d.dataset.isik="gece";document.querySelector("[name=theme-color]").content="#131413"}}}})(document.documentElement)</script>
