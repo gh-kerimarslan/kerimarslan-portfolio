@@ -82,7 +82,7 @@ o.className="gec";o.textContent=p.textContent;p.replaceChildren(o,g);ms=son+60}
 const d=document.documentElement;d.style.setProperty("--giris",ms+400+"ms");d.classList.add("giris");
 const gec=()=>d.classList.remove("giris");for(const o of["wheel","touchmove","pointerdown","keydown"])addEventListener(o,gec,{once:true,passive:true})})(document.currentScript.parentNode)</script>"""
 # Ziyaretçi ölçümü (Microsoft Clarity): proje kimliği boşken sitede hiçbir izi yoktur. Yalnız izin verene yüklenir (docs/site.js).
-CLARITY = os.environ.get("SITE_CLARITY", "")
+CLARITY = os.environ.get("SITE_CLARITY", "1027pw2miec")
 WEB = {"@type": "WebSite", "@id": SITE + "/#site", "url": SITE + "/", "name": "Kerim Arslan", "inLanguage": ["en", "tr"], "publisher": BEN}
 e = html.escape
 # Dosya değişince adresi de değişir, ziyaretçi eski halini görmez.
